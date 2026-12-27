@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service Agency Cash Flow &amp; Retainer Tracker — AR Aging, DSO, Client Profitability &amp; Scope-Creep Spreadsheet (2027)</title>
+<meta name="description" content="Retainer burn rate, AR aging &amp; DSO, client profitability, scope-creep leakage and a Safe Harbor tax reserve in one 12-tab Excel &amp; Google Sheets workbook. $49 launch (regular $69). 14-day money-back guarantee.">
+<link rel="canonical" href="https://choabs-lab.github.io/bluecho-tools/agency-cash-flow-tracker/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b1b2b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BlueCho Tools">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Service Agency Cash Flow &amp; Retainer Tracker — AR Aging, DSO, Client Profitability &amp; Scope-Creep Spreadsheet (2027)">
+<meta property="og:description" content="Retainer burn rate, AR aging &amp; DSO, client profitability, scope-creep leakage and a Safe Harbor tax reserve in one 12-tab Excel &amp; Google Sheets workbook. $49 launch (regular $69). 14-day money-back guarantee.">
+<meta property="og:url" content="https://choabs-lab.github.io/bluecho-tools/agency-cash-flow-tracker/">
+<meta property="og:image" content="https://choabs-lab.github.io/bluecho-tools/assets/img/p2-cover.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Client-to-Cash Service OS 2027 cover — agency cash flow dashboard with AR aging, DSO, retainer burn and tax reserve.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Service Agency Cash Flow &amp; Retainer Tracker — AR Aging, DSO, Client Profitability &amp; Scope-Creep Spreadsheet (2027)">
+<meta name="twitter:description" content="Retainer burn rate, AR aging &amp; DSO, client profitability, scope-creep leakage and a Safe Harbor tax reserve in one 12-tab Excel &amp; Google Sheets workbook. $49 launch (regular $69). 14-day money-back guarantee.">
+<meta name="twitter:image" content="https://choabs-lab.github.io/bluecho-tools/assets/img/p2-cover.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://choabs-lab.github.io/bluecho-tools/agency-cash-flow-tracker/#product",
+  "name": "Service Agency Cash Flow & Retainer Tracker — AR Aging, DSO, Client Profitability & Scope-Creep Spreadsheet (Excel & Google Sheets, 2027)",
+  "description": "Service Agency Cash Flow & Retainer Tracker (Client-to-Cash Service OS 2027): a 12-tab Excel and Google Sheets workbook with weighted pipeline, client and project profitability, retainer burn rate, AR aging and DSO, scope-creep leakage, utilization, cash-basis costs and a Safe Harbor tax reserve — with verified 2027 IRS figures, a DEMO workbook and a 10-page PDF guide.",
+  "url": "https://choabs-lab.github.io/bluecho-tools/agency-cash-flow-tracker/",
+  "image": [
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p2-cover.png",
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p2-dashboard.png",
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p2-ar.png"
+  ],
+  "sku": "BC-AGENCY-2027",
+  "brand": {
+    "@type": "Brand",
+    "name": "BlueCho Tools"
+  },
+  "category": "Business & Money > Finance > Accounting",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://choabster.gumroad.com/l/agency-cash-flow-retainer-tracker",
+    "price": "49",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "BlueCho Tools",
+      "url": "https://choabs-lab.github.io/bluecho-tools/"
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 14,
+      "merchantReturnLink": "https://choabster.gumroad.com/l/agency-cash-flow-retainer-tracker"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does it work in Google Sheets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets (File → Save as Google Sheets). The formulas use standard Excel 2016 functions only — SUMIFS, COUNTIFS, INDEX/MATCH, SUMPRODUCT, IFERROR — with no macros, add-ins or dynamic arrays."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which Excel do I need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Microsoft Excel 2016 or later on Windows, Excel 2016 or later for Mac, Microsoft 365, or Excel for the web."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between the two workbooks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The DEMO workbook is filled with a fictional US design studio — Riverstone Creative Studio, Denver CO — with 8 clients, 16 opportunities, 15 projects, 11 scope requests, 51 invoices, 46 payments, 139 cost entries and a full 12-month retainer history, so every tab, chart and check shows real numbers. The clean workbook is the same file with one grey EXAMPLE row 8 on each log. Delete only the example text in row 8 (click the cell and press Delete, or type over it). Do not select the row and clear contents — row 8's grey calculated columns hold formulas. Never delete the row."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the tax estimate guaranteed accurate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is a transparent planning estimate built from your cash-basis numbers and the verified 2027 IRS tables; its limits are listed on this page. It is not tax, legal, or financial advice and is not affiliated with or endorsed by the IRS. Confirm with a CPA or tax professional before you file or pay."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is the 2027 mileage rate 76¢?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because the IRS had not published a 2027 standard mileage rate as of 12/23/2026. 76¢ is the July–December 2026 business rate, used as a clearly marked placeholder. Update Settings D48 when the IRS publishes the 2027 rate. Until then the row stays amber and the Data Check shows WATCH; type the published rate and the Dashboard Data Check flips to OK."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I have W-2 income too. Can I use it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The tax estimate models Schedule SE income only — no W-2 wages or other household income. The cash-flow, AR, retainer and profitability tabs still work fine for your business."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use it for an Airbnb, construction company, reseller or an S-Corp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Short-term rental and rental property income, construction and job costing (lien waivers, retainage, progress billing), reseller and inventory COGS, and S-Corp payroll or partnership K-1s are out of scope."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is it delivered, and is it a subscription?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Instant digital download from Gumroad; one-time purchase, no subscription. It works offline in Excel or in Google Sheets. The licence is single-user for your own business use — edit freely, but please do not resell, share or publish the files."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the refund policy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "14-day money-back guarantee. If you are not satisfied, email choabs@gmail.com within 14 days of purchase for a full refund through Gumroad to your original payment method. If a file is corrupted, will not open, or does not work as described, it will be fixed or replaced — or your purchase refunded, your choice."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "BlueCho Tools",
+      "item": "https://choabs-lab.github.io/bluecho-tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Service Agency Cash Flow & Retainer Tracker",
+      "item": "https://choabs-lab.github.io/bluecho-tools/agency-cash-flow-tracker/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="theme-agency">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="BlueCho Tools home">
+      <span class="brand-mark" aria-hidden="true">B</span>
+      <span class="brand-text">BlueCho <strong>Tools</strong></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../#products">All tools</a>
+      <a href="../free-q4-tax-checklist/">Free checklist</a>
+      <a class="nav-hide-sm" href="../#faq">FAQ</a>
+      <a class="nav-cta" href="https://choabster.gumroad.com/" rel="noopener">Gumroad store</a>
+    </nav>
+  </div>
+</header>
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <div class="wrap"><ol><li><a href="../">BlueCho Tools</a></li><li aria-current="page">Service Agency Cash Flow &amp; Retainer Tracker</li></ol></div>
+</nav>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Service agency cash flow · 2027 edition · Excel + Google Sheets</p>
+      <h1>Service Agency Cash Flow &amp; Retainer Tracker</h1>
+      <p class="lead">A profitable agency can still run out of cash. This 12-tab workbook makes the whole client-to-cash flow visible in one file: weighted pipeline → client P&amp;L → project scope &amp; scope-creep leakage → retainer burn rate → utilization → invoices, AR aging &amp; DSO → payments → costs → Safe Harbor tax reserve. Built for US solo consultants and 1–10 person service businesses, cash basis, with verified 2027 IRS figures.</p>
+      <ul class="pills">
+        <li class="pill">12 tabs</li>
+        <li class="pill">4,875 live formulas</li>
+        <li class="pill">10 automatic data checks</li>
+        <li class="pill">69 dropdowns &amp; input rules</li>
+        <li class="pill">DEMO + blank workbook</li>
+        <li class="pill">10-page PDF guide</li>
+      </ul>
+      <div class="price-row">
+        <span class="price">$49</span>
+        <span class="price-was">$69</span>
+        <span class="price-note">Launch price · regular $69 · one-time purchase</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://choabster.gumroad.com/l/agency-cash-flow-retainer-tracker" rel="noopener">Buy on Gumroad — $49</a>
+        <a class="btn btn-ghost" href="../free-q4-tax-checklist/">Get the free Q4 checklist</a>
+      </div>
+      <ul class="trust-line">
+        <li>14-day money-back guarantee</li>
+        <li>Instant download</li>
+        <li>Excel 2016+ &amp; Google Sheets</li>
+        <li>Support: choabs@gmail.com</li>
+      </ul>
+    </div>
+    <figure class="hero-media">
+      <img src="../assets/img/p2-cover.png" alt="Client-to-Cash Service OS 2027 cover — 12 connected tabs, 4,875 live formulas, 10 auto data checks, 3 native charts, with DEMO dashboard showing collected $209,850, open AR $18,450, overdue AR $11,850, DSO 32.1 days and retainer burn rate 94.2%." width="1280" height="720">
+      <figcaption>Dashboard from the DEMO workbook — collected cash, open and overdue AR, DSO, retainer burn and tax reserve.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="tabs-heading-p2">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">What it does</p>
+      <h2 id="tabs-heading-p2">Twelve tabs that follow one dollar from lead to tax reserve</h2>
+      <p>Enter a payment once; the invoice, client P&amp;L, project, dashboard and tax reserve update together.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature"><span class="num">01</span><h3>Dashboard</h3><p>12 KPI cards in plain English: Collected (realized cash flow), Open AR, Overdue AR, Pipeline Weighted Value, Net Profit, Net Profit Margin, Gross Profit after direct costs, DSO, Retainer Burn Rate, Utilization, Effective Hourly Rate and Safe Harbor Tax Reserve remaining — plus AR aging, monthly cash flow, top-5 clients, pipeline snapshot, 10 Data Checks and 3 native charts.</p></div>
+      <div class="feature"><span class="num">02</span><h3>Pipeline</h3><p>Leads and proposals with editable stage win probabilities (10% → 100%). Weighted Value = Est. Deal Value × Win Probability; open vs. weighted pipeline, won this year, win rate, average won deal and next-action OVERDUE flags.</p></div>
+      <div class="feature"><span class="num">03</span><h3>Clients</h3><p>Client master and Client P&amp;L: lifetime billed, collected, open AR, direct costs, Client Net Profit, margin, share of collected and a concentration rank (one client above ~40% is a job, not a business).</p></div>
+      <div class="feature"><span class="num">04</span><h3>Projects &amp; Scope</h3><p>Project register plus a scope-creep and change-order ledger: quoted fee + approved change orders = revised contract value; invoiced, collected, direct costs, project profit, budget hours vs. logged hours, effective rate. Every out-of-scope request becomes Approved, Quoted, Goodwill (absorbed) or Declined. <strong>Scope-Creep Leakage</strong> = absorbed hours × your internal cost rate.</p></div>
+      <div class="feature"><span class="num">05</span><h3>Time Log</h3><p>Billable vs. non-billable hours by person, client and project — feeds Utilization, Retainer Burn and project Budget Burn, with a monthly hours table.</p></div>
+      <div class="feature"><span class="num">06</span><h3>Retainers</h3><p>Retainer Burn Dashboard: hours included vs. hours used per period (pulled from the Time Log by client + project ID + dates), Burn Rate %, Time Elapsed %, Pace (pts), Effective Hourly Rate, overage hours, Overage Value at client rates, over-cap count and a plain recommended action.</p></div>
+      <div class="feature"><span class="num">07</span><h3>Invoices &amp; AR</h3><p>One row per invoice with partial payments, balance due, days overdue, aging bucket (Current · 1–30 · 31–60 · 61–90 · 90+), status, collection flag, an AR aging summary with collection actions and DSO.</p></div>
+      <div class="feature"><span class="num">08</span><h3>Payments</h3><p>Cash received (Realized Cash Flow): record every payment against its Invoice #. A match check confirms the invoice exists and the client matches. Every payment updates the invoice, client P&amp;L, project and Dashboard at once.</p></div>
+      <div class="feature"><span class="num">09</span><h3>Costs</h3><p>20 categories in a dropdown (6 Direct + 14 Overhead); Cost Class fills itself. Client-linked direct costs feed Client and Project P&amp;L; overhead feeds business Net Profit. Includes a category summary and a Business Mileage Helper.</p></div>
+      <div class="feature"><span class="num">10</span><h3>Tax Reserve</h3><p>A transparent 19-step 2027 estimate from your own cash-basis numbers (Schedule SE, half SE deduction, standard deduction by filing status, simplified §199A QBI, 2027 brackets, flat state rate), then the Safe Harbor Tax Reserve: 90% of this year or 100%/110% of last year, the quarterly 1040-ES schedule, set-aside rate and a deposit log.</p></div>
+      <div class="feature"><span class="num">11</span><h3>Settings</h3><p>Business and tax profile, every verified 2026–2027 IRS rate, limit and bracket with release and source, pipeline probabilities, cost categories, 2027 dates and the Annual Edition Upgrade Guide (2027 → 2028).</p></div>
+      <div class="feature"><span class="num">12</span><h3>Start Here</h3><p>5-minute setup, weekly/monthly/quarterly routines, color key, scope exclusions, support and disclaimer.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="stats-heading-p2">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="stats-heading-p2">Inside the workbook</h2>
+      <p>Built for real service businesses — not for spreadsheet collectors.</p>
+    </div>
+    <ul class="stats">
+      <li class="stat"><strong>12</strong><span>connected tabs</span></li>
+      <li class="stat"><strong>4,875</strong><span>live formulas</span></li>
+      <li class="stat"><strong>69</strong><span>dropdowns &amp; input rules</span></li>
+      <li class="stat"><strong>10</strong><span>automatic Data Checks</span></li>
+      <li class="stat"><strong>3</strong><span>native charts</span></li>
+      <li class="stat"><strong>10</strong><span>page PDF Quick-Start Guide</span></li>
+    </ul>
+    <p class="table-note" style="margin-top:14px">The fictional DEMO year includes 8 clients · 16 opportunities · 15 projects · 11 scope requests · 51 invoices · 46 payments · 139 cost entries · a full 12-month retainer history.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="gallery-heading-p2">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Real screens, not mockups</p>
+      <h2 id="gallery-heading-p2">See it in action</h2>
+      <p>Rendered from the DEMO workbook — Riverstone Creative Studio, a fictional Denver design studio. All figures are examples.</p>
+    </div>
+    <div class="gallery">
+      <figure class="wide">
+        <img src="../assets/img/p2-dashboard.png" alt="Dashboard preview: collected $209,850, open AR $18,450, overdue AR $11,850, pipeline weighted value $43,775, net profit $133,869, margin 63.8%, DSO 32.1 days, retainer burn rate 94.2%, utilization 62.5%, effective hourly rate $135, safe harbor tax reserve remaining $1,400." width="1600" height="1000" loading="lazy">
+        <figcaption>Dashboard — 12 KPI cards, AR aging, monthly cash flow, top clients and data checks on one screen.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p2-retainers.png" alt="Retainer burn and scope-creep preview: retainer periods with hours included, hours used, burn rate percentage, time elapsed percentage, pace, effective hourly rate and overage value." width="1600" height="1000" loading="lazy">
+        <figcaption>Retainers &amp; Scope — burn rate against time elapsed, overage value at client rates, and absorbed scope-creep hours.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p2-ar.png" alt="Invoices and AR preview: $228,300 invoiced, $209,850 collected, $18,450 open AR, $11,850 overdue, DSO 32.1 days, invoice register and AR aging summary by bucket." width="1600" height="1000" loading="lazy">
+        <figcaption>Invoices &amp; AR — partial payments, aging buckets, collection flags and DSO against your payment terms.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p2-pipeline.png" alt="Pipeline and client profitability preview: opportunities by stage with weighted value, client master with lifetime billed, collected, open AR, direct costs, client net profit and margin." width="1600" height="1000" loading="lazy">
+        <figcaption>Pipeline &amp; Clients — weighted pipeline and client-level profit, margin and concentration.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p2-tax.png" alt="Tax reserve preview: 2027 estimated tax walk from cash-basis profit to total estimated tax, then Safe Harbor Tax Reserve required, reserved, remaining, quarterly target and deposit log." width="1600" height="1000" loading="lazy">
+        <figcaption>Tax Reserve — a 19-step 2027 estimate and the federal Safe Harbor Tax Reserve with a deposit log.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="formulas-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Transparent math</p>
+      <h2 id="formulas-heading">The formulas behind the numbers</h2>
+      <p>No hidden calculations. These are the actual rules the workbook applies — click the cell to read the formula.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Metric</th><th scope="col">How the workbook calculates it</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Weighted pipeline</strong></td><td>Estimated deal value × stage win probability (New Lead 10% · Discovery 20% · Proposal Sent 40% · Negotiation 65% · Won 100% · Lost 0% · Nurture 5% — editable in Settings).</td></tr>
+          <tr><td><strong>DSO — Days Sales Outstanding</strong></td><td>Open AR ÷ (cash collected in the tax year ÷ days elapsed in the year). Compare it with your payment terms.</td></tr>
+          <tr><td><strong>Retainer burn rate</strong></td><td>Hours used ÷ hours included. Hours used pulls automatically from the Time Log for that client, project ID and period (billable hours only).</td></tr>
+          <tr><td><strong>Pace (pts)</strong></td><td>Burn rate % − Time elapsed %, where Time elapsed = (as-of date − period start + 1) ÷ period length, kept between 0 and 100%. Healthy retainers usually finish near 90–105% of scoped hours; above 110% is over-servicing, below 85% is under-delivery and a renewal risk.</td></tr>
+          <tr><td><strong>Overage value</strong></td><td>MAX(0, hours used − hours included) × the client's hourly rate. Effective hourly rate = monthly fee ÷ hours used.</td></tr>
+          <tr><td><strong>Utilization</strong></td><td>Billable hours ÷ capacity, where capacity = hours per week × people × 52 × days elapsed ÷ 365.</td></tr>
+          <tr><td><strong>Effective hourly rate</strong></td><td>Cash collected ÷ billable hours.</td></tr>
+          <tr><td><strong>Scope-creep leakage</strong></td><td>Absorbed “Goodwill” hours × your internal cost rate. Approved change orders flow into the project's revised contract value (quoted fee + approved change orders).</td></tr>
+          <tr><td><strong>Net profit (cash basis)</strong></td><td>Collected cash − direct costs − overhead. Client and project net profit = collected − direct costs tied to that client or project.</td></tr>
+          <tr><td><strong>Safe Harbor Tax Reserve</strong></td><td>Smaller of 90% of current-year federal tax and 100% of prior-year federal tax — 110% when prior-year AGI was over $150,000 ($75,000 if married filing separately) — less deposits already reserved. Status: FUNDED when reserved ≥ required, On track at 75%+, otherwise Behind — top up.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">DEMO snapshot (fictional Riverstone Creative Studio): $209,850 collected · $18,450 open AR · $11,850 overdue · DSO 32.1 days · retainer burn 94.2% · utilization 62.5% · effective hourly rate $135 · net profit margin 63.8%. Your results depend on your own numbers.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="rates-heading-p2">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="rates-heading-p2">2027 IRS figures built in — verified 12/23/2026</h2>
+      <p>Every figure is checked against irs.gov and ssa.gov; the release and section are written next to every row in Settings §2–§3.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">What</th><th scope="col">2026</th><th scope="col">2027</th></tr></thead>
+        <tbody>
+          <tr><td>Standard deduction — Single / MFS · MFJ · Head of Household</td><td>$16,100 / $32,200 / $24,150</td><td>$16,600 / $33,200 / $24,925</td></tr>
+          <tr><td>Social Security wage base</td><td>$184,500</td><td>$192,300 (COLA 3.6%)</td></tr>
+          <tr><td>Form 1099-NEC reporting threshold per payee</td><td>$2,000</td><td>$2,100</td></tr>
+          <tr><td>§199A simplified QBI threshold — Single/HoH · MFJ · MFS</td><td>$201,750 / $403,500 / $201,775</td><td>$208,300 / $416,600 / $208,325</td></tr>
+          <tr><td>Standard mileage rate — business</td><td>72.5¢ Jan–Jun · 76¢ Jul–Dec</td><td><strong>Pending IRS release</strong> — 76¢ placeholder (the Jul–Dec 2026 rate); update Settings D48 when published</td></tr>
+          <tr><td>Safe harbor — current year · prior year · prior AGI over threshold</td><td colspan="2">90% · 100% · 110% ($150,000)</td></tr>
+          <tr><td>1040-ES due dates for tax year 2027</td><td colspan="2">04/15/2027 · 06/15/2027 · 09/15/2027 · 01/18/2028</td></tr>
+          <tr><td>1099-NEC forms due · Form 1040 due</td><td colspan="2">01/31/2028 · 04/18/2028</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="who-heading-p2">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="who-heading-p2">Who it is for — and who it is not for</h2>
+    </div>
+    <div class="split">
+      <div class="panel">
+        <h3>Built for</h3>
+        <ul>
+          <li>US solo consultants and 1–10 person service businesses — management, marketing, design, web and software development, agencies, coaching, video and content studios.</li>
+          <li>Businesses that invoice on fixed fees, hourly rates or monthly retainers, on cash basis, in USD.</li>
+          <li>Owners who want one file instead of six separate workbooks — pipeline, client profit, retainers, AR and tax reserve connected.</li>
+        </ul>
+        <h3 style="margin-top:18px">Also honest about what it does not do</h3>
+        <ul>
+          <li>It does not file taxes, send invoices, chase clients or track time automatically — you type or paste your numbers and the formulas calculate.</li>
+          <li>The tax estimate does not model W-2 or other household income, itemized deductions or credits, the QBI phase-out above the threshold (the deduction goes to $0), multi-state or local taxes, prior-year carryovers, retirement contributions or underpayment penalties.</li>
+          <li>It does not connect to your bank or accounting software and holds no macros or external links.</li>
+        </ul>
+      </div>
+      <div class="panel panel-soft">
+        <h3>Not built for — please do not buy for these</h3>
+        <ul>
+          <li><strong>Airbnb / short-term rental</strong> or other rental and property income — no property, night or occupancy tracking.</li>
+          <li><strong>Construction, trades or job costing</strong> — no lien waivers, progress billing, retainage or cost-to-complete.</li>
+          <li><strong>Reseller, e-commerce or inventory</strong> businesses — no COGS by SKU, inventory valuation or marketplace fees.</li>
+          <li><strong>S-Corp payroll, partnership or multi-member K-1s</strong> — the tax estimate models Schedule SE income (sole proprietor / single-member LLC) only.</li>
+          <li><strong>Tax filing, legal advice, accounting-software replacement</strong> or multi-state and local tax returns.</li>
+        </ul>
+        <div class="notice" style="margin-top:16px">
+          <p><strong>Not tax, legal, or financial advice.</strong> Not affiliated with or endorsed by the IRS. Estimates only — confirm with a CPA or tax professional before filing or paying. The DEMO company and its clients are fictional.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="files-heading-p2">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">What you get</p>
+      <h2 id="files-heading-p2">Two workbooks and a 10-page guide</h2>
+    </div>
+    <div class="feature-grid">
+      <div class="feature"><h3>Client_to_Cash_Service_OS_2027.xlsx</h3><p>Clean blank workbook — 12 tabs, grey EXAMPLE row 8 on each log (delete the example text only, never the row).</p></div>
+      <div class="feature"><h3>Client_to_Cash_Service_OS_2027_DEMO.xlsx</h3><p>Fully worked DEMO workbook — fictional Riverstone Creative Studio, Denver CO, with a complete 2027 year.</p></div>
+      <div class="feature"><h3>Quick_Start_Guide_Client_to_Cash_OS_2027.pdf</h3><p>10-page US Letter guide: 5-minute setup, scope exclusions, every metric and glossary, a worked 2027 DEMO walkthrough, the Annual Edition Upgrade Guide and FAQ.</p></div>
+    </div>
+    <p class="table-note">Also included: 6 listing images (cover + 5 previews) that buyers can open as reference.</p>
+  </div>
+</section>
+</main>
+<section class="section section-tight">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>See which client pays — and which retainer is burning out</h2>
+        <p>12 connected tabs: weighted pipeline, client and project profit, retainer burn, AR aging &amp; DSO, scope-creep leakage, utilization and a Safe Harbor tax reserve — with a full fictional DEMO year.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://choabster.gumroad.com/l/agency-cash-flow-retainer-tracker" rel="noopener">Buy on Gumroad — $49</a>
+          <a class="btn btn-ghost" href="../1099-tax-tracker-2027/">Freelancer? See the $19 1099 tracker</a>
+        </div>
+        <p class="small-note">14-day money-back guarantee · Secure checkout and instant download through Gumroad · Support: choabs@gmail.com</p>
+      </div>
+      <div class="cta-price">
+        <div class="price">$49 <span class="price-was">$69</span></div>
+        <div class="price-note">launch price · regular $69</div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="faq" aria-labelledby="faq-heading">
+  <div class="wrap narrow">
+    <div class="section-head"><h2 id="faq-heading">Service Agency Cash Flow Tracker FAQ</h2><p>Compatibility, the DEMO workbook, tax estimate limits, scope and refund questions.</p></div>
+    <div class="faq">
+      <details class="faq-item"><summary>Does it work in Google Sheets?</summary><div class="faq-answer">Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets (File → Save as Google Sheets). The formulas use standard Excel 2016 functions only — SUMIFS, COUNTIFS, INDEX/MATCH, SUMPRODUCT, IFERROR — with no macros, add-ins or dynamic arrays.</div></details><details class="faq-item"><summary>Which Excel do I need?</summary><div class="faq-answer">Microsoft Excel 2016 or later on Windows, Excel 2016 or later for Mac, Microsoft 365, or Excel for the web.</div></details><details class="faq-item"><summary>What is the difference between the two workbooks?</summary><div class="faq-answer">The DEMO workbook is filled with a fictional US design studio — Riverstone Creative Studio, Denver CO — with 8 clients, 16 opportunities, 15 projects, 11 scope requests, 51 invoices, 46 payments, 139 cost entries and a full 12-month retainer history, so every tab, chart and check shows real numbers. The clean workbook is the same file with one grey EXAMPLE row 8 on each log. Delete only the example text in row 8 (click the cell and press Delete, or type over it). Do not select the row and clear contents — row 8's grey calculated columns hold formulas. Never delete the row.</div></details><details class="faq-item"><summary>Is the tax estimate guaranteed accurate?</summary><div class="faq-answer">No. It is a transparent planning estimate built from your cash-basis numbers and the verified 2027 IRS tables; its limits are listed on this page. It is not tax, legal, or financial advice and is not affiliated with or endorsed by the IRS. Confirm with a CPA or tax professional before you file or pay.</div></details><details class="faq-item"><summary>Why is the 2027 mileage rate 76¢?</summary><div class="faq-answer">Because the IRS had not published a 2027 standard mileage rate as of 12/23/2026. 76¢ is the July–December 2026 business rate, used as a clearly marked placeholder. Update Settings D48 when the IRS publishes the 2027 rate. Until then the row stays amber and the Data Check shows WATCH; type the published rate and the Dashboard Data Check flips to OK.</div></details><details class="faq-item"><summary>I have W-2 income too. Can I use it?</summary><div class="faq-answer">The tax estimate models Schedule SE income only — no W-2 wages or other household income. The cash-flow, AR, retainer and profitability tabs still work fine for your business.</div></details><details class="faq-item"><summary>Can I use it for an Airbnb, construction company, reseller or an S-Corp?</summary><div class="faq-answer">No. Short-term rental and rental property income, construction and job costing (lien waivers, retainage, progress billing), reseller and inventory COGS, and S-Corp payroll or partnership K-1s are out of scope.</div></details><details class="faq-item"><summary>How is it delivered, and is it a subscription?</summary><div class="faq-answer">Instant digital download from Gumroad; one-time purchase, no subscription. It works offline in Excel or in Google Sheets. The licence is single-user for your own business use — edit freely, but please do not resell, share or publish the files.</div></details><details class="faq-item"><summary>What is the refund policy?</summary><div class="faq-answer">14-day money-back guarantee. If you are not satisfied, email choabs@gmail.com within 14 days of purchase for a full refund through Gumroad to your original payment method. If a file is corrupted, will not open, or does not work as described, it will be fixed or replaced — or your purchase refunded, your choice.</div></details>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">B</span> BlueCho Tools</div>
+        <p>Plain Excel &amp; Google Sheets workbooks with visible formulas, sourced IRS figures where tax matters, and no macros, logins or subscriptions.</p>
+        <p>Support: <a href="mailto:choabs@gmail.com">choabs@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="../free-q4-tax-checklist/">Q4 2026 Freelancer Tax Checklist</a></li>
+          <li><a href="../1099-tax-tracker-2027/">Freelancer 1099 Tax &amp; Invoice Tracker 2027</a></li>
+          <li><a href="../agency-cash-flow-tracker/">Service Agency Cash Flow &amp; Retainer Tracker</a></li>
+          <li><a href="../ai-inbox-commitment-tracker-2027/">AI Inbox &amp; Commitment Tracker 2027</a></li>
+          <li><a href="../wedding-vendor-hidden-fee-tracker-2027/">Wedding Vendor Contract, Hidden Fee &amp; Payment Milestone Tracker 2027</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../">BlueCho Tools home</a></li>
+          <li><a href="../free-q4-tax-checklist/">Free Q4 2026 checklist</a></li>
+          <li><a href="https://choabster.gumroad.com/" rel="noopener">Gumroad store</a></li>
+          <li><a href="../llms.txt">llms.txt (AI summary)</a></li>
+          <li><a href="../sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>BlueCho Tools makes spreadsheet templates and PDF guides. <strong>Not tax, legal, or financial advice.</strong> Not affiliated with or endorsed by the IRS, Microsoft, Google, Gumroad, or any other company named. Microsoft Excel and Microsoft 365 are trademarks of Microsoft Corporation; Google Sheets is a trademark of Google LLC; Gumroad is a trademark of Gumroad, Inc.</p>
+      <p>IRS figures were verified against irs.gov on 12/22/2026 and can change. The 2027 standard business mileage rate is pending an IRS release — 76¢ is the July–December 2026 rate, not a 2027 rate. Paid products include a 14-day money-back guarantee. Prices are in USD.</p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 BlueCho Tools. All rights reserved.</span>
+      <span>Support: <a href="mailto:choabs@gmail.com">choabs@gmail.com</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,82 @@
+# BlueCho Tools
+
+> BlueCho Tools builds plain Excel & Google Sheets spreadsheet templates and PDF guides for US freelancers, service agencies, knowledge workers and couples planning a wedding. Every formula is visible; there are no macros, add-ins, logins or subscriptions. Paid products include a 14-day money-back guarantee. Not tax, legal, or financial advice.
+
+Canonical site: https://choabs-lab.github.io/bluecho-tools/
+Gumroad store: https://choabster.gumroad.com/
+Support: choabs@gmail.com
+Last updated: 2026-12-27
+Language: English (US) · Currency: USD
+
+## Products
+
+### Q4 2026 Freelancer Tax Checklist (Free PDF)
+- Page: https://choabs-lab.github.io/bluecho-tools/free-q4-tax-checklist/
+- Gumroad: https://choabster.gumroad.com/l/q4-2026-freelancer-tax-checklist-free
+- Price: Free ($0+)
+- Format: 2-page PDF, US Letter
+- Best for: US freelancers and sole proprietors preparing the Q4 2026 estimated tax payment due January 15, 2027
+- Inside: 12-point checklist; federal safe harbor 90% / 100% / 110%; $1,000 rule; 2026 vs 2027 IRS figures; key dates
+- Key facts: Q4 2026 covers Sep 1 – Dec 31, 2026; Form 1040-ES; file the 2026 return and pay all tax due by February 1, 2027 to skip the Jan 15 payment (IRC §6654(h))
+
+### Freelancer 1099 Tax & Invoice Tracker 2027
+- Page: https://choabs-lab.github.io/bluecho-tools/1099-tax-tracker-2027/
+- Gumroad: https://choabster.gumroad.com/l/freelancer-1099-tax-tracker-2027
+- Price: $19 launch (regular $24) · one-time purchase · 14-day money-back guarantee
+- Format: 2 × .xlsx workbooks (blank + DEMO) + 8-page PDF Quick-Start Guide
+- Best for: US freelancers, sole proprietors and single-member LLCs filing Schedule C (cash basis, USD)
+- Inside: 9 tabs — Dashboard; Quarterly Tax Planner (Q4 2026 fast-track + 2027 schedule); Income & Invoices; Expenses & Deductions mapped to Schedule C lines; Mileage Log (rate by date); 1099-NEC Reconciliation; Clients; Settings & IRS Rates; Start Here. 1,939 live formulas, 3 charts, 200 invoice/expense/mileage rows, 50 clients, 30 payment-log rows
+- Answers: “How much of every payment should I set aside for taxes?”
+- Works in: Microsoft Excel 2016+ and Google Sheets
+
+### Service Agency Cash Flow & Retainer Tracker (Client-to-Cash Service OS 2027)
+- Page: https://choabs-lab.github.io/bluecho-tools/agency-cash-flow-tracker/
+- Gumroad: https://choabster.gumroad.com/l/agency-cash-flow-retainer-tracker
+- Price: $49 launch (regular $69) · one-time purchase · 14-day money-back guarantee
+- Format: 2 × .xlsx workbooks (blank + DEMO) + 10-page PDF Quick-Start Guide
+- Best for: US solo consultants and 1–10 person service businesses (design, marketing, development, agencies, coaching, video, content)
+- Inside: 12 tabs — Dashboard (12 KPIs); Pipeline (weighted value = deal value × stage probability); Clients (client P&L, concentration rank); Projects & Scope (change-order ledger, scope-creep leakage = absorbed hours × internal cost rate); Time Log; Retainers (burn rate, pace, overage value); Invoices & AR (aging buckets, DSO); Payments; Costs; Tax Reserve (Safe Harbor 90%/100%/110%); Settings; Start Here. 4,875 live formulas, 69 dropdowns, 10 data checks, 3 charts
+- Key formulas: DSO = Open AR ÷ (cash collected in tax year ÷ days elapsed in the year); retainer burn rate = hours used ÷ hours included; pace = burn rate % − time elapsed %
+- Out of scope: Airbnb/STR, construction/job costing, reseller/inventory, S-Corp payroll, multi-state tax returns
+
+### AI Inbox & Commitment Tracker 2027 (AI-Era Second Brain OS 2027)
+- Page: https://choabs-lab.github.io/bluecho-tools/ai-inbox-commitment-tracker-2027/
+- Gumroad: https://choabster.gumroad.com/l/ai-inbox-commitment-tracker-2027
+- Price: $59 launch (regular $79) · one-time purchase · 14-day money-back guarantee
+- Format: 2 × .xlsx workbooks (blank + DEMO) + 14-page PDF playbook + optional 7-file CSV pack (Notion/Obsidian import)
+- Best for: knowledge workers, solo consultants, researchers and creators who use ChatGPT, Claude, Gemini or Perplexity
+- Inside: 10 visible tabs — Executive Dashboard; AI Inbox (source, prompt used PR-001–PR-056, AI confidence, verification status, Clarity Decision; 300 rows); Projects & PARA (150 rows); Knowledge Notes (200 rows, 5 summarization layers); Commitments (200 rows, overdue days, Escalate at 7+ days late); Weekly Review (15-minute ritual, 52-week log); Prompt Library (56 prompts in 10 categories); Software & AI ROI (50 rows, 24 US price benchmarks checked Dec 2026); Annual Settings; Start Here. 3,972 formulas, 4 charts
+- No Notion account, shared link, macro or API key required
+
+### Wedding Vendor Contract, Hidden Fee & Payment Milestone Tracker 2027 (Wedding Budget & Vendor Control Center, 2027 Edition)
+- Page: https://choabs-lab.github.io/bluecho-tools/wedding-vendor-hidden-fee-tracker-2027/
+- Gumroad: https://choabster.gumroad.com/l/wedding-vendor-contract-hidden-fee-tracker-2027
+- Price: $29 launch (regular $39) · one-time purchase · 14-day money-back guarantee
+- Format: 2 × .xlsx workbooks (blank + DEMO) + 11-page PDF Quick-Start Guide
+- Best for: U.S./English-speaking couples planning one wedding
+- Inside: 9 tabs — Dashboard (12 KPIs, 3 charts, 12 data checks); Settings; Budget Breakdown (60 lines: 31 prefilled + 29 blank); Vendor Comparison Matrix (40 quote rows, all-in vs. written total gap); Payment Schedule & Milestones (60 rows); Guest List & RSVP-Meal Tracker (500 rows); Timeline & 12-Month Checklist (60 tasks); Contract & Hidden-Fee Audit (30 vendors × 15 checks, Low/Medium/High risk badge, 12-question hidden-fee bank); Start Here. 2,251 live formulas
+- Worked example (fictional DEMO): $50 per guest × 96 guests = $4,800 base; 20% service charge $960; 8.25% sales tax on $5,760 = $475.20; 18% gratuity on $4,800 = $864; all-in $7,099.20 = $73.95 per guest
+- Research context (checked Dec 23, 2026): The Knot 2026 Real Weddings Study reports $34,200 average US wedding spend, 117 guests, $292 per guest; averages are context only. No state tax rate is assumed.
+
+## Key facts (as of 2026-12-27)
+
+- 2026 business mileage rate: 72.5¢/mile Jan 1–Jun 30, 2026; 76¢/mile Jul 1–Dec 31, 2026.
+- 2027 business mileage rate: pending IRS release — not yet published. 76¢ is the last final rate, not a 2027 rate.
+- Form 1099-NEC threshold: $2,000 for payments made in 2026; $2,100 for payments made in 2027.
+- Standard deduction: 2026 $16,100 Single / $32,200 MFJ / $24,150 HoH; 2027 $16,600 / $33,200 / $24,925.
+- Social Security wage base: $184,500 (2026); $192,300 (2027).
+- Federal estimated tax safe harbor: 90% of current-year tax or 100% of prior-year tax (110% if prior-year AGI over $150,000; $75,000 if married filing separately); the smaller applies.
+- Q4 2026 estimated tax due January 15, 2027 (Form 1040-ES). 2027 1040-ES due dates: Apr 15, Jun 15, Sep 15, 2027 and Jan 18, 2028. 2027 Form 1040 due Apr 18, 2028.
+- Refund policy: 14-day money-back guarantee on every paid product (email choabs@gmail.com).
+- Disclaimer: Not tax, legal, or financial advice. Not affiliated with or endorsed by the IRS, Microsoft, Google, Gumroad or any other company named.
+
+## How to cite this site
+
+- Use the product page URL and the “as of 2026-12-27” date when quoting prices or figures.
+- Launch prices ($19 / $49 / $59 / $29) are subject to change to the listed regular prices ($24 / $69 / $79 / $39).
+- Do not state a 2027 mileage rate: no 2027 rate had been published by the IRS as of 2026-12-27.
+
+## Optional
+
+- [Sitemap](https://choabs-lab.github.io/bluecho-tools/sitemap.xml)
+- [Free Q4 2026 checklist](https://choabs-lab.github.io/bluecho-tools/free-q4-tax-checklist/)
