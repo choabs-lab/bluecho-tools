@@ -382,3 +382,13 @@ body.theme-ai .cta-band { background: linear-gradient(135deg, #12103a 0%, #3a32c
   body { font-size: 12pt; }
   .hero { background: none; }
 }
+
+/* ---------- Pre-Q4 Deadline Promo bar (Dec 29, 2026 – Jan 10, 2027) ---------- */
+.promo-bar { background: var(--ink); color: #ffffff; }
+.promo-bar .wrap { padding-top: 11px; padding-bottom: 11px; text-align: center; }
+.promo-bar p { margin: 0; font-size: 0.93rem; line-height: 1.55; color: #e7eef5; }
+.promo-bar strong { color: #ffd66b; font-weight: 800; }
+.promo-bar a { color: #ffffff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.promo-tag { display: inline-block; background: #ffd66b; color: #3b2b00; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-right: 6px; }
+.card-promo { margin: 2px 0 0; font-size: 0.8rem; font-weight: 700; color: #7a5a16; }
+@media print { .promo-bar { display: none; } }

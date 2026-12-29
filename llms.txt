@@ -22,7 +22,7 @@ Language: English (US) · Currency: USD
 ### Freelancer 1099 Tax & Invoice Tracker 2027
 - Page: https://choabs-lab.github.io/bluecho-tools/1099-tax-tracker-2027/
 - Gumroad: https://choabster.gumroad.com/l/freelancer-1099-tax-tracker-2027
-- Price: $19 launch (regular $24) · one-time purchase · 14-day money-back guarantee
+- Price: $9 through Jan 10, 2027 (regularly $19 — returns to $19 on Jan 11, 2027) · one-time purchase · 14-day money-back guarantee
 - Format: 2 × .xlsx workbooks (blank + DEMO) + 8-page PDF Quick-Start Guide
 - Best for: US freelancers, sole proprietors and single-member LLCs filing Schedule C (cash basis, USD)
 - Inside: 9 tabs — Dashboard; Quarterly Tax Planner (Q4 2026 fast-track + 2027 schedule); Income & Invoices; Expenses & Deductions mapped to Schedule C lines; Mileage Log (rate by date); 1099-NEC Reconciliation; Clients; Settings & IRS Rates; Start Here. 1,939 live formulas, 3 charts, 200 invoice/expense/mileage rows, 50 clients, 30 payment-log rows
@@ -73,7 +73,7 @@ Language: English (US) · Currency: USD
 ## How to cite this site
 
 - Use the product page URL and the “as of 2026-12-29” date when quoting prices or figures (IRS facts updated 2026-12-29).
-- Launch prices ($19 / $49 / $59 / $29) are subject to change to the listed regular prices ($24 / $69 / $79 / $39).
+- The Freelancer 1099 Tax & Invoice Tracker 2027 is $9 through Jan 10, 2027 (returns to $19 on Jan 11, 2027; regular price $19). Launch prices for the other paid tools ($49 / $59 / $29) are subject to change to the listed regular prices ($69 / $79 / $39).
 - The 2027 mileage rate is 76.5¢/mile (IRS Notice 2027-2, Dec 28, 2026); quote it with that source and release date.
 
 ## Optional
