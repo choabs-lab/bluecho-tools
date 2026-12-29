@@ -5,7 +5,7 @@
 Canonical site: https://choabs-lab.github.io/bluecho-tools/
 Gumroad store: https://choabster.gumroad.com/
 Support: choabs@gmail.com
-Last updated: 2026-12-27
+Last updated: 2026-12-29
 Language: English (US) · Currency: USD
 
 ## Products
@@ -58,10 +58,10 @@ Language: English (US) · Currency: USD
 - Worked example (fictional DEMO): $50 per guest × 96 guests = $4,800 base; 20% service charge $960; 8.25% sales tax on $5,760 = $475.20; 18% gratuity on $4,800 = $864; all-in $7,099.20 = $73.95 per guest
 - Research context (checked Dec 23, 2026): The Knot 2026 Real Weddings Study reports $34,200 average US wedding spend, 117 guests, $292 per guest; averages are context only. No state tax rate is assumed.
 
-## Key facts (as of 2026-12-27)
+## Key facts (as of 2026-12-29)
 
 - 2026 business mileage rate: 72.5¢/mile Jan 1–Jun 30, 2026; 76¢/mile Jul 1–Dec 31, 2026.
-- 2027 business mileage rate: pending IRS release — not yet published. 76¢ is the last final rate, not a 2027 rate.
+- 2027 business mileage rate: 76.5¢/mile ($0.765), effective Jan 1, 2027 — IRS Notice 2027-2 (IR-2026-155), released Dec 28, 2026. The Freelancer 1099 Tax & Invoice Tracker 2027 has it built in at Settings D14.
 - Form 1099-NEC threshold: $2,000 for payments made in 2026; $2,100 for payments made in 2027.
 - Standard deduction: 2026 $16,100 Single / $32,200 MFJ / $24,150 HoH; 2027 $16,600 / $33,200 / $24,925.
 - Social Security wage base: $184,500 (2026); $192,300 (2027).
@@ -72,9 +72,9 @@ Language: English (US) · Currency: USD
 
 ## How to cite this site
 
-- Use the product page URL and the “as of 2026-12-27” date when quoting prices or figures.
+- Use the product page URL and the “as of 2026-12-29” date when quoting prices or figures (IRS facts updated 2026-12-29).
 - Launch prices ($19 / $49 / $59 / $29) are subject to change to the listed regular prices ($24 / $69 / $79 / $39).
-- Do not state a 2027 mileage rate: no 2027 rate had been published by the IRS as of 2026-12-27.
+- The 2027 mileage rate is 76.5¢/mile (IRS Notice 2027-2, Dec 28, 2026); quote it with that source and release date.
 
 ## Optional
 
