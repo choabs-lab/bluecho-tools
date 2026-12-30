@@ -178,6 +178,24 @@ small { font-size: 0.86rem; }
 .trust-line li { display: inline-flex; align-items: center; gap: 6px; margin: 0; }
 .trust-line li::before { content: "✓"; color: var(--ok); font-weight: 800; }
 
+/* ---------- Trust bar (added Dec 30, 2026) ---------- */
+.trust-band { padding: 20px 0 0; }
+.trust-band .trust-bar { margin: 0; }
+.trust-bar {
+  display: flex; align-items: flex-start; gap: 12px;
+  margin: 0 0 24px; padding: 14px 18px;
+  background: var(--accent-soft); color: var(--ink-2);
+  border: 1px solid var(--accent-line); border-left: 4px solid var(--accent);
+  border-radius: var(--radius-sm);
+  font-size: 0.97rem; font-weight: 650; line-height: 1.55;
+}
+.trust-bar::before {
+  content: "✓"; flex: none;
+  width: 22px; height: 22px; margin-top: 1px; border-radius: 999px;
+  display: inline-grid; place-items: center;
+  background: var(--accent); color: #ffffff; font-size: 0.78rem; font-weight: 800;
+}
+
 /* ---------- Sections ---------- */
 .section { padding: 64px 0; }
 .section-soft { background: var(--bg-soft); border-top: 1px solid var(--line-soft); border-bottom: 1px solid var(--line-soft); }
@@ -380,6 +398,7 @@ body.theme-contractor .cta-band { background: linear-gradient(135deg, #1e1608 0%
   .card-links .btn-sm { width: auto; }
   th, td { padding: 10px 12px; }
   .price { font-size: 1.8rem; }
+  .trust-bar { padding: 12px 14px; font-size: 0.93rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
