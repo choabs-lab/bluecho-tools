@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Household CFO 2027 — Paycheck, Debt Payoff &amp; Net-Worth OS (Excel + Google Sheets)</title>
+<meta name="description" content="Turn every paycheck into a plan: pay-period allocation, a 30-category 12-month budget, Snowball vs Avalanche debt payoff in a 120-month simulation, an emergency runway and one dashboard. $29 intro through Jan 31, 2027 (then $39). 14-day money-back guarantee.">
+<link rel="canonical" href="https://choabs-lab.github.io/bluecho-tools/household-cfo-2027/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b1b2b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BlueCho Tools">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Household CFO 2027 — Paycheck, Debt Payoff &amp; Net-Worth OS (Excel + Google Sheets)">
+<meta property="og:description" content="Turn every paycheck into a plan: pay-period allocation, a 30-category 12-month budget, Snowball vs Avalanche debt payoff in a 120-month simulation, an emergency runway and one dashboard. $29 intro through Jan 31, 2027 (then $39). 14-day money-back guarantee.">
+<meta property="og:url" content="https://choabs-lab.github.io/bluecho-tools/household-cfo-2027/">
+<meta property="og:image" content="https://choabs-lab.github.io/bluecho-tools/assets/img/p5-cover.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Household CFO 2027 — Paycheck, Debt Payoff &amp; Net-Worth OS cover with the fictional DEMO household snapshot.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Household CFO 2027 — Paycheck, Debt Payoff &amp; Net-Worth OS (Excel + Google Sheets)">
+<meta name="twitter:description" content="Turn every paycheck into a plan: pay-period allocation, a 30-category 12-month budget, Snowball vs Avalanche debt payoff in a 120-month simulation, an emergency runway and one dashboard. $29 intro through Jan 31, 2027 (then $39). 14-day money-back guarantee.">
+<meta name="twitter:image" content="https://choabs-lab.github.io/bluecho-tools/assets/img/p5-cover.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://choabs-lab.github.io/bluecho-tools/household-cfo-2027/#product",
+  "name": "Household CFO 2027 — Paycheck, Debt Payoff & Net-Worth OS for Excel & Google Sheets (Snowball vs Avalanche)",
+  "description": "Household CFO 2027 — Paycheck, Debt Payoff & Net-Worth OS: an 8-tab Excel and Google Sheets workbook with a paycheck planner, a 30-category 12-month budget, a 500-row transaction ledger, a Snowball vs Avalanche debt payoff simulation over 120 months, a net-worth and emergency-runway tracker, a 16-point Data Health Check, a fictional DEMO workbook and a 9-page PDF guide.",
+  "url": "https://choabs-lab.github.io/bluecho-tools/household-cfo-2027/",
+  "image": [
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p5-cover.png",
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p5-dashboard.png",
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p5-debt.png"
+  ],
+  "sku": "BC-HHCFO-2027",
+  "brand": {
+    "@type": "Brand",
+    "name": "BlueCho Tools"
+  },
+  "category": "Business & Money > Personal Finance",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://choabster.gumroad.com/l/household-cfo-2027",
+    "price": "29",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "BlueCho Tools",
+      "url": "https://choabs-lab.github.io/bluecho-tools/"
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 14,
+      "merchantReturnLink": "https://choabster.gumroad.com/l/household-cfo-2027"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Household CFO 2027 work in Google Sheets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Upload the .xlsx to Google Drive and open it with Google Sheets (File → Import). It is built for Excel 2016+/Microsoft 365 first, using only classic functions (SUMIFS, COUNTIFS, INDEX/MATCH, IFERROR, SUMPRODUCT, EDATE, ROUNDUP, FIXED) that Google Sheets also supports. After a Google Sheets import, confirm that the drop-down lists and conditional formatting carried over — native Excel charts and conditional colours can look slightly different."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need Excel 2016 or newer? Are there macros or add-ins?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Excel 2016, 2019, 2021 or Microsoft 365 all work (Windows or Mac). The workbook deliberately avoids XLOOKUP, LET, LAMBDA, FILTER, SORT, IFS, SWITCH, TEXTJOIN, MINIFS and MAXIFS so it does not depend on a newer Excel. It is a plain .xlsx workbook plus a PDF guide — no macros, no add-ins, no account and nothing to enable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my financial data uploaded anywhere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. BlueCho collects nothing: no account, no cloud sync, no server and no tracking scripts. The file is a local spreadsheet and stays on your device unless you choose to upload it to a cloud service such as Google Sheets, OneDrive or iCloud (that provider's terms apply). We never collect, view or store the personal or financial data you enter into your copy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between the Blank and DEMO copies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Blank copy has the same 8 tabs and starter categories with zero balances. The DEMO copy is the same workbook filled with a fictional 2027 household ( The Rivera Household, Denver ) so you can see every calculation working — it is clearly labelled SAMPLE DATA — DEMO COPY."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many categories, debts and transactions can I enter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "30 budget categories · 10 accounts · 15 debts · 52 income deposits · 500 transactions · 10 sinking-fund goals · 12 monthly net-worth snapshots. Every table shows its last editable row and a limit marker."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the Snowball vs Avalanche comparison work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both strategies run a 120-month monthly simulation: each active debt is charged APR ÷ 12, pays its minimum plus any manual extra, and the Extra Debt Payoff budget plus the minimums freed by paid-off debts go to the target debt of that strategy — smallest balance for Snowball, highest APR for Avalanche. The comparison shows months to debt-free and total interest for both."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the simulation's assumptions and limits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The minimum payment you enter is held fixed for the whole simulation (real credit-card minimums are often a percentage of the balance and fall as the balance drops, which makes real payoff slower); interest is applied monthly at APR ÷ 12 (no daily compounding); promotional or teaser APRs, fees, late charges, rate changes and new purchases are not modelled. Results are planning estimates only — your lender statements and payoff quotes are the authority. This is not financial advice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if a debt has 0% APR or a payment below the monthly interest?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both cases are guarded. 0% APR uses months = ROUNDUP(balance ÷ payment, 0). A payment at or below the monthly interest is flagged “Below interest”. In the 120-month simulation that balance grows while other debts are being paid and joins the pool once they are cleared; if it still cannot clear in 120 months, the comparison reports “>120”. There are no #DIV/0!, #NUM! or #VALUE! cells."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is a transaction not counted in the budget?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check Type and Status: Type = Transfer (moving money between your own accounts, for example paying a credit card) and Status = Planned are excluded from budget actuals by design. A negative amount is treated as a refund and reduces that category's actual."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I reuse the file for 2028?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 2027 edition is fixed to calendar 2027 — the Settings “Plan year” cell is a slate label reading 2027, and the monthly columns, income summary and net-worth tracker use 2027 dates. A transaction or deposit dated outside 2027 is flagged and excluded from the 2027 totals. For 2028, a new edition is needed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the refund policy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "14-day money-back guarantee. If you find a defect, a broken file or a mismatch with the listing, email choabs@gmail.com within 14 days of purchase for a full refund through Gumroad to your original payment method."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "BlueCho Tools",
+      "item": "https://choabs-lab.github.io/bluecho-tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Household CFO 2027",
+      "item": "https://choabs-lab.github.io/bluecho-tools/household-cfo-2027/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="theme-cfo">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="BlueCho Tools home">
+      <span class="brand-mark" aria-hidden="true">B</span>
+      <span class="brand-text">BlueCho <strong>Tools</strong></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../#products">All tools</a>
+      <a href="../free-q4-tax-checklist/">Free checklist</a>
+      <a class="nav-hide-sm" href="../#faq">FAQ</a>
+      <a class="nav-cta" href="https://choabster.gumroad.com/" rel="noopener">Gumroad store</a>
+    </nav>
+  </div>
+</header>
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <div class="wrap"><ol><li><a href="../">BlueCho Tools</a></li><li aria-current="page">Household CFO 2027</li></ol></div>
+</nav>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Household CFO · 2027 edition · Excel + Google Sheets</p>
+      <h1>Household CFO 2027 — Paycheck, Debt Payoff &amp; Net-Worth OS</h1>
+      <p class="lead">Most budget spreadsheets show you what you already spent. Household CFO 2027 answers the question that actually changes your month: <strong>this pay period, where does every dollar go?</strong> Eight connected tabs turn your paychecks into a per-paycheck plan, a 12-month category budget, a real Snowball-vs-Avalanche debt payoff simulation, an emergency runway in months and one dashboard — in Excel or Google Sheets.</p>
+      <ul class="pills">
+        <li class="pill">8 tabs</li>
+        <li class="pill">30 budget categories</li>
+        <li class="pill">500-row ledger</li>
+        <li class="pill">15 debts · 120-month simulation</li>
+        <li class="pill">16-point Data Health Check</li>
+        <li class="pill">DEMO + blank workbook</li>
+      </ul>
+      <div class="price-row">
+        <span class="price">$29</span>
+        <span class="price-note">Introductory price through Jan 31, 2027 · $39 from Feb 1, 2027 · one-time purchase</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://choabster.gumroad.com/l/household-cfo-2027" rel="noopener">Buy on Gumroad — $29</a>
+        <a class="btn btn-ghost" href="../">See all BlueCho tools</a>
+      </div>
+      <ul class="trust-line">
+        <li>14-day money-back guarantee</li>
+        <li>Instant download</li>
+        <li>Excel 2016+ &amp; Google Sheets</li>
+        <li>Support: choabs@gmail.com</li>
+      </ul>
+    </div>
+    <figure class="hero-media">
+      <img src="../assets/img/p5-cover.png" alt="Household CFO 2027 cover — Paycheck, Debt Payoff & Net-Worth OS; DEMO snapshot: monthly take-home $8,088, savings rate 26.1%, total debt $25,020, net worth $55,980, debt-free in 26 months." width="1280" height="720">
+      <figcaption>Household CFO 2027 — cover with the fictional Rivera Household DEMO snapshot (SAMPLE DATA — DEMO COPY).</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="tabs-heading-p5">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">What it does</p>
+      <h2 id="tabs-heading-p5">Eight connected tabs around one question</h2>
+      <p>“This paycheck just landed — what does it have to cover, and what is left?” Type a transaction once; the budget, the dashboard, the debt simulation and the net-worth tracker all read the same log.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature"><span class="num">01</span><h3>Start Here</h3><p>The 20-minute setup checklist, colour legend, tab map, row limits and the full legal and privacy notices.</p></div>
+      <div class="feature"><span class="num">02</span><h3>Dashboard</h3><p>Six live KPIs — Monthly Take-Home, Monthly Outflows, Savings Rate, Emergency Runway, Total Debt, Net Worth — a context-only comparison with official U.S. benchmark data, a 16-point Data Health Check and two native charts (Plan vs Actual by month, Net Worth trend).</p></div>
+      <div class="feature"><span class="num">03</span><h3>Settings</h3><p>Household profile, pay frequency (biweekly / semi-monthly / monthly / irregular), debt strategy, 30 editable budget category slots (25 starter categories included) with monthly plans, 10 accounts and 9 editable benchmark values.</p></div>
+      <div class="feature"><span class="num">04</span><h3>Paycheck Planner</h3><p>A 52-deposit income log (biweekly, monthly and freelance deposits side by side) plus a paycheck-to-bills allocation table: Fixed Bills, Variable Living, Debt Minimums, Extra Debt Payoff, Savings &amp; Sinking Funds — and exactly what is unallocated per pay period.</p></div>
+      <div class="feature"><span class="num">05</span><h3>Monthly Budget</h3><p>30 categories × 12 months of actuals pulled automatically from Transactions and your Savings transfers, variance $ and %, Over-budget / At plan / Watch / On track status, and a month-by-month Plan vs Actual summary.</p></div>
+      <div class="feature"><span class="num">06</span><h3>Transactions</h3><p>A clean 500-row ledger: date, month formula, account, type, category dropdown, payee, amount, status, cleared, notes. Planned rows and Transfers are excluded from the budget by design; every total is scoped to 2027, with out-of-year rows listed separately.</p></div>
+      <div class="feature"><span class="num">07</span><h3>Debt Payoff</h3><p>Up to 15 debts with formula-driven Snowball and Avalanche ranks (the strategy switch is one cell), a real 120-month monthly simulation with rollover, per-debt payoff months and interest, and a total-interest comparison of both strategies.</p></div>
+      <div class="feature"><span class="num">08</span><h3>Net Worth &amp; Runway</h3><p>12 monthly snapshots of assets vs liabilities with net worth and monthly change, your Emergency Runway in months (liquid cash ÷ average essential outflow) with target and gap, and 10 sinking-fund goals.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="stats-heading-p5">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="stats-heading-p5">Inside the workbook</h2>
+      <p>Capacity is built in — and a hidden calculation engine does the heavy lifting so the visible tabs stay readable.</p>
+    </div>
+    <ul class="stats">
+      <li class="stat"><strong>8</strong><span>connected tabs (+1 hidden calc engine)</span></li>
+      <li class="stat"><strong>30</strong><span>budget categories · 10 accounts</span></li>
+      <li class="stat"><strong>500</strong><span>transaction rows · 52 income deposits</span></li>
+      <li class="stat"><strong>15</strong><span>debts · 120-month Snowball &amp; Avalanche simulation</span></li>
+      <li class="stat"><strong>16</strong><span>data checks · 2 native charts</span></li>
+      <li class="stat"><strong>9</strong><span>page PDF Quick Start Guide</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="gallery-heading-p5">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Rendered from the DEMO workbook</p>
+      <h2 id="gallery-heading-p5">See it in action</h2>
+      <p>The DEMO is a fictional 2027 household — The Rivera Household, Denver — labelled SAMPLE DATA — DEMO COPY. Every figure is invented for illustration.</p>
+    </div>
+    <div class="gallery">
+      <figure class="wide">
+        <img src="../assets/img/p5-dashboard.png" alt="Dashboard preview: Monthly Take-Home $8,088, Monthly Outflows $5,976, Savings Rate 26.1%, Emergency Runway 3.7 months, Total Debt $25,020, Net Worth $55,980, a five-benchmark comparison table and a 16-point Data Health Check." width="1600" height="1000" loading="lazy">
+        <figcaption>Dashboard — six live KPIs, context benchmarks and the 16-point Data Health Check on one screen.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p5-paycheck.png" alt="Paycheck Planner preview: 52-deposit income log and paycheck-to-bills allocation table covering Fixed Bills, Variable Living, Debt Minimums, Extra Debt Payoff and Savings, with the unallocated amount per pay period." width="1600" height="1000" loading="lazy">
+        <figcaption>Paycheck Planner — every deposit logged, and each paycheck allocated to bills, living, debt and savings.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p5-debt.png" alt="Debt Payoff preview: up to 15 debts ranked for Snowball and Avalanche, a 120-month monthly simulation with rollover, per-debt payoff months and interest, and a total-interest comparison." width="1600" height="1000" loading="lazy">
+        <figcaption>Debt Payoff — Snowball and Avalanche ranked side by side, with a real 120-month simulation and total-interest comparison.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p5-networth.png" alt="Net Worth and Runway preview: 12 monthly snapshots of assets and liabilities, net worth and monthly change, emergency runway in months with target and gap, and sinking-fund goals." width="1600" height="1000" loading="lazy">
+        <figcaption>Net Worth &amp; Runway — 12 monthly snapshots, emergency runway in months and sinking-fund goals.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="math-heading-p5">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Transparent math</p>
+      <h2 id="math-heading-p5">The math, in plain English</h2>
+      <p>Click any result cell and read the formula. The Dashboard, the budget and the debt simulation are all built from these rules:</p>
+    </div>
+    <div class="split">
+      <div class="panel">
+        <h3>From paycheck to plan</h3>
+        <ul>
+          <li><strong>Monthly Take-Home</strong> — average monthly net income from your deposits.</li>
+          <li><strong>Monthly Outflows</strong> — average monthly spending (expense only).</li>
+          <li><strong>Savings Rate</strong> — (take-home − outflows) ÷ take-home.</li>
+          <li><strong>Emergency Runway</strong> — liquid cash ÷ average essential outflow, in months, with target and gap.</li>
+          <li><strong>Total Debt</strong> — the sum of Debt Payoff balances, with a balance-weighted APR.</li>
+          <li><strong>Net Worth</strong> — the latest Net Worth &amp; Runway snapshot: assets minus liabilities.</li>
+        </ul>
+      </div>
+      <div class="panel panel-soft">
+        <h3>How Snowball and Avalanche are really simulated</h3>
+        <ul>
+          <li>Each active debt is charged <strong>APR ÷ 12</strong> monthly interest, then pays its minimum plus any manual extra.</li>
+          <li>The <strong>Extra Debt Payoff budget</strong> plus the minimums freed by paid-off debts go to the target debt: <strong>smallest balance</strong> for Snowball, <strong>highest APR</strong> for Avalanche.</li>
+          <li>The simulation runs month by month for up to <strong>120 months</strong> and reports months to debt-free and total interest for both strategies.</li>
+          <li>0% APR debts are handled separately; a payment at or below monthly interest is flagged “Below interest”; an unreachable balance reports “&gt;120”.</li>
+        </ul>
+        <div class="notice" style="margin-top:16px">
+          <p><strong>DEMO example (fictional):</strong> Avalanche finishes in 26 months with $1,747 interest; Snowball finishes in 26 months with $1,938 interest — $191 more. Your own numbers will differ.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="research-heading-p5">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Reference context — not targets</p>
+      <h2 id="research-heading-p5">Official U.S. benchmarks, sourced</h2>
+      <p>Nine editable benchmark values are stored in Settings (rows 68–76), each with its source and verification date (2026-12-30). Five are compared with your household on the Dashboard; all nine are context only.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Benchmark (context only)</th><th scope="col" class="num">Value</th><th scope="col">Source</th></tr></thead>
+        <tbody>
+          <tr><td>Average annual household expenditures (all consumer units)</td><td class="num">$78,535</td><td>U.S. Bureau of Labor Statistics — Consumer Expenditures 2024</td></tr>
+          <tr><td>Housing share of total spending</td><td class="num">33.4%</td><td>BLS — Consumer Expenditures 2024, Table B</td></tr>
+          <tr><td>Transportation share of total spending</td><td class="num">17.0%</td><td>BLS — Consumer Expenditures 2024, Table B</td></tr>
+          <tr><td>Food share of total spending</td><td class="num">12.9%</td><td>BLS — Consumer Expenditures 2024, Table B</td></tr>
+          <tr><td>Adults who would cover a $400 emergency expense with cash or its equivalent</td><td class="num">63.0%</td><td>Federal Reserve — Report on the Economic Well-Being of U.S. Households in 2025 (SHED 2025)</td></tr>
+          <tr><td>Total U.S. household debt · credit card balances</td><td class="num">$19.105T · $1.285T</td><td>Federal Reserve Bank of New York — Household Debt and Credit Report, Q3 2026</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">Historical national averages shown for context only — not personalized targets, tax advice or recommendations. Edit any value if a newer official release is published.</p>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="who-heading-p5">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="who-heading-p5">Who it is for — and who it is not for</h2>
+    </div>
+    <div class="split">
+      <div class="panel">
+        <h3>It is for you if…</h3>
+        <ul>
+          <li>You are a dual-income U.S. household or couple who wants one shared money view.</li>
+          <li>You are a freelancer or irregular-income earner who needs a per-paycheck plan.</li>
+          <li>You are paying off credit cards, auto, student or personal loans and want to compare Snowball vs Avalanche honestly.</li>
+          <li>You tried a budgeting app and quit because bank, card and cash never agreed.</li>
+          <li>You prefer a local spreadsheet with visible formulas and no subscription.</li>
+        </ul>
+      </div>
+      <div class="panel panel-soft">
+        <h3>It is not for you if…</h3>
+        <ul>
+          <li>You want live bank sync — this is a local spreadsheet, not an app.</li>
+          <li>You need tax filing, investment, legal or insurance advice — it is an educational planner.</li>
+          <li>You need multi-currency conversion or non-U.S. tax systems — one currency symbol per copy, U.S. context.</li>
+          <li>You need a 2028 calendar — the 2027 edition is fixed to calendar 2027.</li>
+        </ul>
+        <div class="notice" style="margin-top:16px">
+          <p><strong>Important limits:</strong> the debt simulation holds the minimum payment fixed, uses monthly APR ÷ 12 interest and does not model teaser rates, fees, late charges, rate changes or new purchases. DEMO figures are fictional. Not financial advice.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="files-heading-p5">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">What you get</p>
+      <h2 id="files-heading-p5">Two workbooks and a 9-page guide</h2>
+    </div>
+    <div class="feature-grid">
+      <div class="feature"><h3>Household_CFO_OS_2027.xlsx</h3><p>Clean blank workbook — 8 tabs plus 1 hidden calculation engine (no password locks), starter budget categories and zero balances.</p></div>
+      <div class="feature"><h3>Household_CFO_OS_2027_DEMO.xlsx</h3><p>The same workbook filled with a fictional 2027 household (SAMPLE DATA — DEMO COPY): 44 deposits, 320 transactions, 6 debts, 12 net-worth snapshots and 6 sinking-fund goals.</p></div>
+      <div class="feature"><h3>Quick_Start_Guide_Household_CFO_2027.pdf</h3><p>9-page US Letter guide: setup, a tab-by-tab tour, the formulas, worked DEMO examples, FAQ, legal and privacy notices.</p></div>
+    </div>
+    <div class="notice notice-accent" style="margin-top:24px">
+      <p><strong>Two workbooks included:</strong> a clean one to start fresh and a DEMO workbook filled with a fictional household so you can learn by looking. Seller: BlueCho (individual digital creator, not a registered business entity), Republic of Korea. Contact: choabs@gmail.com. Gumroad acts as merchant of record for payment processing, checkout, and applicable indirect taxes.</p>
+    </div>
+  </div>
+</section>
+</main>
+<section class="section section-tight">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>Turn every paycheck into a plan</h2>
+        <p>Paycheck allocation, a 12-month category budget, a real Snowball vs Avalanche simulation, an emergency runway and one dashboard — with a fictional DEMO household to learn from.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://choabster.gumroad.com/l/household-cfo-2027" rel="noopener">Buy on Gumroad — $29</a>
+          <a class="btn btn-ghost" href="../">See all BlueCho tools</a>
+        </div>
+        <p class="small-note">14-day money-back guarantee · Secure checkout and instant download through Gumroad · Support: choabs@gmail.com</p>
+      </div>
+      <div class="cta-price">
+        <div class="price">$29 </div>
+        <div class="price-note">intro price through Jan 31, 2027 · then $39</div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="faq" aria-labelledby="faq-heading">
+  <div class="wrap narrow">
+    <div class="section-head"><h2 id="faq-heading">Household CFO 2027 FAQ</h2><p>Google Sheets, Excel versions, privacy, the debt simulation's assumptions, row limits and refund questions.</p></div>
+    <div class="faq">
+      <details class="faq-item"><summary>Does Household CFO 2027 work in Google Sheets?</summary><div class="faq-answer">Yes. Upload the .xlsx to Google Drive and open it with Google Sheets (File → Import). It is built for Excel 2016+/Microsoft 365 first, using only classic functions (SUMIFS, COUNTIFS, INDEX/MATCH, IFERROR, SUMPRODUCT, EDATE, ROUNDUP, FIXED) that Google Sheets also supports. After a Google Sheets import, confirm that the drop-down lists and conditional formatting carried over — native Excel charts and conditional colours can look slightly different.</div></details><details class="faq-item"><summary>Do I need Excel 2016 or newer? Are there macros or add-ins?</summary><div class="faq-answer">Excel 2016, 2019, 2021 or Microsoft 365 all work (Windows or Mac). The workbook deliberately avoids XLOOKUP, LET, LAMBDA, FILTER, SORT, IFS, SWITCH, TEXTJOIN, MINIFS and MAXIFS so it does not depend on a newer Excel. It is a plain .xlsx workbook plus a PDF guide — no macros, no add-ins, no account and nothing to enable.</div></details><details class="faq-item"><summary>Is my financial data uploaded anywhere?</summary><div class="faq-answer">No. BlueCho collects nothing: no account, no cloud sync, no server and no tracking scripts. The file is a local spreadsheet and stays on your device unless you choose to upload it to a cloud service such as Google Sheets, OneDrive or iCloud (that provider's terms apply). We never collect, view or store the personal or financial data you enter into your copy.</div></details><details class="faq-item"><summary>What is the difference between the Blank and DEMO copies?</summary><div class="faq-answer">The Blank copy has the same 8 tabs and starter categories with zero balances. The DEMO copy is the same workbook filled with a fictional 2027 household (<strong>The Rivera Household, Denver</strong>) so you can see every calculation working — it is clearly labelled SAMPLE DATA — DEMO COPY.</div></details><details class="faq-item"><summary>How many categories, debts and transactions can I enter?</summary><div class="faq-answer">30 budget categories · 10 accounts · 15 debts · 52 income deposits · 500 transactions · 10 sinking-fund goals · 12 monthly net-worth snapshots. Every table shows its last editable row and a limit marker.</div></details><details class="faq-item"><summary>How does the Snowball vs Avalanche comparison work?</summary><div class="faq-answer">Both strategies run a 120-month monthly simulation: each active debt is charged APR ÷ 12, pays its minimum plus any manual extra, and the Extra Debt Payoff budget plus the minimums freed by paid-off debts go to the target debt of that strategy — smallest balance for Snowball, highest APR for Avalanche. The comparison shows months to debt-free and total interest for both.</div></details><details class="faq-item"><summary>What are the simulation&#x27;s assumptions and limits?</summary><div class="faq-answer">The minimum payment you enter is held fixed for the whole simulation (real credit-card minimums are often a percentage of the balance and fall as the balance drops, which makes real payoff slower); interest is applied monthly at APR ÷ 12 (no daily compounding); promotional or teaser APRs, fees, late charges, rate changes and new purchases are not modelled. Results are planning estimates only — your lender statements and payoff quotes are the authority. This is not financial advice.</div></details><details class="faq-item"><summary>What if a debt has 0% APR or a payment below the monthly interest?</summary><div class="faq-answer">Both cases are guarded. 0% APR uses months = ROUNDUP(balance ÷ payment, 0). A payment at or below the monthly interest is flagged “Below interest”. In the 120-month simulation that balance grows while other debts are being paid and joins the pool once they are cleared; if it still cannot clear in 120 months, the comparison reports “>120”. There are no #DIV/0!, #NUM! or #VALUE! cells.</div></details><details class="faq-item"><summary>Why is a transaction not counted in the budget?</summary><div class="faq-answer">Check Type and Status: Type = Transfer (moving money between your own accounts, for example paying a credit card) and Status = Planned are excluded from budget actuals by design. A negative amount is treated as a refund and reduces that category's actual.</div></details><details class="faq-item"><summary>Can I reuse the file for 2028?</summary><div class="faq-answer">The 2027 edition is fixed to calendar 2027 — the Settings “Plan year” cell is a slate label reading 2027, and the monthly columns, income summary and net-worth tracker use 2027 dates. A transaction or deposit dated outside 2027 is flagged and excluded from the 2027 totals. For 2028, a new edition is needed.</div></details><details class="faq-item"><summary>What is the refund policy?</summary><div class="faq-answer">14-day money-back guarantee. If you find a defect, a broken file or a mismatch with the listing, email choabs@gmail.com within 14 days of purchase for a full refund through Gumroad to your original payment method.</div></details>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">B</span> BlueCho Tools</div>
+        <p>Plain Excel &amp; Google Sheets workbooks with visible formulas, sourced IRS figures where tax matters, and no macros, logins or subscriptions.</p>
+        <p>Support: <a href="mailto:choabs@gmail.com">choabs@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="../free-q4-tax-checklist/">Q4 2026 Freelancer Tax Checklist</a></li>
+          <li><a href="../1099-tax-tracker-2027/">Freelancer 1099 Tax &amp; Invoice Tracker 2027</a></li>
+          <li><a href="../agency-cash-flow-tracker/">Service Agency Cash Flow &amp; Retainer Tracker</a></li>
+          <li><a href="../ai-inbox-commitment-tracker-2027/">AI Inbox &amp; Commitment Tracker 2027</a></li>
+          <li><a href="../wedding-vendor-hidden-fee-tracker-2027/">Wedding Vendor Contract, Hidden Fee &amp; Payment Milestone Tracker 2027</a></li>
+          <li><a href="../household-cfo-2027/">Household CFO 2027 — Paycheck, Debt Payoff &amp; Net-Worth OS</a></li>
+          <li><a href="../ecommerce-seller-profit-1099k-2027/">E-commerce Seller Profit &amp; 1099-K 2027</a></li>
+          <li><a href="../str-host-finance-suite-2027/">STR Host &amp; Co-Host Finance Suite 2027</a></li>
+          <li><a href="../student-os-2027/">Student OS 2027 — College Applications, Scholarships, FAFSA &amp; Semester Planner</a></li>
+          <li><a href="../contractor-job-costing-2027/">Contractor Job Costing, Estimate &amp; Change-Order Tracker 2027</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../">BlueCho Tools home</a></li>
+          <li><a href="../free-q4-tax-checklist/">Free Q4 2026 checklist</a></li>
+          <li><a href="https://choabster.gumroad.com/" rel="noopener">Gumroad store</a></li>
+          <li><a href="../llms.txt">llms.txt (AI summary)</a></li>
+          <li><a href="../sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>BlueCho Tools makes spreadsheet templates and PDF guides. <strong>Not tax, legal, or financial advice.</strong> Not affiliated with or endorsed by the IRS, Microsoft, Google, Gumroad, or any other company named. Microsoft Excel and Microsoft 365 are trademarks of Microsoft Corporation; Google Sheets is a trademark of Google LLC; Gumroad is a trademark of Gumroad, Inc.</p>
+      <p>IRS figures were verified against irs.gov on 12/22/2026 and can change; the 2027 standard business mileage rate (<strong>76.5¢/mile</strong>) was confirmed from IRS Notice 2027-2 / IR-2026-155 on 12/28/2026. Paid products include a 14-day money-back guarantee. Prices are in USD.</p>
+      <p>Seller: BlueCho (individual digital creator, not a registered business entity), Republic of Korea. Contact: <a href="mailto:choabs@gmail.com">choabs@gmail.com</a>. Gumroad acts as merchant of record for payment processing, checkout, and applicable indirect taxes.</p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 BlueCho Tools. All rights reserved.</span>
+      <span>Support: <a href="mailto:choabs@gmail.com">choabs@gmail.com</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

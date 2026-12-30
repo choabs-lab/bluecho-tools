@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STR Host &amp; Co-Host Finance Suite 2027 — Short-Term Rental Bookkeeping (Excel + Google Sheets)</title>
+<meta name="description" content="Turn short-term rental bookings into occupancy %, ADR, RevPAR, Net Host Payout, a printable co-host owner statement and a Schedule E–style annual summary — up to 10 properties and 400 bookings. $39 intro through Jan 31, 2027 (then $49). 14-day money-back guarantee.">
+<link rel="canonical" href="https://choabs-lab.github.io/bluecho-tools/str-host-finance-suite-2027/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b1b2b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BlueCho Tools">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="STR Host &amp; Co-Host Finance Suite 2027 — Short-Term Rental Bookkeeping (Excel + Google Sheets)">
+<meta property="og:description" content="Turn short-term rental bookings into occupancy %, ADR, RevPAR, Net Host Payout, a printable co-host owner statement and a Schedule E–style annual summary — up to 10 properties and 400 bookings. $39 intro through Jan 31, 2027 (then $49). 14-day money-back guarantee.">
+<meta property="og:url" content="https://choabs-lab.github.io/bluecho-tools/str-host-finance-suite-2027/">
+<meta property="og:image" content="https://choabs-lab.github.io/bluecho-tools/assets/img/p7-cover.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="STR Host &amp; Co-Host Finance Suite 2027 cover — booking ledger, occupancy, ADR and RevPAR, co-host owner statements, Schedule E–style summary.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="STR Host &amp; Co-Host Finance Suite 2027 — Short-Term Rental Bookkeeping (Excel + Google Sheets)">
+<meta name="twitter:description" content="Turn short-term rental bookings into occupancy %, ADR, RevPAR, Net Host Payout, a printable co-host owner statement and a Schedule E–style annual summary — up to 10 properties and 400 bookings. $39 intro through Jan 31, 2027 (then $49). 14-day money-back guarantee.">
+<meta name="twitter:image" content="https://choabs-lab.github.io/bluecho-tools/assets/img/p7-cover.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://choabs-lab.github.io/bluecho-tools/str-host-finance-suite-2027/#product",
+  "name": "STR Host & Co-Host Finance Suite 2027",
+  "description": "STR Host & Co-Host Finance Suite 2027: an 8-tab Excel and Google Sheets workbook for short-term rental hosts and co-hosts — 10 properties, 400 bookings, 400 expenses, occupancy %, ADR, RevPAR, Net Host Payout, a printable co-host owner statement and a Schedule E–style annual summary.",
+  "url": "https://choabs-lab.github.io/bluecho-tools/str-host-finance-suite-2027/",
+  "image": [
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p7-cover.png",
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p7-dashboard.png",
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p7-statement.png"
+  ],
+  "sku": "BC-STR-2027",
+  "brand": {
+    "@type": "Brand",
+    "name": "BlueCho Tools"
+  },
+  "category": "Business & Money > Real Estate",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://choabster.gumroad.com/l/str-host-finance-suite-2027",
+    "price": "39",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "BlueCho Tools",
+      "url": "https://choabs-lab.github.io/bluecho-tools/"
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 14,
+      "merchantReturnLink": "https://choabster.gumroad.com/l/str-host-finance-suite-2027"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does it work in Google Sheets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Built for Microsoft Excel 2016 or later (Windows or macOS). It also imports into Google Sheets (File › Import, or open the .xlsx) using only classic functions (SUMIFS, COUNTIFS, INDEX/MATCH, IFERROR, DATE, TEXT …). If you import into Google Sheets, confirm that the drop-down lists and conditional formatting carried over — Excel 2016+ is the primary target."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which Excel versions does it need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Microsoft Excel 2016 or later on Windows or macOS (also Microsoft 365). Formulas use only classic universal functions — no macros, add-ins, external links or password protection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many properties, bookings and expenses?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Up to 10 properties , 400 bookings (rows 8–407) and 400 expenses (rows 8–407). Rows below row 407 are not calculated — start a new year's copy when you reach the limit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the Status column do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Confirmed (or blank) and Partial Refund rows are counted normally. Cancelled and No-Show rows stay in your log for the record but add 0 nights and $0 to revenue, occupancy, ADR, RevPAR, the Owner Statement and the Schedule E summary, and they drop out of the year totals. For a partial refund, keep Status = Partial Refund and enter the refunded amount in Discounts / Refunds."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I pasted a booking report and a money cell says “$200” or “N/A”. Will it break the totals?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Every money formula treats text as 0 and the Row Check flags “Amount not numeric” — no #VALUE! cascade. Retype the cell as a plain number and the flag clears."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I'm a co-host with several owners. Can I use one workbook?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Each property has its own Co-Host Fee %, Management Mode and Owner Split Notes, and the Co-Host Owner Statement is produced per Property + Month. Up to 10 properties."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is the co-host fee calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Co-Host Fee is charged on Net Rental Revenue — room revenue net of discounts + cleaning fees charged + extra-guest fees − platform host fees. The monthly Co-Host Owner Statement shows the Gross Rental Revenue, platform fees, the Co-Host Management Fee, owner-borne expenses and the Net Owner Distribution. Many co-host agreements charge on rent only — agree the basis with your owner before sending a statement; the fee % is set per property (for example 20%)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the Schedule E Summary a tax return?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is an annual, property-by-property Schedule E–style summary in illustrative expense buckets, with gross rents and three memos. It does not follow official IRS line numbering and omits depreciation, amortization and personal-use allocation (for example IRS Publication 527) and passive-activity limits. It is not tax advice — hand it to your CPA."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it handle occupancy tax and local STR rules?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Occupancy tax collected from guests is tracked as a pass-through liability and is never counted as income. The workbook does not calculate, verify or claim compliance with any local short-term-rental ordinance, permit, licence or occupancy tax — those rules vary by city, county and state. Verify them locally."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the refund policy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "14-day money-back guarantee. If you find a defect, a broken file or a mismatch with the listing, email choabs@gmail.com within 14 days of purchase for a full refund through Gumroad to your original payment method."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "BlueCho Tools",
+      "item": "https://choabs-lab.github.io/bluecho-tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "STR Host & Co-Host Finance Suite 2027",
+      "item": "https://choabs-lab.github.io/bluecho-tools/str-host-finance-suite-2027/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="theme-str">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="BlueCho Tools home">
+      <span class="brand-mark" aria-hidden="true">B</span>
+      <span class="brand-text">BlueCho <strong>Tools</strong></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../#products">All tools</a>
+      <a href="../free-q4-tax-checklist/">Free checklist</a>
+      <a class="nav-hide-sm" href="../#faq">FAQ</a>
+      <a class="nav-cta" href="https://choabster.gumroad.com/" rel="noopener">Gumroad store</a>
+    </nav>
+  </div>
+</header>
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <div class="wrap"><ol><li><a href="../">BlueCho Tools</a></li><li aria-current="page">STR Host &amp; Co-Host Finance Suite 2027</li></ol></div>
+</nav>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Short-term rental finance · 2027 edition · Excel + Google Sheets</p>
+      <h1>STR Host &amp; Co-Host Finance Suite 2027</h1>
+      <p class="lead">Run your short-term rental like a small business, not a shoebox of screenshots. Platform payouts arrive net of host fees, cleaning fees, discounts and occupancy tax — so on any Monday you cannot tell what a property actually earned, what it cost, or what you owe an owner. One workbook turns your bookings from Airbnb, Vrbo, Booking.com and direct channels into <strong>occupancy %, ADR, RevPAR, Net Host Payout, a printable co-host owner statement and a Schedule E–style annual summary</strong> — for up to 10 properties and 400 bookings.</p>
+      <ul class="pills">
+        <li class="pill">8 tabs</li>
+        <li class="pill">10 properties · 400 bookings</li>
+        <li class="pill">12 live KPIs</li>
+        <li class="pill">Co-Host Owner Statement</li>
+        <li class="pill">Schedule E–style summary</li>
+        <li class="pill">DEMO + blank workbook</li>
+      </ul>
+      <div class="price-row">
+        <span class="price">$39</span>
+        <span class="price-note">Introductory price through Jan 31, 2027 · $49 from Feb 1, 2027 · one-time purchase</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://choabster.gumroad.com/l/str-host-finance-suite-2027" rel="noopener">Buy on Gumroad — $39</a>
+        <a class="btn btn-ghost" href="../">See all BlueCho tools</a>
+      </div>
+      <ul class="trust-line">
+        <li>14-day money-back guarantee</li>
+        <li>Instant download</li>
+        <li>Excel 2016+ &amp; Google Sheets</li>
+        <li>Support: choabs@gmail.com</li>
+      </ul>
+    </div>
+    <figure class="hero-media">
+      <img src="../assets/img/p7-cover.png" alt="STR Host & Co-Host Finance Suite 2027 cover — booking ledger, occupancy, ADR and RevPAR, co-host owner statements and a Schedule E–style summary; DEMO snapshot: gross booking revenue $86,319, occupancy 50.7%, owner payout due $47,790." width="1280" height="720">
+      <figcaption>STR Host &amp; Co-Host Finance Suite 2027 — your Monday-morning number screen (SAMPLE DATA — DEMO).</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="tabs-heading-p7">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">What it does</p>
+      <h2 id="tabs-heading-p7">Eight connected tabs, from one booking row to the owner statement</h2>
+      <p>Two logs do the work — <strong>Bookings Log</strong> and <strong>Expenses</strong>. Everything else is calculated: the Dashboard, the Co-Host Owner Statement, the Schedule E Summary and the Monthly Metrics.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature"><span class="num">01</span><h3>Start Here</h3><p>Setup guide, colour legend, key definitions, limits and every legal notice — read first.</p></div>
+      <div class="feature"><span class="num">02</span><h3>Dashboard</h3><p>12 live KPI cards: Gross Booking Revenue, Platform Fees, Cleaning Income vs Expense, Total Operating Expenses, Net Operating Cash Flow, Occupancy %, ADR, RevPAR, Co-Host Commission Earned, Owner Payout Due, Occupancy Tax Collected (pass-through) and Booked Nights — plus channel mix, a 10-property snapshot and a live Data Health Check panel.</p></div>
+      <div class="feature"><span class="num">03</span><h3>Properties</h3><p>Register of up to 10 properties: Management Mode (Self-Managed / Co-Hosted), Channel Mix, Available Nights / Month default, Co-Host Fee %, Owner Split Notes, optional fixed-cost memo and local occupancy-tax note.</p></div>
+      <div class="feature"><span class="num">04</span><h3>Bookings Log</h3><p>Up to 400 reservations: Property, Platform (Airbnb / Vrbo / Direct / Booking.com / Other), Check-In, Check-Out, Nights, Nightly Rate, Cleaning Fee Charged, Extra Guest Fee, Discounts/Refunds, Platform Host Fee, Occupancy Tax Collected, Net Host Payout, Status (Confirmed / Partial Refund / Cancelled / No-Show), Month, Row Check.</p></div>
+      <div class="feature"><span class="num">05</span><h3>Expenses</h3><p>Up to 400 expenses: Date, Property, Vendor, Description, Illustrative Category (10 categories), Amount, Paid By (Owner / Co-Host Reimbursable), Receipt Ref, Row Check.</p></div>
+      <div class="feature"><span class="num">06</span><h3>Co-Host Owner Statement</h3><p>Pick a Property ID + Month → a printable monthly owner statement: Gross Rental Revenue, platform fees, Co-Host Management Fee, owner-borne expenses, Net Owner Distribution, plus Reservations, Nights, Occupancy %, ADR and an occupancy tax memo.</p></div>
+      <div class="feature"><span class="num">07</span><h3>Schedule E Summary</h3><p>Annual, property-by-property Schedule E–style summary in illustrative expense buckets, with gross rents and three memos. Illustrative grouping only — NOT tax advice.</p></div>
+      <div class="feature"><span class="num">08</span><h3>Monthly Metrics</h3><p>12 months of Available Nights, Booked Nights, Occupancy %, ADR, RevPAR, Room Revenue, Gross Booking Revenue, Platform Fees, Expenses, Net Cash Flow and YTD rollups, plus a chart.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="stats-heading-p7">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="stats-heading-p7">Inside the workbook</h2>
+      <p>Two management modes in one file — set the Co-Host Fee % per property (0% for self-managed, a percentage for co-hosted).</p>
+    </div>
+    <ul class="stats">
+      <li class="stat"><strong>8</strong><span>connected tabs</span></li>
+      <li class="stat"><strong>10</strong><span>properties in the register</span></li>
+      <li class="stat"><strong>400</strong><span>bookings · 400 expenses</span></li>
+      <li class="stat"><strong>12</strong><span>live KPI cards · 12 months of metrics</span></li>
+      <li class="stat"><strong>10</strong><span>illustrative expense categories</span></li>
+      <li class="stat"><strong>10</strong><span>page PDF Quick Start Guide</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="gallery-heading-p7">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Rendered from the DEMO workbook</p>
+      <h2 id="gallery-heading-p7">See it in action</h2>
+      <p>The DEMO is a fictional 2-property sample — one self-managed and one co-hosted — with 105 bookings and 219 expenses (including one Cancelled, one No-Show and one Partial Refund row), labelled SAMPLE DATA — DEMO COPY.</p>
+    </div>
+    <div class="gallery">
+      <figure class="wide">
+        <img src="../assets/img/p7-dashboard.png" alt="Dashboard preview: gross booking revenue $86,319, platform fees $3,337, net operating cash flow $55,271, occupancy 50.7%, ADR $207, RevPAR $105, co-host commission earned $7,480, owner payout due $47,790, occupancy tax collected $8,561, 365 booked nights, a channel mix table and a 10-property snapshot." width="1600" height="1898" loading="lazy">
+        <figcaption>Dashboard — 12 live KPIs, channel mix, a 10-property snapshot and the Data Health Check panel.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p7-bookings.png" alt="Bookings Log preview: 400 reservation rows with property, platform, check-in and check-out dates, nights, nightly rate, cleaning fee, extra guest fee, discounts, platform host fee, occupancy tax, net host payout, status and row check." width="1600" height="1155" loading="lazy">
+        <figcaption>Bookings Log — one row per stay; revenue is recognised on the Check-In date.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p7-statement.png" alt="Co-Host Owner Statement preview: select a property and month to build a printable owner statement with gross rental revenue, platform fees, co-host management fee, owner-borne expenses, net owner distribution, nights, occupancy and ADR." width="1600" height="1880" loading="lazy">
+        <figcaption>Co-Host Owner Statement — pick a Property ID + Month and the printable owner statement builds itself.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p7-schedule-e.png" alt="Schedule E Summary preview: annual property-by-property summary in illustrative expense buckets with gross rents and three memos." width="1600" height="1237" loading="lazy">
+        <figcaption>Schedule E Summary — annual property-by-property grouping to hand to your CPA (illustrative, not a tax return).</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="math-heading-p7">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Transparent math</p>
+      <h2 id="math-heading-p7">The KPIs, and exactly how each one is calculated</h2>
+      <p>Click any KPI and read its formula. Revenue is recognised on the Check-In date, and every night of a stay belongs to that Check-In month.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">KPI</th><th scope="col">Formula</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Gross Booking Revenue</strong></td><td>nightly rate × nights + cleaning fee charged + extra guest fee − discounts/refunds (occupancy tax is a pass-through and is excluded)</td></tr>
+          <tr><td><strong>Room Revenue (net)</strong></td><td>nightly rate × nights − discounts/refunds</td></tr>
+          <tr><td><strong>Net Host Payout</strong></td><td>Gross Booking Revenue − Platform Fees</td></tr>
+          <tr><td><strong>Net Operating Cash Flow</strong></td><td>Net Host Payout − Total Operating Expenses</td></tr>
+          <tr><td><strong>Occupancy %</strong></td><td>Booked Nights ÷ Available Nights</td></tr>
+          <tr><td><strong>ADR (Average Daily Rate)</strong></td><td>Room Revenue ÷ Booked Nights</td></tr>
+          <tr><td><strong>RevPAR</strong></td><td>Room Revenue ÷ Available Nights (= ADR × Occupancy %)</td></tr>
+          <tr><td><strong>Co-Host Commission Earned</strong></td><td>Σ per property (Net Rental Revenue × Co-Host Fee %)</td></tr>
+          <tr><td><strong>Owner Payout Due</strong></td><td>Net Rental Revenue − Co-Host Fee − recorded expenses</td></tr>
+          <tr><td><strong>Occupancy Tax Collected</strong></td><td>pass-through liability — never income</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">DEMO example (fictional, 2 properties): Gross Booking Revenue $86,319 · Occupancy 50.7% (365 of 720 nights) · ADR $207 · RevPAR $105 · Net Operating Cash Flow $55,271 · Co-Host Commission Earned $7,480 · Owner Payout Due $47,790.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="research-heading-p7">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Market context</p>
+      <h2 id="research-heading-p7">Why hosts need their own books</h2>
+    </div>
+    <div class="split">
+      <div class="panel">
+        <h3>What the sources say (context only)</h3>
+        <ul>
+          <li><strong>Airbnb Newsroom</strong> (company release, April 15, 2026): Airbnb travel generated more than <strong>$93 billion</strong> in US economic activity in 2025 and supported more than <strong>1.1 million</strong> US jobs; the typical US host earned about <strong>$15,600</strong> in 2025.</li>
+          <li><strong>NAR REALTORS Confidence Index</strong> (July 2025): <strong>20%</strong> of existing-home sales were non-primary residences and <strong>6%</strong> were vacation homes.</li>
+        </ul>
+      </div>
+      <div class="panel panel-soft">
+        <h3>What the workbook does not assume</h3>
+        <ul>
+          <li>No occupancy-tax rate, local STR rule or depreciation schedule is assumed or applied.</li>
+          <li>The Schedule E Summary is an illustrative grouping — not official line numbering, and it omits depreciation, amortization and personal-use allocation.</li>
+          <li>Platform payout reports group by payout date and may include occupancy tax; this workbook books revenue to the Check-In month, so expect small timing differences at month and year end.</li>
+          <li>Not tax, legal or financial advice.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="who-heading-p7">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="who-heading-p7">Who it is for — and who it is not for</h2>
+    </div>
+    <div class="split">
+      <div class="panel">
+        <h3>It is for you if…</h3>
+        <ul>
+          <li>You self-manage short-term rentals and want to know what each property actually earned and cost.</li>
+          <li>You are a co-host or property manager who sends owners a monthly statement.</li>
+          <li>You run up to 10 properties across Airbnb, Vrbo, Booking.com, direct and other channels.</li>
+          <li>You want a Schedule E–style annual summary ready for your CPA instead of rebuilding numbers in April.</li>
+          <li>You prefer a local spreadsheet with visible formulas and no subscription.</li>
+        </ul>
+      </div>
+      <div class="panel panel-soft">
+        <h3>It is not for you if…</h3>
+        <ul>
+          <li>You need a tax return or tax advice — the Schedule E Summary is an illustrative grouping only.</li>
+          <li>You need local STR ordinance, permit, licence or occupancy-tax compliance checks.</li>
+          <li>You need hotel-style night audit, POS or channel-manager integrations.</li>
+          <li>You need more than 10 properties or 400 bookings in one copy.</li>
+        </ul>
+        <div class="notice" style="margin-top:16px">
+          <p><strong>Fee-base warning:</strong> the co-host fee is charged on Net Rental Revenue, which includes cleaning fees charged and extra-guest fees. Many co-host agreements charge on rent only — agree the basis with your owner before sending a statement.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="files-heading-p7">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">What you get</p>
+      <h2 id="files-heading-p7">Two workbooks and a 10-page guide</h2>
+    </div>
+    <div class="feature-grid">
+      <div class="feature"><h3>STR_Host_Finance_Suite_2027.xlsx</h3><p>Clean, ready-to-use workbook — 8 tabs, 10 properties, up to 400 bookings and 400 expenses.</p></div>
+      <div class="feature"><h3>STR_Host_Finance_Suite_2027_DEMO.xlsx</h3><p>A fictional 2-property sample copy (1 self-managed + 1 co-hosted; 105 bookings · 219 expenses, including 1 Cancelled, 1 No-Show and 1 Partial Refund row) marked SAMPLE DATA — DEMO COPY.</p></div>
+      <div class="feature"><h3>Quick_Start_Guide_STR_Host_Suite_2027.pdf</h3><p>10-page US Letter guide: setup in six steps, column-by-column rules, KPI formulas, owner-statement walkthrough, troubleshooting and full legal notices.</p></div>
+    </div>
+    <div class="notice notice-accent" style="margin-top:24px">
+      <p><strong>Two workbooks included:</strong> a clean one to start fresh and a DEMO workbook filled with two fictional properties so you can learn by looking. Seller: BlueCho (individual digital creator, not a registered business entity), Republic of Korea. Contact: choabs@gmail.com. Gumroad acts as merchant of record for payment processing, checkout, and applicable indirect taxes.</p>
+    </div>
+  </div>
+</section>
+</main>
+<section class="section section-tight">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>Run your rental like a small business</h2>
+        <p>Occupancy, ADR, RevPAR and Net Host Payout on one screen, a printable co-host owner statement, and a Schedule E–style summary for your CPA — with a fictional DEMO to learn from.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://choabster.gumroad.com/l/str-host-finance-suite-2027" rel="noopener">Buy on Gumroad — $39</a>
+          <a class="btn btn-ghost" href="../">See all BlueCho tools</a>
+        </div>
+        <p class="small-note">14-day money-back guarantee · Secure checkout and instant download through Gumroad · Support: choabs@gmail.com</p>
+      </div>
+      <div class="cta-price">
+        <div class="price">$39 </div>
+        <div class="price-note">intro price through Jan 31, 2027 · then $49</div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="faq" aria-labelledby="faq-heading">
+  <div class="wrap narrow">
+    <div class="section-head"><h2 id="faq-heading">STR Host &amp; Co-Host Finance Suite FAQ</h2><p>Google Sheets, limits, booking statuses, co-host fees, the Schedule E summary, occupancy tax and refund questions.</p></div>
+    <div class="faq">
+      <details class="faq-item"><summary>Does it work in Google Sheets?</summary><div class="faq-answer">Built for Microsoft Excel 2016 or later (Windows or macOS). It also imports into Google Sheets (File › Import, or open the .xlsx) using only classic functions (SUMIFS, COUNTIFS, INDEX/MATCH, IFERROR, DATE, TEXT …). If you import into Google Sheets, confirm that the drop-down lists and conditional formatting carried over — Excel 2016+ is the primary target.</div></details><details class="faq-item"><summary>Which Excel versions does it need?</summary><div class="faq-answer">Microsoft Excel 2016 or later on Windows or macOS (also Microsoft 365). Formulas use only classic universal functions — no macros, add-ins, external links or password protection.</div></details><details class="faq-item"><summary>How many properties, bookings and expenses?</summary><div class="faq-answer">Up to <strong>10 properties</strong>, <strong>400 bookings</strong> (rows 8–407) and <strong>400 expenses</strong> (rows 8–407). Rows below row 407 are not calculated — start a new year's copy when you reach the limit.</div></details><details class="faq-item"><summary>What does the Status column do?</summary><div class="faq-answer">Confirmed (or blank) and Partial Refund rows are counted normally. Cancelled and No-Show rows stay in your log for the record but add 0 nights and $0 to revenue, occupancy, ADR, RevPAR, the Owner Statement and the Schedule E summary, and they drop out of the year totals. For a partial refund, keep Status = Partial Refund and enter the refunded amount in Discounts / Refunds.</div></details><details class="faq-item"><summary>I pasted a booking report and a money cell says “$200” or “N/A”. Will it break the totals?</summary><div class="faq-answer">No. Every money formula treats text as 0 and the Row Check flags “Amount not numeric” — no #VALUE! cascade. Retype the cell as a plain number and the flag clears.</div></details><details class="faq-item"><summary>I&#x27;m a co-host with several owners. Can I use one workbook?</summary><div class="faq-answer">Yes. Each property has its own Co-Host Fee %, Management Mode and Owner Split Notes, and the Co-Host Owner Statement is produced per Property + Month. Up to 10 properties.</div></details><details class="faq-item"><summary>How is the co-host fee calculated?</summary><div class="faq-answer">The Co-Host Fee is charged on <strong>Net Rental Revenue</strong> — room revenue net of discounts + cleaning fees charged + extra-guest fees − platform host fees. The monthly Co-Host Owner Statement shows the Gross Rental Revenue, platform fees, the Co-Host Management Fee, owner-borne expenses and the Net Owner Distribution. Many co-host agreements charge on rent only — agree the basis with your owner before sending a statement; the fee % is set per property (for example 20%).</div></details><details class="faq-item"><summary>Is the Schedule E Summary a tax return?</summary><div class="faq-answer">No. It is an annual, property-by-property Schedule E–style summary in illustrative expense buckets, with gross rents and three memos. It does not follow official IRS line numbering and omits depreciation, amortization and personal-use allocation (for example IRS Publication 527) and passive-activity limits. It is not tax advice — hand it to your CPA.</div></details><details class="faq-item"><summary>Does it handle occupancy tax and local STR rules?</summary><div class="faq-answer">Occupancy tax collected from guests is tracked as a pass-through liability and is never counted as income. The workbook does not calculate, verify or claim compliance with any local short-term-rental ordinance, permit, licence or occupancy tax — those rules vary by city, county and state. Verify them locally.</div></details><details class="faq-item"><summary>What is the refund policy?</summary><div class="faq-answer">14-day money-back guarantee. If you find a defect, a broken file or a mismatch with the listing, email choabs@gmail.com within 14 days of purchase for a full refund through Gumroad to your original payment method.</div></details>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">B</span> BlueCho Tools</div>
+        <p>Plain Excel &amp; Google Sheets workbooks with visible formulas, sourced IRS figures where tax matters, and no macros, logins or subscriptions.</p>
+        <p>Support: <a href="mailto:choabs@gmail.com">choabs@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="../free-q4-tax-checklist/">Q4 2026 Freelancer Tax Checklist</a></li>
+          <li><a href="../1099-tax-tracker-2027/">Freelancer 1099 Tax &amp; Invoice Tracker 2027</a></li>
+          <li><a href="../agency-cash-flow-tracker/">Service Agency Cash Flow &amp; Retainer Tracker</a></li>
+          <li><a href="../ai-inbox-commitment-tracker-2027/">AI Inbox &amp; Commitment Tracker 2027</a></li>
+          <li><a href="../wedding-vendor-hidden-fee-tracker-2027/">Wedding Vendor Contract, Hidden Fee &amp; Payment Milestone Tracker 2027</a></li>
+          <li><a href="../household-cfo-2027/">Household CFO 2027 — Paycheck, Debt Payoff &amp; Net-Worth OS</a></li>
+          <li><a href="../ecommerce-seller-profit-1099k-2027/">E-commerce Seller Profit &amp; 1099-K 2027</a></li>
+          <li><a href="../str-host-finance-suite-2027/">STR Host &amp; Co-Host Finance Suite 2027</a></li>
+          <li><a href="../student-os-2027/">Student OS 2027 — College Applications, Scholarships, FAFSA &amp; Semester Planner</a></li>
+          <li><a href="../contractor-job-costing-2027/">Contractor Job Costing, Estimate &amp; Change-Order Tracker 2027</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../">BlueCho Tools home</a></li>
+          <li><a href="../free-q4-tax-checklist/">Free Q4 2026 checklist</a></li>
+          <li><a href="https://choabster.gumroad.com/" rel="noopener">Gumroad store</a></li>
+          <li><a href="../llms.txt">llms.txt (AI summary)</a></li>
+          <li><a href="../sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>BlueCho Tools makes spreadsheet templates and PDF guides. <strong>Not tax, legal, or financial advice.</strong> Not affiliated with or endorsed by the IRS, Microsoft, Google, Gumroad, or any other company named. Microsoft Excel and Microsoft 365 are trademarks of Microsoft Corporation; Google Sheets is a trademark of Google LLC; Gumroad is a trademark of Gumroad, Inc.</p>
+      <p>IRS figures were verified against irs.gov on 12/22/2026 and can change; the 2027 standard business mileage rate (<strong>76.5¢/mile</strong>) was confirmed from IRS Notice 2027-2 / IR-2026-155 on 12/28/2026. Paid products include a 14-day money-back guarantee. Prices are in USD.</p>
+      <p>Seller: BlueCho (individual digital creator, not a registered business entity), Republic of Korea. Contact: <a href="mailto:choabs@gmail.com">choabs@gmail.com</a>. Gumroad acts as merchant of record for payment processing, checkout, and applicable indirect taxes.</p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 BlueCho Tools. All rights reserved.</span>
+      <span>Support: <a href="mailto:choabs@gmail.com">choabs@gmail.com</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

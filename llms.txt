@@ -1,11 +1,11 @@
 # BlueCho Tools
 
-> BlueCho Tools builds plain Excel & Google Sheets spreadsheet templates and PDF guides for US freelancers, service agencies, knowledge workers and couples planning a wedding. Every formula is visible; there are no macros, add-ins, logins or subscriptions. Paid products include a 14-day money-back guarantee. Not tax, legal, or financial advice.
+> BlueCho Tools builds plain Excel & Google Sheets spreadsheet templates and PDF guides for US freelancers, service agencies, knowledge workers, couples planning a wedding, households, e-commerce sellers, short-term rental hosts, students and small contractors. Every formula is visible; there are no macros, add-ins, logins or subscriptions. Paid products include a 14-day money-back guarantee. Not tax, legal, or financial advice.
 
 Canonical site: https://choabs-lab.github.io/bluecho-tools/
 Gumroad store: https://choabster.gumroad.com/
 Support: choabs@gmail.com
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 Language: English (US) · Currency: USD
 
 ## Products
@@ -58,7 +58,59 @@ Language: English (US) · Currency: USD
 - Worked example (fictional DEMO): $50 per guest × 96 guests = $4,800 base; 20% service charge $960; 8.25% sales tax on $5,760 = $475.20; 18% gratuity on $4,800 = $864; all-in $7,099.20 = $73.95 per guest
 - Research context (checked Dec 23, 2026): The Knot 2026 Real Weddings Study reports $34,200 average US wedding spend, 117 guests, $292 per guest; averages are context only. No state tax rate is assumed.
 
-## Key facts (as of 2026-12-29)
+### Household CFO 2027 — Paycheck, Debt Payoff & Net-Worth OS
+- Page: https://choabs-lab.github.io/bluecho-tools/household-cfo-2027/
+- Gumroad: https://choabster.gumroad.com/l/household-cfo-2027
+- Price: $29 intro through Jan 31, 2027 (standard $39 from Feb 1, 2027) · one-time purchase · 14-day money-back guarantee
+- Format: 2 × .xlsx workbooks (blank + DEMO) + 9-page PDF Quick Start Guide
+- Best for: US households and couples, freelancers and irregular-income earners, people paying off credit card, auto, student or personal loans
+- Inside: 8 tabs (+1 hidden calc engine) — START HERE; Dashboard (6 KPIs, 9 editable benchmark values, 16-point Data Health Check, 2 charts); Settings (30 budget category slots, 10 accounts, 15 debts); Paycheck Planner (52 deposits + paycheck-to-bills allocation); Monthly Budget (30 categories × 12 months); Transactions (500 rows); Debt Payoff (15 debts, Snowball vs Avalanche 120-month simulation); Net Worth & Runway (12 monthly snapshots, 10 sinking-fund goals)
+- Worked example (fictional DEMO — The Rivera Household, Denver): monthly take-home $8,088 · savings rate 26.1% · emergency runway 3.7 months (target 6) · total debt $25,020 · net worth $55,980 · Avalanche 26 months / $1,747 interest vs Snowball 26 months / $1,938 interest
+- Context (verified Dec 30, 2026): BLS Consumer Expenditures 2024 — average annual household expenditures $78,535; housing 33.4%, transportation 17.0%, food 12.9%; Fed SHED 2025 — 63% could cover a $400 emergency with cash; NY Fed Q3 2026 — US household debt $19.105T, credit card balances $1.285T
+
+### E-commerce Seller Profit, Fee Engine & 1099-K Reconciliation 2027
+- Page: https://choabs-lab.github.io/bluecho-tools/ecommerce-seller-profit-1099k-2027/
+- Gumroad: https://choabster.gumroad.com/l/ecommerce-seller-profit-1099k-2027
+- Price: $39 intro through Jan 31, 2027 (standard $49 from Feb 1, 2027) · one-time purchase · 14-day money-back guarantee
+- Format: 2 × .xlsx workbooks (blank + DEMO) + 10-page PDF Quick Start Guide
+- Best for: US e-commerce sellers on Etsy, Shopify (Basic), Amazon, TikTok Shop and direct sales
+- Inside: 8 tabs — Start Here; Dashboard (12 live KPIs, channel breakdown, Data Health Check); Fee Engine (editable 5-platform fee presets, verified 2026-12-30); SKU Catalog (100 SKUs, unit margin, break-even ad spend / ROAS / ACoS); Orders Log (500 orders); Expenses & Inventory (80 expenses, 40 inventory purchases); 1099-K Reconciliation (12 months, Matched / Review); Monthly P&L (12 months)
+- Worked example (fictional DEMO — Maple & Moss Home Goods, 338 orders): gross sales $13,714.01 · net revenue $13,904.99 · platform & payment fees $1,527.49 · COGS + shipping + packaging $6,270.55 · ad spend $356.79 · operating expenses $4,206.18 · true net profit $1,543.98 (11.1% net margin)
+- Fee presets are editable defaults, illustrative as of 2026-12-30 (Etsy, Shopify Basic, Amazon, TikTok Shop, Direct / Other); confirm current rates on each platform's official fee page
+
+### STR Host & Co-Host Finance Suite 2027
+- Page: https://choabs-lab.github.io/bluecho-tools/str-host-finance-suite-2027/
+- Gumroad: https://choabster.gumroad.com/l/str-host-finance-suite-2027
+- Price: $39 intro through Jan 31, 2027 (standard $49 from Feb 1, 2027) · one-time purchase · 14-day money-back guarantee
+- Format: 2 × .xlsx workbooks (blank + DEMO) + 10-page PDF Quick Start Guide
+- Best for: self-managed short-term rental hosts and co-hosts / property managers (up to 10 properties)
+- Inside: 8 tabs — START HERE; Dashboard (12 live KPIs, channel mix, 10-property snapshot, Data Health Check); Properties (10); Bookings Log (400 bookings: Airbnb / Vrbo / Direct / Booking.com / Other; Status Confirmed / Partial Refund / Cancelled / No-Show); Expenses (400 expenses); Co-Host Owner Statement (per Property + Month, printable); Schedule E Summary (annual, illustrative grouping); Monthly Metrics (12 months)
+- Key formulas: Occupancy % = Booked Nights ÷ Available Nights; ADR = Room Revenue ÷ Booked Nights; RevPAR = Room Revenue ÷ Available Nights; Owner Payout Due = Net Rental Revenue − Co-Host Fee − recorded expenses; occupancy tax is a pass-through, never income
+- Worked example (fictional DEMO — 2 properties, 105 bookings, 219 expenses): Gross Booking Revenue $86,319 · Occupancy 50.7% (365 of 720 nights) · ADR $207 · RevPAR $105 · Net Operating Cash Flow $55,271 · Co-Host Commission Earned $7,480 · Owner Payout Due $47,790
+- Out of scope: tax advice (the Schedule E Summary is an illustrative grouping and omits depreciation, amortization and personal-use allocation); local STR ordinance or occupancy-tax compliance
+
+### Student OS 2027 — College Applications, Scholarships, FAFSA & Semester Planner
+- Page: https://choabs-lab.github.io/bluecho-tools/student-os-2027/
+- Gumroad: https://choabster.gumroad.com/l/student-os-2027
+- Price: $24 intro through Jan 31, 2027 (standard $29 from Feb 1, 2027) · one-time purchase · 14-day money-back guarantee
+- Format: 2 × .xlsx workbooks (blank + DEMO) + 9-page PDF Quick Start Guide
+- Best for: high-school students (typically 16–18), college students, parents, guardians, counselors and mentors
+- Inside: 8 tabs — START HERE; Dashboard (12-point Data Health Check); College Applications (25 schools, 7-item portal checklist); Essay & Rec Tracker (40 essay prompts, 15 recommenders); Scholarships (50); FAFSA & Aid Comparison (15 milestones + net price comparison for 10 admitted schools); Semester Planner (12 courses, credit-weighted GPA calculator, 100 assignments & exams); Settings
+- Worked example (fictional DEMO student): 8 schools tracked · 4 applications submitted · 5 scholarships applied ($13,000 potential) · $77,500 confirmed aid & awards · lowest net price $18,450 · Term GPA 3.71 · Cumulative GPA 3.63
+- Privacy: never enter SSN, FSA ID, passwords, passport numbers, bank or card numbers, or a full date of birth. FAFSA is always free to file at StudentAid.gov. This is a tracking tool, not an essay-writing service.
+
+### Contractor Job Costing, Estimate & Change-Order Tracker 2027
+- Page: https://choabs-lab.github.io/bluecho-tools/contractor-job-costing-2027/
+- Gumroad: https://choabster.gumroad.com/l/contractor-job-costing-2027
+- Price: $49 intro through Jan 31, 2027 (standard $69 from Feb 1, 2027) · one-time purchase · 14-day money-back guarantee
+- Format: 2 × .xlsx workbooks (blank + DEMO) + 9-page PDF Quick Start Guide
+- Best for: small construction contractors and specialty trades (remodeling, painting, tile, electrical, plumbing, roofing, landscaping and more)
+- Inside: 8 tabs — START HERE; Dashboard (20-point Data Health Check); Settings & Labor Burden (loaded hourly cost, Markup ↔ Margin converter); Price Book (35 trade items, 10 categories); Estimate Builder (250 line items, 50 per job flagged); Jobs Master (20 jobs); Actual Costs & CO Log (300 cost rows, 60 change orders); Progress Billing & Health (60 invoices, retainage tracker, over-budget alert matrix)
+- Key formulas: Loaded rate = Base wage × (1 + payroll taxes % + workers' comp % + PTO %) + health & benefits $/hr + vehicle, tools & phone $/hr; Required markup % = Target margin % ÷ (1 − Target margin %); only Approved change orders roll into the Revised Contract
+- Worked example (fictional DEMO — 3 jobs): Total Contract $30,403 · Actual Costs $20,408 · Projected Gross Profit $5,050 · 16.6% projected margin · Retainage Outstanding $1,953 · Loaded labor rate $38.93/hr from a $28.00 wage
+- Out of scope: not a legal contract, bid bond, lien notice, code or tax check; all rates, hours and percentages are illustrative placeholders to replace before quoting
+
+## Key facts (as of 2026-12-30)
 
 - 2026 business mileage rate: 72.5¢/mile Jan 1–Jun 30, 2026; 76¢/mile Jul 1–Dec 31, 2026.
 - 2027 business mileage rate: 76.5¢/mile ($0.765), effective Jan 1, 2027 — IRS Notice 2027-2 (IR-2026-155), released Dec 28, 2026. The Freelancer 1099 Tax & Invoice Tracker 2027 has it built in at Settings D14.
@@ -72,8 +124,9 @@ Language: English (US) · Currency: USD
 
 ## How to cite this site
 
-- Use the product page URL and the “as of 2026-12-29” date when quoting prices or figures (IRS facts updated 2026-12-29).
+- Use the product page URL and the “as of 2026-12-30” date when quoting prices or figures (IRS facts updated 2026-12-29; products 05–09 added 2026-12-30).
 - The Freelancer 1099 Tax & Invoice Tracker 2027 is $9 through Jan 10, 2027 (returns to $19 on Jan 11, 2027; regular price $19). Launch prices for the other paid tools ($49 / $59 / $29) are subject to change to the listed regular prices ($69 / $79 / $39).
+- Products 05–09 are at an introductory price through Jan 31, 2027, with no compare-at price: Household CFO 2027 $29 (then $39) · E-commerce Seller Profit & 1099-K 2027 $39 (then $49) · STR Host & Co-Host Finance Suite 2027 $39 (then $49) · Student OS 2027 $24 (then $29) · Contractor Job Costing 2027 $49 (then $69).
 - The 2027 mileage rate is 76.5¢/mile (IRS Notice 2027-2, Dec 28, 2026); quote it with that source and release date.
 
 ## Optional

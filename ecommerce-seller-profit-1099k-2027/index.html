@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-commerce Seller Profit, Fee Engine &amp; 1099-K Reconciliation 2027 — Excel + Google Sheets</title>
+<meta name="description" content="True net profit per order, per SKU and per month: editable Etsy, Shopify, Amazon, TikTok Shop and direct fee presets, break-even ad math and monthly 1099-K reconciliation. $39 intro through Jan 31, 2027 (then $49). 14-day money-back guarantee.">
+<link rel="canonical" href="https://choabs-lab.github.io/bluecho-tools/ecommerce-seller-profit-1099k-2027/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b1b2b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BlueCho Tools">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="E-commerce Seller Profit, Fee Engine &amp; 1099-K Reconciliation 2027 — Excel + Google Sheets">
+<meta property="og:description" content="True net profit per order, per SKU and per month: editable Etsy, Shopify, Amazon, TikTok Shop and direct fee presets, break-even ad math and monthly 1099-K reconciliation. $39 intro through Jan 31, 2027 (then $49). 14-day money-back guarantee.">
+<meta property="og:url" content="https://choabs-lab.github.io/bluecho-tools/ecommerce-seller-profit-1099k-2027/">
+<meta property="og:image" content="https://choabs-lab.github.io/bluecho-tools/assets/img/p6-cover.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="E-commerce Seller Profit, Fee Engine &amp; 1099-K Reconciliation 2027 cover — 8 tabs, 100 SKUs, 500 orders, 12 months.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="E-commerce Seller Profit, Fee Engine &amp; 1099-K Reconciliation 2027 — Excel + Google Sheets">
+<meta name="twitter:description" content="True net profit per order, per SKU and per month: editable Etsy, Shopify, Amazon, TikTok Shop and direct fee presets, break-even ad math and monthly 1099-K reconciliation. $39 intro through Jan 31, 2027 (then $49). 14-day money-back guarantee.">
+<meta name="twitter:image" content="https://choabs-lab.github.io/bluecho-tools/assets/img/p6-cover.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://choabs-lab.github.io/bluecho-tools/ecommerce-seller-profit-1099k-2027/#product",
+  "name": "E-commerce Seller Profit, Fee Engine & 1099-K Reconciliation 2027 — True Net Profit per SKU, Editable Platform Fees & Monthly 1099-K Reconciliation (Excel + Google Sheets)",
+  "description": "E-commerce Seller Profit, Fee Engine & 1099-K Reconciliation 2027: an 8-tab Excel and Google Sheets workbook for Etsy, Shopify, Amazon, TikTok Shop and direct sellers with editable platform fee presets, a 100-SKU catalog, a 500-order log, break-even ad math and a monthly 1099-K reconciliation.",
+  "url": "https://choabs-lab.github.io/bluecho-tools/ecommerce-seller-profit-1099k-2027/",
+  "image": [
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p6-cover.png",
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p6-dashboard.png",
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p6-sku.png"
+  ],
+  "sku": "BC-ECOMM-2027",
+  "brand": {
+    "@type": "Brand",
+    "name": "BlueCho Tools"
+  },
+  "category": "Business & Money > Accounting",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://choabster.gumroad.com/l/ecommerce-seller-profit-1099k-2027",
+    "price": "39",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "BlueCho Tools",
+      "url": "https://choabs-lab.github.io/bluecho-tools/"
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 14,
+      "merchantReturnLink": "https://choabster.gumroad.com/l/ecommerce-seller-profit-1099k-2027"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does it work in Excel and Google Sheets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Built for Microsoft Excel 2016 or newer, Microsoft 365 and Google Sheets, using only classic universal functions (SUMIFS, COUNTIFS, INDEX/MATCH, IFERROR, IF, TRIM, DATE). No macros, no add-ins, no external links. Excel 2016+ is the primary target; before relying on it in Google Sheets, run the 5-minute smoke test: open the DEMO copy, confirm the Channel / SKU / Category dropdown lists and the amber/green Data Check colours carried over, then spot-check one SKU fee and one order total."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an account, a subscription or an internet connection?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Your data stays with you. This product is a local spreadsheet and PDF file with no tracking scripts and no account, cloud sync or server operated by BlueCho — the files stay on your device unless you choose to upload them to cloud services such as Google Sheets, OneDrive or iCloud (that provider's terms apply). We never collect, view or store the personal or financial data you enter into your copy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this tax advice? Can I file from it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. This template is an educational and organizational tool only. It does not constitute tax, accounting, legal, financial or business advice, and does not create a CPA, attorney or fiduciary relationship. The 1099-K Reconciliation compares what your platform reports (Form 1099-K Box 1a or the annual payout report) with your own Orders Log so your accountant gets clean numbers — confirm filing rules and thresholds with a qualified professional."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my platform fees are different from the presets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Edit the Fee Engine rates in place. They are editable defaults, illustrative as of 2026-12-30. For one-off differences, type the real fee from your statement in the Orders Log Actual Fee Override column (0 is a valid override)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I add another platform (eBay, Walmart, Squarespace…)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Fee Engine has 5 platform rows (rows 7–11) and every lookup, dropdown and Dashboard channel row reads only those rows. To model another platform, rename a row you do not use — “Direct / Other” in A11 is the usual candidate — enter its rates, then re-pick the Channel in the SKU Catalog and Orders Log dropdowns."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the 1099-K reconciliation work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each month you enter the gross the platform reports (1099-K Box 1a or the annual payout report) and, if you have it, the sales tax the platform collected. The workbook compares that with your Orders Log gross, shows variance $ and %, and marks the month Matched or Review. Book Net Payout Est. subtracts the platform sales tax collected, refunds and fees so it matches what should land in your bank. It also reminds you of the federal threshold (gross payments over $20,000 AND more than 200 transactions), that payment-card transactions have no minimum, and that many states set lower thresholds (some as low as $600 or $1,000). Thresholds and filing rules change — confirm with your state tax authority for your own tax year."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many orders and SKUs can it hold?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "100 SKUs, 500 orders, 80 expense entries, 40 inventory purchases and 12 months (2027). All totals are bounded to those rows — rows past the limit are not counted. Orders dated outside 2027 or undated are counted in the Dashboard Data Health Check and excluded from the 2027 Dashboard KPIs, SKU Catalog results, Monthly P&L and 1099-K Reconciliation (not silently dropped)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if I enter something wrong?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nothing breaks. The workbook recalculates with no error cells even with unknown channels, unknown SKUs, refunds larger than the sale, refund + discount larger than the sale, a negative refund or discount, missing dates, a blank COGS, a duplicate SKU ID, zero prices, zero ad spend or text typed into a Qty or money cell (text reads as $0 and the row is flagged) — each case shows an amber flag telling you what to fix. An expense with a blank or mistyped category is flagged and lands on the Monthly P&L line “Uncategorized / Other (Check category)”, so the Dashboard and the P&L still tie."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a refund remove the product cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No — a refund reverses revenue only. COGS, packaging and shipping cost stay on the order (correct when the item is not returned, or returns damaged). For a resellable return, set Qty to 0 after the refund (keeps the refund, drops the cost) or record the restocked cost back in Expenses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the refund policy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "14-day money-back guarantee. If you find a defect, a broken file or a mismatch with the listing, email choabs@gmail.com within 14 days of purchase for a full refund through Gumroad to your original payment method."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "BlueCho Tools",
+      "item": "https://choabs-lab.github.io/bluecho-tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "E-commerce Seller Profit & 1099-K 2027",
+      "item": "https://choabs-lab.github.io/bluecho-tools/ecommerce-seller-profit-1099k-2027/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="theme-ecom">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="BlueCho Tools home">
+      <span class="brand-mark" aria-hidden="true">B</span>
+      <span class="brand-text">BlueCho <strong>Tools</strong></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../#products">All tools</a>
+      <a href="../free-q4-tax-checklist/">Free checklist</a>
+      <a class="nav-hide-sm" href="../#faq">FAQ</a>
+      <a class="nav-cta" href="https://choabster.gumroad.com/" rel="noopener">Gumroad store</a>
+    </nav>
+  </div>
+</header>
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <div class="wrap"><ol><li><a href="../">BlueCho Tools</a></li><li aria-current="page">E-commerce Seller Profit &amp; 1099-K 2027</li></ol></div>
+</nav>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">E-commerce seller profit · 2027 edition · Excel + Google Sheets</p>
+      <h1>E-commerce Seller Profit, Fee Engine &amp; 1099-K Reconciliation 2027</h1>
+      <p class="lead">Most seller spreadsheets stop at revenue. This 8-tab workbook starts where the money actually leaves: platform and payment fees, refunds, COGS, packaging, shipping, ad spend and overhead. Enter your orders once and see <strong>true net profit per order, per SKU and per month</strong> — plus the break-even ad math that tells you the most you can pay to get one more sale, and a monthly 1099-K reconciliation.</p>
+      <ul class="pills">
+        <li class="pill">8 tabs</li>
+        <li class="pill">100 SKUs · 500 orders</li>
+        <li class="pill">5 channel fee presets</li>
+        <li class="pill">12-month 1099-K reconciliation</li>
+        <li class="pill">12 live KPIs</li>
+        <li class="pill">DEMO + blank workbook</li>
+      </ul>
+      <div class="price-row">
+        <span class="price">$39</span>
+        <span class="price-note">Introductory price through Jan 31, 2027 · $49 from Feb 1, 2027 · one-time purchase</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://choabster.gumroad.com/l/ecommerce-seller-profit-1099k-2027" rel="noopener">Buy on Gumroad — $39</a>
+        <a class="btn btn-ghost" href="../">See all BlueCho tools</a>
+      </div>
+      <ul class="trust-line">
+        <li>14-day money-back guarantee</li>
+        <li>Instant download</li>
+        <li>Excel 2016+ &amp; Google Sheets</li>
+        <li>Support: choabs@gmail.com</li>
+      </ul>
+    </div>
+    <figure class="hero-media">
+      <img src="../assets/img/p6-cover.png" alt="E-commerce Seller Profit, Fee Engine & 1099-K Reconciliation 2027 cover — 8 tabs, 100 SKUs, 500 orders, 12 months, editable fee engine for Etsy, Shopify, Amazon, TikTok Shop and direct sales." width="1280" height="720">
+      <figcaption>E-commerce Seller Profit, Fee Engine &amp; 1099-K Reconciliation 2027 — what is inside (SAMPLE DATA — DEMO COPY).</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="tabs-heading-p6">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">What it does</p>
+      <h2 id="tabs-heading-p6">Eight connected tabs, from order to true net profit</h2>
+      <p>Enter orders once. The Fee Engine prices every channel, the SKU Catalog shows unit economics, the Dashboard and Monthly P&amp;L tie to the penny, and the 1099-K tab checks what the platform reports against your own books.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature"><span class="num">01</span><h3>Start Here</h3><p>Setup checklist, colour legend, platform-fee disclaimer, the 1099-K federal-vs-state note, currency/dates/printing notes and the full legal, refund, seller-information and privacy notices.</p></div>
+      <div class="feature"><span class="num">02</span><h3>Dashboard</h3><p>12 live KPIs — gross sales, refunds, net revenue, fees, COGS + shipping + packaging, ad spend, operating expenses, true net profit, net margin %, avg ROAS, avg ACoS and 1099-K variance — a channel breakdown for Etsy / Shopify / Amazon / TikTok Shop / Direct and a Data Health Check panel.</p></div>
+      <div class="feature"><span class="num">03</span><h3>Fee Engine</h3><p>Editable platform fee presets — listing fee, referral/transaction %, payment %, fixed fee per order, per-unit fulfillment, optional program/ads %, monthly plan fee and refund fee credit % — with a verification date and source note for every row. 5 platform rows (rows 7–11).</p></div>
+      <div class="feature"><span class="num">04</span><h3>SKU Catalog</h3><p>Up to 100 SKUs: retail price, COGS, packaging, average shipping cost, estimated fee per unit via INDEX/MATCH, unit contribution margin, margin %, break-even ad spend (Max CPA), break-even ROAS, break-even ACoS %, a margin-health flag, units sold and net profit from 2027 orders.</p></div>
+      <div class="feature"><span class="num">05</span><h3>Orders Log</h3><p>Up to 500 orders: date, order ID, channel and SKU dropdowns, quantity, gross sale, shipping charged, discount, refund, optional actual fee override, ad attributed, auto fee, COGS/packaging/shipping, net revenue, net profit, net margin % and a per-row Data Check flag.</p></div>
+      <div class="feature"><span class="num">06</span><h3>Expenses &amp; Inventory</h3><p>Up to 80 non-order operating expenses in 11 illustrative Schedule C-style categories (with Business Use %), plus an optional 40-row inventory purchase log and a simple beginning + purchases − COGS inventory summary.</p></div>
+      <div class="feature"><span class="num">07</span><h3>1099-K Reconciliation</h3><p>12 months of 1099-K Box 1a gross vs your Orders Log: expected book gross, refunds, fees, variance $ and %, a Matched / Review / Awaiting 1099-K / Check entry status, a Book Net Payout Est. and a threshold-reminder box.</p></div>
+      <div class="feature"><span class="num">08</span><h3>Monthly P&amp;L</h3><p>12-month 2027 income statement: revenue lines, variable costs, contribution margin, 11 operating-expense categories plus an Uncategorized catch line, net profit before tax and net margin %, with FY YTD totals. Printable, fit-to-one-page.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="stats-heading-p6">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="stats-heading-p6">Inside the workbook</h2>
+      <p>A fictional DEMO store ships beside the blank copy so you can see every formula working before you type your own orders.</p>
+    </div>
+    <ul class="stats">
+      <li class="stat"><strong>8</strong><span>connected tabs</span></li>
+      <li class="stat"><strong>100</strong><span>SKUs in the catalog</span></li>
+      <li class="stat"><strong>500</strong><span>orders · 80 expenses · 40 inventory purchases</span></li>
+      <li class="stat"><strong>5</strong><span>editable platform fee presets</span></li>
+      <li class="stat"><strong>12</strong><span>months of 1099-K reconciliation &amp; P&amp;L</span></li>
+      <li class="stat"><strong>10</strong><span>page PDF Quick Start Guide</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="gallery-heading-p6">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Rendered from the DEMO workbook</p>
+      <h2 id="gallery-heading-p6">See it in action</h2>
+      <p>The DEMO is a fictional US home-goods store (Maple &amp; Moss Home Goods) with 338 orders across 5 channels — labelled SAMPLE DATA — DEMO COPY.</p>
+    </div>
+    <div class="gallery">
+      <figure class="wide">
+        <img src="../assets/img/p6-dashboard.png" alt="Dashboard preview: gross sales $13,714.01, refunds $562.62, net revenue $13,904.99, platform and payment fees $1,527.49, COGS, shipping and packaging $6,270.55, ad spend $356.79, operating expenses $4,206.18, true net profit $1,543.98, net margin 11.1%, avg ROAS 6.05x, avg ACoS 16.5%, and a five-channel breakdown." width="1600" height="1000" loading="lazy">
+        <figcaption>Dashboard — 12 live KPIs, a channel-by-channel breakdown and the Data Health Check.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p6-sku.png" alt="SKU Catalog preview: retail price, COGS, packaging, shipping, estimated fee per unit, contribution margin, margin percent, break-even ad spend, ROAS and ACoS, with a margin-health flag for each SKU." width="1600" height="1000" loading="lazy">
+        <figcaption>SKU Catalog — unit economics and break-even ad math for every SKU.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p6-fee.png" alt="Fee Engine preview: editable rate cards for Etsy, Shopify Basic, Amazon, TikTok Shop and Direct, with listing fee, referral percent, payment percent, fixed fee, fulfillment, refund fee credit and monthly plan columns." width="1600" height="1000" loading="lazy">
+        <figcaption>Fee Engine — editable rate cards for 5 channels; change a rate and the whole workbook recalculates.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p6-1099k.png" alt="1099-K Reconciliation preview: 12 months of 1099-K Box 1a gross compared with the Orders Log, showing variance dollars and percent, Matched or Review status and estimated net payout." width="1600" height="1000" loading="lazy">
+        <figcaption>1099-K Reconciliation — platform-reported gross vs your own books, month by month.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="math-heading-p6">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Transparent math</p>
+      <h2 id="math-heading-p6">From gross sales to true net profit — measured in the DEMO</h2>
+      <p>Click any result cell and read the formula. The DEMO store's 2027 waterfall, step by step:</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption>Fictional DEMO store — 338 orders across 5 channels in 2027</caption>
+        <thead><tr><th scope="col">Line</th><th scope="col">How it is calculated</th><th scope="col" class="num">DEMO amount</th></tr></thead>
+        <tbody>
+          <tr><td>Gross sales (items)</td><td>Sum of order sales for 2027 orders</td><td class="num">$13,714.01</td></tr>
+          <tr><td>Refunds</td><td>Sum of refunds on 2027 orders</td><td class="num">$562.62</td></tr>
+          <tr><td>Net revenue</td><td>Gross sales + shipping charged − discounts − refunds + platform sales tax collected</td><td class="num">$13,904.99</td></tr>
+          <tr><td>Platform &amp; payment fees</td><td>Auto fee from the Fee Engine, or your Actual Fee Override</td><td class="num">$1,527.49</td></tr>
+          <tr><td>COGS + packaging + shipping cost</td><td>Per-order cost of the items sold, plus packaging and actual shipping</td><td class="num">$6,270.55</td></tr>
+          <tr><td>Order-attributed ad spend</td><td>Ad spend you attribute to each order</td><td class="num">$356.79</td></tr>
+          <tr><td><strong>True net profit (before tax)</strong></td><td>Net revenue − fees − COGS/packaging/shipping − ad spend − non-order operating expenses</td><td class="num"><strong>$1,543.98</strong></td></tr>
+          <tr><td><strong>Net margin %</strong></td><td>True net profit ÷ net revenue</td><td class="num"><strong>11.1%</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">DEMO figures are fictional and illustrative. Average ROAS 6.05x and average ACoS 16.5% come from the same DEMO orders. Your results depend on your prices, costs and fees.</p>
+    <div class="split" style="margin-top:28px">
+      <div class="panel">
+        <h3>Built-in fee presets (editable defaults — illustrative as of 2026-12-30)</h3>
+        <ul>
+          <li><strong>Etsy</strong> — $0.20 listing · 6.5% transaction · 3.0% payment · $0.25 per order</li>
+          <li><strong>Shopify Basic</strong> — 2.9% + $0.30 · $39 monthly plan</li>
+          <li><strong>Amazon</strong> — 15% referral · $0.30 fixed · $4.50 per-unit fulfillment · $39.99 monthly</li>
+          <li><strong>TikTok Shop</strong> — 6.0% referral</li>
+          <li><strong>Direct / Other</strong> — 2.9% + $0.30 payment processing</li>
+        </ul>
+      </div>
+      <div class="panel panel-soft">
+        <h3>Guardrails built in</h3>
+        <ul>
+          <li><strong>Break-even ad math per SKU</strong> — Max CPA, break-even ROAS and break-even ACoS % from each SKU's unit contribution margin.</li>
+          <li><strong>Never a fake margin on a loss</strong> — Net Margin % reads blank when net revenue is $0 or less.</li>
+          <li><strong>Overrides when you know better</strong> — type the real fee from your platform statement in the Orders Log override column.</li>
+          <li><strong>Dashboard = Monthly P&amp;L</strong> — both use the same 2027 date filter, so the Dashboard True Net Profit always equals the P&amp;L Net Profit.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="who-heading-p6">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="who-heading-p6">Who it is for — and who it is not for</h2>
+    </div>
+    <div class="split">
+      <div class="panel">
+        <h3>It is for you if…</h3>
+        <ul>
+          <li>You are a working U.S. seller on Etsy, Shopify (Basic), Amazon, TikTok Shop or your own direct store.</li>
+          <li>You want to know what each SKU really earns after fees, COGS, shipping, refunds and ads.</li>
+          <li>You want to know the most you can pay in ads to get one more sale (break-even CPA, ROAS, ACoS).</li>
+          <li>You get a Form 1099-K or an annual payout report and want your own books to match it.</li>
+          <li>You prefer a local spreadsheet with visible formulas and no subscription.</li>
+        </ul>
+      </div>
+      <div class="panel panel-soft">
+        <h3>It is not for you if…</h3>
+        <ul>
+          <li>You need full double-entry accounting, bank feeds or automatic receipt scanning.</li>
+          <li>You need the workbook to file your taxes — it is a tracking and reconciliation tool, not tax advice.</li>
+          <li>You need more than 5 channels, 100 SKUs or 500 orders in one copy.</li>
+          <li>You are outside the United States and need non-U.S. tax rules or multi-currency conversion.</li>
+        </ul>
+        <div class="notice" style="margin-top:16px">
+          <p><strong>Important limits:</strong> fee presets are editable defaults, illustrative as of 2026-12-30 — platform fees vary by country, plan, category and promotions. Amazon referral fees vary by category and FBA fulfillment fees by size tier, weight and price band; confirm your own rates on each platform's official fee page. The 1099-K federal threshold (over $20,000 AND more than 200 transactions) is a reminder only — many states set lower thresholds.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="files-heading-p6">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">What you get</p>
+      <h2 id="files-heading-p6">Two workbooks and a 10-page guide</h2>
+    </div>
+    <div class="feature-grid">
+      <div class="feature"><h3>Ecommerce_Seller_Profit_1099K_2027.xlsx</h3><p>Clean blank workbook — 8 tabs, ready for your own store: Fee Engine, SKU Catalog, Orders Log, Expenses &amp; Inventory, 1099-K Reconciliation and Monthly P&amp;L.</p></div>
+      <div class="feature"><h3>Ecommerce_Seller_Profit_1099K_2027_DEMO.xlsx</h3><p>Filled DEMO workbook — a fictional US home-goods store with 338 orders across 5 channels in 2027 ($13,714.01 gross sales, $1,543.98 true net profit, 11.1% net margin) so you can see every formula working.</p></div>
+      <div class="feature"><h3>Quick_Start_Guide_Ecommerce_Profit_2027.pdf</h3><p>10-page US Letter guide: setup, fee engine, break-even math, 1099-K walkthrough, FAQ and legal notices.</p></div>
+    </div>
+    <div class="notice notice-accent" style="margin-top:24px">
+      <p><strong>Two workbooks included:</strong> a clean one to start fresh and a DEMO workbook filled with a fictional store so you can learn by looking. Seller: BlueCho (individual digital creator, not a registered business entity), Republic of Korea. Contact: choabs@gmail.com. Gumroad acts as merchant of record for payment processing, checkout, and applicable indirect taxes.</p>
+    </div>
+  </div>
+</section>
+</main>
+<section class="section section-tight">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>Know what each SKU really earns</h2>
+        <p>Editable platform fees, true net profit per order and per SKU, break-even ad math and a monthly 1099-K reconciliation — with a fictional DEMO store to learn from.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://choabster.gumroad.com/l/ecommerce-seller-profit-1099k-2027" rel="noopener">Buy on Gumroad — $39</a>
+          <a class="btn btn-ghost" href="../">See all BlueCho tools</a>
+        </div>
+        <p class="small-note">14-day money-back guarantee · Secure checkout and instant download through Gumroad · Support: choabs@gmail.com</p>
+      </div>
+      <div class="cta-price">
+        <div class="price">$39 </div>
+        <div class="price-note">intro price through Jan 31, 2027 · then $49</div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="faq" aria-labelledby="faq-heading">
+  <div class="wrap narrow">
+    <div class="section-head"><h2 id="faq-heading">E-commerce Seller Profit &amp; 1099-K FAQ</h2><p>Compatibility, fee presets, 1099-K reconciliation, row limits, error handling and refund questions.</p></div>
+    <div class="faq">
+      <details class="faq-item"><summary>Does it work in Excel and Google Sheets?</summary><div class="faq-answer">Built for Microsoft Excel 2016 or newer, Microsoft 365 and Google Sheets, using only classic universal functions (SUMIFS, COUNTIFS, INDEX/MATCH, IFERROR, IF, TRIM, DATE). No macros, no add-ins, no external links. Excel 2016+ is the primary target; before relying on it in Google Sheets, run the 5-minute smoke test: open the DEMO copy, confirm the Channel / SKU / Category dropdown lists and the amber/green Data Check colours carried over, then spot-check one SKU fee and one order total.</div></details><details class="faq-item"><summary>Do I need an account, a subscription or an internet connection?</summary><div class="faq-answer">No. Your data stays with you. This product is a local spreadsheet and PDF file with no tracking scripts and no account, cloud sync or server operated by BlueCho — the files stay on your device unless you choose to upload them to cloud services such as Google Sheets, OneDrive or iCloud (that provider's terms apply). We never collect, view or store the personal or financial data you enter into your copy.</div></details><details class="faq-item"><summary>Is this tax advice? Can I file from it?</summary><div class="faq-answer">No. This template is an educational and organizational tool only. It does not constitute tax, accounting, legal, financial or business advice, and does not create a CPA, attorney or fiduciary relationship. The 1099-K Reconciliation compares what your platform reports (Form 1099-K Box 1a or the annual payout report) with your own Orders Log so your accountant gets clean numbers — confirm filing rules and thresholds with a qualified professional.</div></details><details class="faq-item"><summary>What if my platform fees are different from the presets?</summary><div class="faq-answer">Edit the Fee Engine rates in place. They are editable defaults, illustrative as of 2026-12-30. For one-off differences, type the real fee from your statement in the Orders Log Actual Fee Override column (0 is a valid override).</div></details><details class="faq-item"><summary>Can I add another platform (eBay, Walmart, Squarespace…)?</summary><div class="faq-answer">The Fee Engine has 5 platform rows (rows 7–11) and every lookup, dropdown and Dashboard channel row reads only those rows. To model another platform, rename a row you do not use — “Direct / Other” in A11 is the usual candidate — enter its rates, then re-pick the Channel in the SKU Catalog and Orders Log dropdowns.</div></details><details class="faq-item"><summary>How does the 1099-K reconciliation work?</summary><div class="faq-answer">Each month you enter the gross the platform reports (1099-K Box 1a or the annual payout report) and, if you have it, the sales tax the platform collected. The workbook compares that with your Orders Log gross, shows variance $ and %, and marks the month Matched or Review. Book Net Payout Est. subtracts the platform sales tax collected, refunds and fees so it matches what should land in your bank. It also reminds you of the federal threshold (gross payments over $20,000 AND more than 200 transactions), that payment-card transactions have no minimum, and that many states set lower thresholds (some as low as $600 or $1,000). Thresholds and filing rules change — confirm with your state tax authority for your own tax year.</div></details><details class="faq-item"><summary>How many orders and SKUs can it hold?</summary><div class="faq-answer">100 SKUs, 500 orders, 80 expense entries, 40 inventory purchases and 12 months (2027). All totals are bounded to those rows — rows past the limit are not counted. Orders dated outside 2027 or undated are counted in the Dashboard Data Health Check and excluded from the 2027 Dashboard KPIs, SKU Catalog results, Monthly P&amp;L and 1099-K Reconciliation (not silently dropped).</div></details><details class="faq-item"><summary>What happens if I enter something wrong?</summary><div class="faq-answer">Nothing breaks. The workbook recalculates with no error cells even with unknown channels, unknown SKUs, refunds larger than the sale, refund + discount larger than the sale, a negative refund or discount, missing dates, a blank COGS, a duplicate SKU ID, zero prices, zero ad spend or text typed into a Qty or money cell (text reads as $0 and the row is flagged) — each case shows an amber flag telling you what to fix. An expense with a blank or mistyped category is flagged and lands on the Monthly P&amp;L line “Uncategorized / Other (Check category)”, so the Dashboard and the P&amp;L still tie.</div></details><details class="faq-item"><summary>Does a refund remove the product cost?</summary><div class="faq-answer">No — a refund reverses revenue only. COGS, packaging and shipping cost stay on the order (correct when the item is not returned, or returns damaged). For a resellable return, set Qty to 0 after the refund (keeps the refund, drops the cost) or record the restocked cost back in Expenses.</div></details><details class="faq-item"><summary>What is the refund policy?</summary><div class="faq-answer">14-day money-back guarantee. If you find a defect, a broken file or a mismatch with the listing, email choabs@gmail.com within 14 days of purchase for a full refund through Gumroad to your original payment method.</div></details>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">B</span> BlueCho Tools</div>
+        <p>Plain Excel &amp; Google Sheets workbooks with visible formulas, sourced IRS figures where tax matters, and no macros, logins or subscriptions.</p>
+        <p>Support: <a href="mailto:choabs@gmail.com">choabs@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="../free-q4-tax-checklist/">Q4 2026 Freelancer Tax Checklist</a></li>
+          <li><a href="../1099-tax-tracker-2027/">Freelancer 1099 Tax &amp; Invoice Tracker 2027</a></li>
+          <li><a href="../agency-cash-flow-tracker/">Service Agency Cash Flow &amp; Retainer Tracker</a></li>
+          <li><a href="../ai-inbox-commitment-tracker-2027/">AI Inbox &amp; Commitment Tracker 2027</a></li>
+          <li><a href="../wedding-vendor-hidden-fee-tracker-2027/">Wedding Vendor Contract, Hidden Fee &amp; Payment Milestone Tracker 2027</a></li>
+          <li><a href="../household-cfo-2027/">Household CFO 2027 — Paycheck, Debt Payoff &amp; Net-Worth OS</a></li>
+          <li><a href="../ecommerce-seller-profit-1099k-2027/">E-commerce Seller Profit &amp; 1099-K 2027</a></li>
+          <li><a href="../str-host-finance-suite-2027/">STR Host &amp; Co-Host Finance Suite 2027</a></li>
+          <li><a href="../student-os-2027/">Student OS 2027 — College Applications, Scholarships, FAFSA &amp; Semester Planner</a></li>
+          <li><a href="../contractor-job-costing-2027/">Contractor Job Costing, Estimate &amp; Change-Order Tracker 2027</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../">BlueCho Tools home</a></li>
+          <li><a href="../free-q4-tax-checklist/">Free Q4 2026 checklist</a></li>
+          <li><a href="https://choabster.gumroad.com/" rel="noopener">Gumroad store</a></li>
+          <li><a href="../llms.txt">llms.txt (AI summary)</a></li>
+          <li><a href="../sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>BlueCho Tools makes spreadsheet templates and PDF guides. <strong>Not tax, legal, or financial advice.</strong> Not affiliated with or endorsed by the IRS, Microsoft, Google, Gumroad, or any other company named. Microsoft Excel and Microsoft 365 are trademarks of Microsoft Corporation; Google Sheets is a trademark of Google LLC; Gumroad is a trademark of Gumroad, Inc.</p>
+      <p>IRS figures were verified against irs.gov on 12/22/2026 and can change; the 2027 standard business mileage rate (<strong>76.5¢/mile</strong>) was confirmed from IRS Notice 2027-2 / IR-2026-155 on 12/28/2026. Paid products include a 14-day money-back guarantee. Prices are in USD.</p>
+      <p>Seller: BlueCho (individual digital creator, not a registered business entity), Republic of Korea. Contact: <a href="mailto:choabs@gmail.com">choabs@gmail.com</a>. Gumroad acts as merchant of record for payment processing, checkout, and applicable indirect taxes.</p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 BlueCho Tools. All rights reserved.</span>
+      <span>Support: <a href="mailto:choabs@gmail.com">choabs@gmail.com</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
