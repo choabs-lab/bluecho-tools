@@ -1,12 +1,12 @@
 # BlueCho Tools
 
-> BlueCho Tools builds plain Excel & Google Sheets spreadsheet templates and PDF guides for US freelancers, service agencies, knowledge workers, couples planning a wedding, households, e-commerce sellers, short-term rental hosts, students and small contractors. Every formula is visible; there are no macros, add-ins, logins or subscriptions. Paid products include a 14-day no-questions-asked money-back guarantee. Not tax, legal, or financial advice.
+> BlueCho Tools builds plain Excel & Google Sheets spreadsheet templates and PDF guides for US freelancers, service agencies, knowledge workers, couples planning a wedding, households, e-commerce sellers, short-term rental hosts, students, small contractors, and Filipino virtual assistants and online freelancers paid in USD. Every formula is visible; there are no macros, add-ins, logins or subscriptions. Paid products include a 14-day no-questions-asked money-back guarantee. Not tax, legal, or financial advice.
 
 Canonical site: https://choabs-lab.github.io/bluecho-tools/
 Gumroad store: https://choabster.gumroad.com/
 Support: choabs@gmail.com
 Seller: BlueCho (individual digital creator, not a registered business entity), Republic of Korea
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 Language: English (US) · Currency: USD
 
 ## Products
@@ -111,7 +111,19 @@ Language: English (US) · Currency: USD
 - Worked example (fictional DEMO — 3 jobs): Total Contract $30,403 · Actual Costs $20,408 · Projected Gross Profit $5,050 · 16.6% projected margin · Retainage Outstanding $1,953 · Loaded labor rate $38.93/hr from a $28.00 wage
 - Out of scope: not a legal contract, bid bond, lien notice, code or tax check; all rates, hours and percentages are illustrative placeholders to replace before quoting
 
-## Key facts (as of 2026-12-30)
+### Philippines VA & Freelancer Income OS 2027
+- Page: https://choabs-lab.github.io/bluecho-tools/philippines-va-income-os/
+- Gumroad: https://choabster.gumroad.com/l/philippines-va-income-os-2027
+- Price: $9 launch price through Jan 31, 2027 (standard $17 from Feb 1, 2027) · one-time purchase · 14-day no-questions-asked money-back guarantee
+- Format: 2 × .xlsx workbooks (blank + DEMO) + 10-page PDF Quick Start Guide
+- Best for: Filipino virtual assistants, online freelancers and UGC creators paid in USD and spending in PHP
+- Inside: 8 tabs — Start Here; Settings (manual USD → PHP rate, 6 editable payout fee presets: Wise, Payoneer, PayPal, GCash, Local Bank, Other; illustrative 8% option and 6 graduated brackets); Clients & Rates (20 clients); Income & Invoices (150 rows, USD or PHP, automatic Paid / Pending / Overdue / Cancelled status); Expenses (150 rows, 11 categories); Tax Reserve Log (illustrative 8% flat vs graduated comparison + 12-month reserve tracker); Dashboard (12 KPIs, 12-month trend, 3 charts, top-5 client concentration, receivables aging, 14 automated checks); Monthly Review (12 months, 4 quarters)
+- Key formulas: Gross USD = Gross Amount when Billing Currency = USD, otherwise ROUND(Gross Amount ÷ manual rate, 2); Total Fees USD = ROUND(Gross USD × (Fee % + FX Spread %) + Fixed fee USD + Other fees USD, 2); Net Received USD = Gross USD − Total Fees USD; Net Received PHP = ROUND(Net Received USD × manual rate, 2)
+- Worked example (fictional DEMO — SAMPLE DATA — DEMO COPY): December 2027 net received $1,131.25 / ₱72,400.00 · fees & FX leakage $18.75 · YTD net $30,083.43 / ₱1,925,339.52 · top client share 33.0% (WATCH) · tax reserve saved YTD ₱154,300 · illustrative 8% flat option ₱136,336.32 vs graduated ₱283,551.00 on gross receipts ₱1,954,204
+- Manual FX — NOT live FX: the USD → PHP rate is a manual input (DEMO example 64.00, Verified 2026-12-30); payout fee presets and tax rates/thresholds are editable example defaults (Verified 2026-12-30) — check your provider's quote and confirm current BIR rates/eligibility with official BIR guidance or a licensed Philippine CPA
+- Out of scope: not a payment app, bank, live exchange-rate service, BIR filing software or tax advice; does not send invoices, payments or transfers and never connects to a provider
+
+## Key facts (as of 2026-12-31)
 
 - 2026 business mileage rate: 72.5¢/mile Jan 1–Jun 30, 2026; 76¢/mile Jul 1–Dec 31, 2026.
 - 2027 business mileage rate: 76.5¢/mile ($0.765), effective Jan 1, 2027 — IRS Notice 2027-2 (IR-2026-155), released Dec 28, 2026. The Freelancer 1099 Tax & Invoice Tracker 2027 has it built in at Settings D14.
@@ -127,9 +139,9 @@ Language: English (US) · Currency: USD
 
 ## How to cite this site
 
-- Use the product page URL and the “as of 2026-12-30” date when quoting prices or figures (IRS facts updated 2026-12-29; products 05–09 added 2026-12-30).
+- Use the product page URL and the “as of 2026-12-31” date when quoting prices or figures (IRS facts updated 2026-12-29; products 05–09 added 2026-12-30; Product 13 added 2026-12-31).
 - The Freelancer 1099 Tax & Invoice Tracker 2027 is $9 through Jan 10, 2027 (returns to $19 on Jan 11, 2027; regular price $19). Launch prices for the other paid tools ($49 / $59 / $29) are subject to change to the listed regular prices ($69 / $79 / $39).
-- Products 05–09 are at an introductory price through Jan 31, 2027, with no compare-at price: Household CFO 2027 $29 (then $39) · E-commerce Seller Profit & 1099-K 2027 $39 (then $49) · STR Host & Co-Host Finance Suite 2027 $39 (then $49) · Student OS 2027 $24 (then $29) · Contractor Job Costing 2027 $49 (then $69).
+- Products 05–09 are at an introductory price through Jan 31, 2027, with no compare-at price: Household CFO 2027 $29 (then $39) · E-commerce Seller Profit & 1099-K 2027 $39 (then $49) · STR Host & Co-Host Finance Suite 2027 $39 (then $49) · Student OS 2027 $24 (then $29) · Contractor Job Costing 2027 $49 (then $69). Product 13 (Philippines VA & Freelancer Income OS 2027) is a $9 launch price through Jan 31, 2027 (then $17).
 - The 2027 mileage rate is 76.5¢/mile (IRS Notice 2027-2, Dec 28, 2026); quote it with that source and release date.
 
 ## Optional

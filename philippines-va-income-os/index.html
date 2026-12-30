@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Philippines VA &amp; Freelancer Income OS 2027 — USD → PHP Income, Fees &amp; Tax Reserve (Excel + Google Sheets)</title>
+<meta name="description" content="An 8-tab Excel workbook for Filipino VAs, freelancers and UGC creators: log invoices in USD or PHP, convert with a manual USD → PHP rate you type, subtract Wise, Payoneer, PayPal or GCash fees, and see real net pay. $9 launch through Jan 31, 2027 (then $17). 14-day no-questions-asked money-back guarantee.">
+<link rel="canonical" href="https://choabs-lab.github.io/bluecho-tools/philippines-va-income-os/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b1b2b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BlueCho Tools">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Philippines VA &amp; Freelancer Income OS 2027 — USD → PHP Income, Fees &amp; Tax Reserve (Excel + Google Sheets)">
+<meta property="og:description" content="An 8-tab Excel workbook for Filipino VAs, freelancers and UGC creators: log invoices in USD or PHP, convert with a manual USD → PHP rate you type, subtract Wise, Payoneer, PayPal or GCash fees, and see real net pay. $9 launch through Jan 31, 2027 (then $17). 14-day no-questions-asked money-back guarantee.">
+<meta property="og:url" content="https://choabs-lab.github.io/bluecho-tools/philippines-va-income-os/">
+<meta property="og:image" content="https://choabs-lab.github.io/bluecho-tools/assets/img/p13-cover.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Philippines VA &amp; Freelancer Income OS 2027 cover — DEMO snapshot: net received December 2027 $1,131.25, year-to-date net $30,083.43, top client share 33.0%, tax reserve saved PHP 154,300.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Philippines VA &amp; Freelancer Income OS 2027 — USD → PHP Income, Fees &amp; Tax Reserve (Excel + Google Sheets)">
+<meta name="twitter:description" content="An 8-tab Excel workbook for Filipino VAs, freelancers and UGC creators: log invoices in USD or PHP, convert with a manual USD → PHP rate you type, subtract Wise, Payoneer, PayPal or GCash fees, and see real net pay. $9 launch through Jan 31, 2027 (then $17). 14-day no-questions-asked money-back guarantee.">
+<meta name="twitter:image" content="https://choabs-lab.github.io/bluecho-tools/assets/img/p13-cover.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://choabs-lab.github.io/bluecho-tools/philippines-va-income-os/#product",
+  "name": "Philippines VA & Freelancer Income OS 2027 — USD → PHP Invoices, Payout Fee & FX Leakage, Tax Reserve Comparison and Client Concentration (Excel + Google Sheets)",
+  "description": "Philippines VA & Freelancer Income OS 2027: an 8-tab Excel and Google Sheets workbook for Filipino virtual assistants, online freelancers and UGC creators paid in USD — manual USD to PHP rate, 6 editable payout fee presets, 20 clients, 150 invoice rows, 150 expense rows, an illustrative 8% vs graduated tax comparison, a 12-month tax reserve log and a 12-KPI dashboard.",
+  "url": "https://choabs-lab.github.io/bluecho-tools/philippines-va-income-os/",
+  "image": [
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p13-cover.png",
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p13-dashboard.png",
+    "https://choabs-lab.github.io/bluecho-tools/assets/img/p13-tax.png"
+  ],
+  "sku": "BC-PHVA-2027",
+  "brand": {
+    "@type": "Brand",
+    "name": "BlueCho Tools"
+  },
+  "category": "Business & Money > Personal Finance",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://choabster.gumroad.com/l/philippines-va-income-os-2027",
+    "price": "9",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "BlueCho Tools",
+      "url": "https://choabs-lab.github.io/bluecho-tools/"
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 14,
+      "merchantReturnLink": "https://choabster.gumroad.com/l/philippines-va-income-os-2027"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is the USD → PHP exchange rate live?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Settings C8 is a MANUAL rate you type (the DEMO example is 64.00, Verified 2026-12-30). The workbook never connects to the internet and never fetches rates. Every conversion is your rate × your amount, rounded to the cent per row with ROUND(x, 2)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which payout methods are included?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Six editable presets — Wise, Payoneer, PayPal, GCash, Local Bank and Other / Custom . Each row has Fee %, Fixed fee USD and FX Spread % on Settings rows 18–23. They are example values observed on 2026-12-30, not live provider rates: edit them to match the quote shown in your provider's own app. The workbook never connects to a provider."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is the invoice status decided?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Automatically: Cancelled (Cancelled = Yes) → Paid (a real Date Received is entered) → Overdue (Due Date before the As-of date on Settings C10) → Pending. Leave the as-of date blank to use TODAY(). Days Overdue is the as-of date minus the due date for Overdue invoices only."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the Tax Reserve Log file a BIR return or compute my tax?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is an illustrative comparison calculator: the 8% flat option vs the 6 graduated brackets, using editable example rates and thresholds, plus a 12-month reserve tracker. It does not file or compute any BIR form and is not tax advice. Confirm current BIR rates and eligibility (e.g. TRAIN Law thresholds, registration, VAT/percentage tax) with official BIR guidance or a licensed Philippine CPA. The ₱250,000 reduction generally applies only to purely self-employed taxpayers, not mixed-income earners (RMO 23-2018)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the 14 automated Data Check rows?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Income rows where Gross Amount is text or missing; missing or unrecognized Billing Currency; missing or invalid Invoice Date; missing Client Code or a code not in Clients & Rates; missing or unknown Payout Method; missing or invalid Due Date; Date Received earlier than Invoice Date; Due Date earlier than Invoice Date; Cancelled rows that also have a Date Received; duplicate Invoice IDs; invoices dated outside the tax year; leading or trailing spaces in a code cell; Client rows with a Row Check warning; Expense rows with a Row Check warning."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the table limits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fixed capacity: 20 clients , 150 invoice rows , 150 expense rows , 6 payout fee presets , 11 expense categories , 12 months and 4 quarters . Tables do not auto-extend — copy the Blank file for a new year instead of adding rows beyond the ranges."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it send invoices, payments or transfers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The workbook records and calculates what you enter — you send and receive money yourself with your own provider. It does not connect to banks, e-wallets, payment providers or marketplaces, does not fetch live exchange rates, and is not a payment app, a bank, a live exchange-rate service, BIR software, a tax return or a contract."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I not type into the workbook?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use client codes or initials (for example “CL-01”) instead of full legal names, and never type TIN, SSS, PhilHealth or Pag-IBIG numbers, bank or GCash account numbers, passwords or one-time PINs. The file is 100% local — BlueCho runs no account, cloud sync or server and never collects what you enter. If you open it in Google Sheets, Excel for the web, OneDrive or iCloud, that provider's cloud terms apply."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is in the DEMO copy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A fictional 2027 year — 8 clients, 72 invoices (63 Paid · 3 Pending · 5 Overdue · 1 Cancelled), 31 expenses and 12 months of reserve entries — clearly marked SAMPLE DATA — DEMO COPY . Every client, invoice, amount, date, payout method, fee and exchange rate in it is fictional sample data for illustration only (Verified 2026-12-30), never a real client's results."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work on a phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The .xlsx opens in the Excel or Google Sheets app. For the full dashboard a computer screen is better. The workbook is built for USD-style formatting ($ and ₱, mm/dd/yyyy dates, US Letter paper — on A4 choose Fit to page)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the refund policy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "14-day no-questions-asked money-back guarantee. If you are not satisfied for any reason, email choabs@gmail.com within 14 days of purchase for a full refund through Gumroad to your original payment method — no questions asked. If a file is corrupted, will not open, or does not work as described, email choabs@gmail.com and the file will be fixed or replaced — or your purchase refunded, your choice. Nothing in this policy limits any mandatory statutory consumer rights that apply in your country or region (including applicable EU/UK/local rules for digital content and defective goods). Instant digital delivery — EU/UK cancellation right: where local law gives you a 14-day right to cancel digital purchases (for example the EU Consumer Rights Directive 2011/83/EU Art. 16(m) and the UK Consumer Contracts Regulations 2013 reg 37), you request immediate delivery and acknowledge that you lose that cancellation right once the download starts. Your voluntary 14-day no-questions-asked money-back guarantee and any mandatory statutory rights for defective digital content are not affected."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "BlueCho Tools",
+      "item": "https://choabs-lab.github.io/bluecho-tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Philippines VA & Freelancer Income OS 2027",
+      "item": "https://choabs-lab.github.io/bluecho-tools/philippines-va-income-os/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="theme-va">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="BlueCho Tools home">
+      <span class="brand-mark" aria-hidden="true">B</span>
+      <span class="brand-text">BlueCho <strong>Tools</strong></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../#products">All tools</a>
+      <a href="../free-q4-tax-checklist/">Free checklist</a>
+      <a class="nav-hide-sm" href="../#about">About</a>
+      <a class="nav-hide-sm" href="../#faq">FAQ</a>
+      <a class="nav-cta" href="https://choabster.gumroad.com/" rel="noopener">Gumroad store</a>
+    </nav>
+  </div>
+</header>
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <div class="wrap"><ol><li><a href="../">BlueCho Tools</a></li><li aria-current="page">Philippines VA &amp; Freelancer Income OS 2027</li></ol></div>
+</nav>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Philippines VA &amp; freelance income · 2027 edition · Excel + Google Sheets</p>
+      <h1>Philippines VA &amp; Freelancer Income OS 2027</h1>
+      <p class="lead">You earn in US dollars and spend in Philippine pesos — so the number that actually lands in your account is never the number on the invoice. Log every invoice once, in USD or PHP, and this 8-tab workbook converts it with the <strong>manual USD → PHP rate you type</strong>, subtracts the <strong>payout fee % + FX spread % + fixed fee</strong> of the method you picked (Wise, Payoneer, PayPal, GCash, Local Bank or your own preset), and shows your <strong>real net received in USD and PHP</strong>. Then at month end it answers: how much leaked to fees and FX, what is still unpaid and how late, which client your income depends on, an illustrative 8% vs graduated tax comparison, and whether you hit your monthly goal.</p>
+      <ul class="pills">
+        <li class="pill">8 tabs</li>
+        <li class="pill">Manual USD → PHP rate</li>
+        <li class="pill">6 payout fee presets</li>
+        <li class="pill">20 clients · 150 invoices</li>
+        <li class="pill">150 expense rows · 11 categories</li>
+        <li class="pill">14 automated checks</li>
+      </ul>
+      <div class="price-row">
+        <span class="price">$9</span>
+        <span class="price-note">Launch price through Jan 31, 2027 · $17 from Feb 1, 2027 · one-time purchase</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://choabster.gumroad.com/l/philippines-va-income-os-2027" rel="noopener">Buy on Gumroad — $9</a>
+        <a class="btn btn-ghost" href="../">See all BlueCho tools</a>
+      </div>
+      <ul class="trust-line">
+        <li>14-day no-questions-asked money-back guarantee</li>
+        <li>Instant download</li>
+        <li>Excel 2016+ &amp; Google Sheets</li>
+        <li>Support: choabs@gmail.com</li>
+      </ul>
+    </div>
+    <figure class="hero-media">
+      <img src="../assets/img/p13-cover.png" alt="Philippines VA &amp; Freelancer Income OS 2027 cover — 8 connected tabs, 20 clients, 150 invoices, 150 expense rows, manual USD to PHP FX, 6 payout fee presets, 14 automated checks; DEMO snapshot: net received December 2027 $1,131.25 (PHP 72,400), year-to-date net $30,083.43, top client share 33.0%, tax reserve saved PHP 154,300." width="1280" height="720">
+      <figcaption>Philippines VA &amp; Freelancer Income OS 2027 — cover with the fictional 2027 DEMO snapshot (SAMPLE DATA — DEMO COPY).</figcaption>
+    </figure>
+  </div>
+</section>
+<div class="trust-band">
+  <div class="wrap">
+    <p class="trust-bar">Every fee &amp; tax figure is an editable sample default — click any formula to see the exact calculation. No macros, no external connections; runs in plain Excel and Google Sheets. The USD → PHP rate is a manual input, never a live feed.</p>
+  </div>
+</div>
+
+<section class="section" aria-labelledby="tabs-heading-p13">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">What it does</p>
+      <h2 id="tabs-heading-p13">Eight connected tabs, from USD invoice to what you actually keep</h2>
+      <p>Enter each invoice once. The Settings presets price the payout fee and FX spread, the Dashboard shows net received in USD and PHP, and the Tax Reserve Log gives an illustrative 8% vs graduated comparison — clearly labelled as a comparison calculator, never a tax return.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature"><span class="num">01</span><h3>Start Here</h3><p>Privacy &amp; safety banner, 100% local file notice, an 8-step quick start, the tab map with exact row ranges, colour legend, how the math works, quick answers and the full legal, privacy and refund terms.</p></div>
+      <div class="feature"><span class="num">02</span><h3>Settings</h3><p>The tax year, your <strong>MANUAL USD → PHP exchange rate</strong> (example 64.00, Verified 2026-12-30 — never live FX), the as-of date for invoice status, an optional monthly net-income goal and reserve %, <strong>6 payout fee presets</strong> (Wise, Payoneer, PayPal, GCash, Local Bank, Other — Fee %, Fixed fee USD, FX Spread %, all editable example values on rows 18–23), an illustrative tax reference (8% option rate, ₱250,000 exemption, ₱3,000,000 threshold, 3% percentage tax) and the <strong>6 graduated income tax brackets</strong> (rows 36–41).</p></div>
+      <div class="feature"><span class="num">03</span><h3>Clients &amp; Rates</h3><p><strong>20 clients</strong>: Client Code, nickname, client type, rate type (Hourly, Retainer, Per-project, Per-video, Per-post), rate in the contract currency (USD or PHP), automatic Rate in USD, billing cycle, payment terms, status, Paid USD YTD, share of YTD net paid and a Row Check. The roster summary feeds the Dashboard concentration KPI.</p></div>
+      <div class="feature"><span class="num">04</span><h3>Income &amp; Invoices</h3><p><strong>150 invoice rows</strong>: Invoice ID, Client Code, Invoice Date, description, Billing Currency (USD/PHP), Gross Amount, Due Date, Date Received (kept apart from the invoice date), Payout Method, Cancelled and Other Fees USD; automatic Gross USD / Gross PHP, Fee %, Fixed Fee USD, FX Spread %, Total Fees USD, Net Received USD, Net Received PHP, Status (Paid / Pending / Overdue / Cancelled), Days Overdue, Year, Month # and a Row Check.</p></div>
+      <div class="feature"><span class="num">05</span><h3>Expenses</h3><p><strong>150 expense rows</strong> across <strong>11 categories</strong> (Internet, Equipment, Software, Subcontractor, Coworking, UGC Props, Transport, Payment Fees, Training, Marketing, Other) in USD or PHP, converted with the manual rate, with a Receipt? flag and a category summary.</p></div>
+      <div class="feature"><span class="num">06</span><h3>Tax Reserve Log</h3><p>An <strong>illustrative</strong> comparison calculator: 8% flat option vs the graduated brackets (all thresholds and rates are editable example inputs), plus a <strong>12-month tax reserve tracker</strong> with target vs actual saved in PHP. Illustrative only — confirm current BIR rates/eligibility (e.g. TRAIN Law thresholds, registration, VAT/percentage tax) with official BIR guidance or a licensed Philippine CPA.</p></div>
+      <div class="feature"><span class="num">07</span><h3>Dashboard</h3><p>A reporting-month selector (F7) and <strong>12 KPI cards</strong>: net received this month (USD and PHP), fees &amp; FX leakage, invoices paid, expenses, net profit, outstanding receivables (Pending + Overdue), overdue receivables, year-to-date net received (USD and PHP), top client share and tax reserve saved YTD (PHP) — plus a <strong>12-month trend table with 3 charts</strong>, top-5 client concentration with a WATCH/HIGH flag, receivables aging (Pending, 1–30, 31–60, 61+ days) and <strong>14 automated checks</strong>.</p></div>
+      <div class="feature"><span class="num">08</span><h3>Monthly Review</h3><p>A <strong>12-month check-in</strong> against your monthly goal (GOAL MET / NEAR GOAL / BELOW GOAL), a fee-savings what-if simulation, a Q1–Q4 memo and an annual goal tracker (monthly goal × 12).</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="stats-heading-p13">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="stats-heading-p13">Inside the workbook</h2>
+      <p>A fictional 2027 DEMO year (8 clients, 72 invoices, 31 expenses, 12 months of reserve entries) ships beside the blank copy, marked SAMPLE DATA — DEMO COPY.</p>
+    </div>
+    <ul class="stats">
+      <li class="stat"><strong>8</strong><span>connected tabs</span></li>
+      <li class="stat"><strong>20</strong><span>clients · 11 expense categories</span></li>
+      <li class="stat"><strong>150</strong><span>invoice rows · 150 expense rows</span></li>
+      <li class="stat"><strong>6</strong><span>editable payout fee presets</span></li>
+      <li class="stat"><strong>12</strong><span>months of tax reserve tracking</span></li>
+      <li class="stat"><strong>10</strong><span>page PDF Quick Start Guide</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="gallery-heading-p13">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Rendered from the DEMO workbook</p>
+      <h2 id="gallery-heading-p13">See it in action</h2>
+      <p>The DEMO year is fictional — every client, invoice, amount, date, payout method, fee and exchange rate in it is sample data labelled SAMPLE DATA — DEMO COPY, and the rate and fees are editable placeholders, not live quotes.</p>
+    </div>
+    <div class="gallery">
+      <figure class="wide">
+        <img src="../assets/img/p13-dashboard.png" alt="Dashboard preview (SAMPLE DATA — DEMO COPY): December 2027 net received $1,131.25 and PHP 72,400.00, fees and FX leakage $18.75, expenses $34.50, net profit $1,096.75, outstanding receivables $2,955.47, overdue $1,895.89, year-to-date net $30,083.43, top client share 33.0%, tax reserve saved PHP 154,300, a 12-month trend table and receivables aging." width="1600" height="2214" loading="lazy">
+        <figcaption>Dashboard — the month in USD and PHP, fees &amp; FX leakage, receivables aging, top-5 client concentration and 14 automated checks.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p13-invoices.png" alt="Income and Invoices preview: 150 invoice rows with client code, invoice date, billing currency USD or PHP, gross amount, due date, date received, payout method, fee percent, fixed fee, FX spread percent, total fees USD, net received USD and PHP, and an automatic Paid, Pending, Overdue or Cancelled status." width="1600" height="959" loading="lazy">
+        <figcaption>Income &amp; Invoices — fees, FX spread and status calculate themselves from the preset you picked.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p13-tax.png" alt="Tax Reserve Log preview: illustrative 8% flat option PHP 136,336.32 versus graduated PHP 283,551.00 on gross receipts of PHP 1,954,204, with a clear warning that it is illustrative only, plus a 12-month tax reserve tracker." width="1600" height="2571" loading="lazy">
+        <figcaption>Tax Reserve Log — illustrative 8% flat vs graduated comparison, clearly labelled not tax advice, with a 12-month reserve tracker.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/img/p13-clients.png" alt="Clients and Rates preview: 20 client rows with client code, rate type, contract currency, rate in USD, billing cycle, payment terms, status, Paid USD YTD and share of YTD net paid; 8 clients listed and the top client at 33.0% with a WATCH flag." width="1600" height="1452" loading="lazy">
+        <figcaption>Clients &amp; Rates — hourly to retainer, in USD or PHP, and who your income depends on.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="math-heading-p13">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Transparent math</p>
+      <h2 id="math-heading-p13">Manual FX, payout fees and the tax comparison, in plain English</h2>
+      <p>Click any result cell and read the formula.</p>
+    </div>
+    <div class="split">
+      <div class="panel">
+        <h3>Manual USD → PHP rate and payout leakage</h3>
+        <ul>
+          <li><strong>Gross USD</strong> = Gross Amount when Billing Currency = USD; when it is PHP, Gross USD = ROUND(Gross Amount ÷ Settings C8, 2). Gross PHP is the mirror image (Gross USD × rate).</li>
+          <li><strong>The rate is whatever you type</strong> on Settings C8 — the worksheet never downloads exchange rates (DEMO example: 64.00, Verified 2026-12-30).</li>
+          <li><strong>Total Fees USD</strong> = ROUND(Gross USD × (Fee % + FX Spread %) + Fixed fee USD + Other fees USD, 2), with Fee %, Fixed fee and FX Spread looked up from the Payout Method you picked in the Settings presets.</li>
+          <li><strong>Net Received USD</strong> = Gross USD − Total Fees USD; <strong>Net Received PHP</strong> = ROUND(Net Received USD × rate, 2). Every conversion is rounded to the cent per row, so Dashboard totals always tie back to the rows.</li>
+          <li><strong>DEMO fee example on $1,000</strong> (editable placeholder presets, observed 2026-12-30 — not live provider rates): Wise $7.50 · Payoneer $20.00 · PayPal $74.30 · GCash $10.00 · Local Bank $5.25. Check the quote in your provider's own app.</li>
+        </ul>
+      </div>
+      <div class="panel panel-soft">
+        <h3>Status, concentration and the illustrative tax comparison</h3>
+        <ul>
+          <li><strong>Automatic status (column U):</strong> Cancelled (Cancelled = Yes) → Paid (a real Date Received is entered) → Overdue (Due Date before the As-of date on Settings C10; blank = TODAY()) → Pending.</li>
+          <li><strong>Client concentration:</strong> Paid USD YTD per client = SUMIFS of Net Received USD for Paid invoices in the tax year. Top client share = MAX ÷ their sum; the Dashboard shows WATCH at 30%+ and HIGH at 50%+ (DEMO: 33.0%).</li>
+          <li><strong>Illustrative 8% flat option</strong> = ROUND(MAX(0, gross receipts − ₱250,000 if applied) × 8%, 2) only while gross ≤ ₱3,000,000. <strong>Graduated</strong> = bracket base tax + marginal rate × (taxable income − lower bound) from the Settings bracket table (DEMO: ₱136,336.32 vs ₱283,551.00).</li>
+          <li>The ₱250,000 reduction generally applies only to purely self-employed taxpayers, not mixed-income earners (RMO 23-2018). <strong>Illustrative only — not tax advice.</strong> Confirm current BIR rates/eligibility (e.g. TRAIN Law thresholds, registration, VAT/percentage tax) with official BIR guidance or a licensed Philippine CPA.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="research-heading-p13">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Market context</p>
+      <h2 id="research-heading-p13">The Philippine remote-work market — context, observed 2026-12-30</h2>
+    </div>
+    <ul class="stats">
+      <li class="stat"><strong>1.64M → 1.96M</strong><span>IT-BPM sector employment (Nov 2025) and the IBPAP 2026 projection · VA Masters, 2026-04-15</span></li>
+      <li class="stat"><strong>67%</strong><span>of 1,642 Philippine remote workers surveyed work with US employers; about 3 in 10 earn ₱40,000+ a month · Remotify, State of Remote Work in the Philippines 2026</span></li>
+      <li class="stat"><strong>95,297</strong><span>Filipino freelancers on an Upwork profile panel, median monthly earning $749 · UpHunt, observed 2026-12-30</span></li>
+      <li class="stat"><strong>₱64.34</strong><span>reference USD → PHP rate on 2026-12-30 — rates move daily, which is why the workbook uses the manual rate you type · Stooq, 2026-12-30</span></li>
+    </ul>
+    <p class="table-note">Public sources and listing observations only (prices, fees and counts change) — not a prediction of sales, ratings or results, and none of these companies is affiliated with BlueCho. Not affiliated with Wise, Payoneer, PayPal, GCash, Upwork, OnlineJobs.ph, the Bureau of Internal Revenue (BIR), Microsoft (Excel) or Google (Google Sheets).</p>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="who-heading-p13">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="who-heading-p13">Who it is for — and who it is not for</h2>
+    </div>
+    <div class="split">
+      <div class="panel">
+        <h3>It is for you if…</h3>
+        <ul>
+          <li>You are a Filipino virtual assistant, online freelancer or UGC creator paid in USD (or in a mix of USD and PHP).</li>
+          <li>You want to see what actually lands after payout fees and FX spread — not just the invoice total.</li>
+          <li>You bill hourly, on retainer, per project, per video or per post.</li>
+          <li>You want an illustrative 8% vs graduated tax comparison and a monthly PHP tax reserve you actually track.</li>
+          <li>You track client concentration, unpaid invoices and receivables aging, and prefer a local spreadsheet with visible formulas and no subscription.</li>
+        </ul>
+      </div>
+      <div class="panel panel-soft">
+        <h3>It is not for you if…</h3>
+        <ul>
+          <li>You need a payment app, a bank, a live exchange-rate service or a connection to Wise, Payoneer, PayPal or GCash — none is included.</li>
+          <li>You need BIR filing software, a tax return, bookkeeping advice or accounting, tax or legal advice.</li>
+          <li>You need invoice sending, payroll, VAT returns or marketplace integrations.</li>
+          <li>You need more than 20 clients, 150 invoice rows or 150 expense rows in one copy.</li>
+        </ul>
+        <div class="notice" style="margin-top:16px">
+          <p><strong>Illustrative placeholders:</strong> the USD → PHP rate, payout fee presets and tax rates/thresholds are editable sample defaults (Verified 2026-12-30) — replace them with your provider's quote and current official guidance before relying on any amount. Use client codes or initials (for example “CL-01”), and never type TIN, SSS, PhilHealth or Pag-IBIG numbers, bank or GCash account numbers, passwords or one-time PINs into the workbook. <strong>Not tax, legal, or financial advice.</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="files-heading-p13">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">What you get</p>
+      <h2 id="files-heading-p13">Two workbooks and a 10-page guide</h2>
+    </div>
+    <div class="feature-grid">
+      <div class="feature"><h3>Philippines_VA_Income_OS_2027.xlsx</h3><p>Clean Blank workbook — 8 tabs, drop-downs and formulas ready for your year.</p></div>
+      <div class="feature"><h3>Philippines_VA_Income_OS_2027_DEMO.xlsx</h3><p>Fictional 2027 sample year (clearly marked SAMPLE DATA — DEMO COPY) showing every formula: 8 clients, 72 invoices, 31 expenses, 12 months of reserve entries.</p></div>
+      <div class="feature"><h3>Quick_Start_Guide_PH_VA_Income_OS_2027.pdf</h3><p>10-page guide: setup, Settings &amp; fee presets, clients, invoices &amp; statuses, expenses, the illustrative tax comparison, Dashboard, Monthly Review, legal and support.</p></div>
+    </div>
+    <div class="notice notice-accent" style="margin-top:24px">
+      <p><strong>Two workbooks included:</strong> a clean one to start fresh and a DEMO workbook filled with a fictional 2027 year so you can learn by looking. Seller: BlueCho (individual digital creator, not a registered business entity), Republic of Korea. Contact: choabs@gmail.com. Gumroad acts as merchant of record for payment processing, checkout, and applicable indirect taxes.</p>
+    </div>
+  </div>
+</section>
+</main>
+<section class="section section-tight">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>See what actually lands after fees and FX</h2>
+        <p>8 tabs: manual USD → PHP rate, 6 editable payout fee presets, 20 clients, 150 invoices, an illustrative 8% vs graduated tax comparison, a 12-month tax reserve log and a 12-KPI dashboard — with a fictional 2027 DEMO year to learn from.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://choabster.gumroad.com/l/philippines-va-income-os-2027" rel="noopener">Buy on Gumroad — $9</a>
+          <a class="btn btn-ghost" href="../">See all BlueCho tools</a>
+        </div>
+        <p class="small-note">14-day no-questions-asked money-back guarantee · Secure checkout and instant download through Gumroad · Support: choabs@gmail.com</p>
+      </div>
+      <div class="cta-price">
+        <div class="price">$9 </div>
+        <div class="price-note">launch price through Jan 31, 2027 · then $17</div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="faq" aria-labelledby="faq-heading">
+  <div class="wrap narrow">
+    <div class="section-head"><h2 id="faq-heading">Philippines VA &amp; Freelancer Income OS 2027 FAQ</h2><p>Manual USD → PHP FX, payout fee presets, invoice status, the illustrative BIR comparison, table limits, privacy and refund questions.</p></div>
+    <div class="faq">
+      <details class="faq-item"><summary>Is the USD → PHP exchange rate live?</summary><div class="faq-answer">No. Settings C8 is a <strong>MANUAL</strong> rate you type (the DEMO example is 64.00, Verified 2026-12-30). The workbook never connects to the internet and never fetches rates. Every conversion is your rate × your amount, rounded to the cent per row with ROUND(x, 2).</div></details><details class="faq-item"><summary>Which payout methods are included?</summary><div class="faq-answer">Six editable presets — <strong>Wise, Payoneer, PayPal, GCash, Local Bank</strong> and <strong>Other / Custom</strong>. Each row has Fee %, Fixed fee USD and FX Spread % on Settings rows 18–23. They are example values observed on 2026-12-30, not live provider rates: edit them to match the quote shown in your provider's own app. The workbook never connects to a provider.</div></details><details class="faq-item"><summary>How is the invoice status decided?</summary><div class="faq-answer">Automatically: Cancelled (Cancelled = Yes) → Paid (a real Date Received is entered) → Overdue (Due Date before the As-of date on Settings C10) → Pending. Leave the as-of date blank to use TODAY(). Days Overdue is the as-of date minus the due date for Overdue invoices only.</div></details><details class="faq-item"><summary>Does the Tax Reserve Log file a BIR return or compute my tax?</summary><div class="faq-answer">No. It is an <strong>illustrative</strong> comparison calculator: the 8% flat option vs the 6 graduated brackets, using editable example rates and thresholds, plus a 12-month reserve tracker. It does not file or compute any BIR form and is not tax advice. Confirm current BIR rates and eligibility (e.g. TRAIN Law thresholds, registration, VAT/percentage tax) with official BIR guidance or a licensed Philippine CPA. The ₱250,000 reduction generally applies only to purely self-employed taxpayers, not mixed-income earners (RMO 23-2018).</div></details><details class="faq-item"><summary>What are the 14 automated Data Check rows?</summary><div class="faq-answer">Income rows where Gross Amount is text or missing; missing or unrecognized Billing Currency; missing or invalid Invoice Date; missing Client Code or a code not in Clients &amp; Rates; missing or unknown Payout Method; missing or invalid Due Date; Date Received earlier than Invoice Date; Due Date earlier than Invoice Date; Cancelled rows that also have a Date Received; duplicate Invoice IDs; invoices dated outside the tax year; leading or trailing spaces in a code cell; Client rows with a Row Check warning; Expense rows with a Row Check warning.</div></details><details class="faq-item"><summary>What are the table limits?</summary><div class="faq-answer">Fixed capacity: <strong>20 clients</strong>, <strong>150 invoice rows</strong>, <strong>150 expense rows</strong>, <strong>6 payout fee presets</strong>, <strong>11 expense categories</strong>, <strong>12 months</strong> and <strong>4 quarters</strong>. Tables do not auto-extend — copy the Blank file for a new year instead of adding rows beyond the ranges.</div></details><details class="faq-item"><summary>Does it send invoices, payments or transfers?</summary><div class="faq-answer">No. The workbook records and calculates what you enter — you send and receive money yourself with your own provider. It does not connect to banks, e-wallets, payment providers or marketplaces, does not fetch live exchange rates, and is not a payment app, a bank, a live exchange-rate service, BIR software, a tax return or a contract.</div></details><details class="faq-item"><summary>What should I not type into the workbook?</summary><div class="faq-answer">Use client codes or initials (for example “CL-01”) instead of full legal names, and never type TIN, SSS, PhilHealth or Pag-IBIG numbers, bank or GCash account numbers, passwords or one-time PINs. The file is 100% local — BlueCho runs no account, cloud sync or server and never collects what you enter. If you open it in Google Sheets, Excel for the web, OneDrive or iCloud, that provider's cloud terms apply.</div></details><details class="faq-item"><summary>What is in the DEMO copy?</summary><div class="faq-answer">A fictional 2027 year — 8 clients, 72 invoices (63 Paid · 3 Pending · 5 Overdue · 1 Cancelled), 31 expenses and 12 months of reserve entries — clearly marked <strong>SAMPLE DATA — DEMO COPY</strong>. Every client, invoice, amount, date, payout method, fee and exchange rate in it is fictional sample data for illustration only (Verified 2026-12-30), never a real client's results.</div></details><details class="faq-item"><summary>Does it work on a phone?</summary><div class="faq-answer">The .xlsx opens in the Excel or Google Sheets app. For the full dashboard a computer screen is better. The workbook is built for USD-style formatting ($ and ₱, mm/dd/yyyy dates, US Letter paper — on A4 choose Fit to page).</div></details><details class="faq-item"><summary>What is the refund policy?</summary><div class="faq-answer">14-day no-questions-asked money-back guarantee. If you are not satisfied for any reason, email choabs@gmail.com within 14 days of purchase for a full refund through Gumroad to your original payment method — no questions asked. If a file is corrupted, will not open, or does not work as described, email choabs@gmail.com and the file will be fixed or replaced — or your purchase refunded, your choice. Nothing in this policy limits any mandatory statutory consumer rights that apply in your country or region (including applicable EU/UK/local rules for digital content and defective goods). Instant digital delivery — EU/UK cancellation right: where local law gives you a 14-day right to cancel digital purchases (for example the EU Consumer Rights Directive 2011/83/EU Art. 16(m) and the UK Consumer Contracts Regulations 2013 reg 37), you request immediate delivery and acknowledge that you lose that cancellation right once the download starts. Your voluntary 14-day no-questions-asked money-back guarantee and any mandatory statutory rights for defective digital content are not affected.</div></details>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">B</span> BlueCho Tools</div>
+        <p>Plain Excel &amp; Google Sheets workbooks with visible formulas, sourced IRS figures where tax matters, and no macros, logins or subscriptions.</p>
+        <p>Support: <a href="mailto:choabs@gmail.com">choabs@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="../free-q4-tax-checklist/">Q4 2026 Freelancer Tax Checklist</a></li>
+          <li><a href="../1099-tax-tracker-2027/">Freelancer 1099 Tax &amp; Invoice Tracker 2027</a></li>
+          <li><a href="../agency-cash-flow-tracker/">Service Agency Cash Flow &amp; Retainer Tracker</a></li>
+          <li><a href="../ai-inbox-commitment-tracker-2027/">AI Inbox &amp; Commitment Tracker 2027</a></li>
+          <li><a href="../wedding-vendor-hidden-fee-tracker-2027/">Wedding Vendor Contract, Hidden Fee &amp; Payment Milestone Tracker 2027</a></li>
+          <li><a href="../household-cfo-2027/">Household CFO 2027 — Paycheck, Debt Payoff &amp; Net-Worth OS</a></li>
+          <li><a href="../ecommerce-seller-profit-1099k-2027/">E-commerce Seller Profit &amp; 1099-K 2027</a></li>
+          <li><a href="../str-host-finance-suite-2027/">STR Host &amp; Co-Host Finance Suite 2027</a></li>
+          <li><a href="../student-os-2027/">Student OS 2027 — College Applications, Scholarships, FAFSA &amp; Semester Planner</a></li>
+          <li><a href="../contractor-job-costing-2027/">Contractor Job Costing, Estimate &amp; Change-Order Tracker 2027</a></li>
+          <li><a href="../philippines-va-income-os/">Philippines VA &amp; Freelancer Income OS 2027</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../">BlueCho Tools home</a></li>
+          <li><a href="../free-q4-tax-checklist/">Free Q4 2026 checklist</a></li>
+          <li><a href="../#about">About the creator</a></li>
+          <li><a href="../#qa-proof">Verified QA proof</a></li>
+          <li><a href="https://choabster.gumroad.com/" rel="noopener">Gumroad store</a></li>
+          <li><a href="../llms.txt">llms.txt (AI summary)</a></li>
+          <li><a href="../sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>BlueCho Tools makes spreadsheet templates and PDF guides. <strong>Not tax, legal, or financial advice.</strong> Not affiliated with or endorsed by the IRS, Microsoft, Google, Gumroad, or any other company named. Microsoft Excel and Microsoft 365 are trademarks of Microsoft Corporation; Google Sheets is a trademark of Google LLC; Gumroad is a trademark of Gumroad, Inc.</p>
+      <p>IRS figures were verified against irs.gov on 12/22/2026 and can change; the 2027 standard business mileage rate (<strong>76.5¢/mile</strong>) was confirmed from IRS Notice 2027-2 / IR-2026-155 on 12/28/2026. Paid products include a 14-day no-questions-asked money-back guarantee. Nothing in this policy limits any mandatory statutory consumer rights that apply in your country or region (including applicable EU/UK/local rules for digital content and defective goods). Instant digital delivery: where EU/UK law gives you a 14-day right to cancel digital purchases (EU Consumer Rights Directive 2011/83/EU Art. 16(m); UK Consumer Contracts Regulations 2013 reg 37), you request immediate delivery and acknowledge that you lose that cancellation right once the download starts; your voluntary 14-day no-questions-asked money-back guarantee and mandatory statutory rights for defective digital content are not affected. Prices are in USD.</p>
+      <p>Seller: BlueCho (individual digital creator, not a registered business entity), Republic of Korea. Contact: <a href="mailto:choabs@gmail.com">choabs@gmail.com</a>. Gumroad acts as merchant of record for payment processing, checkout, and applicable indirect taxes.</p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 BlueCho Tools. All rights reserved.</span>
+      <span>Support: <a href="mailto:choabs@gmail.com">choabs@gmail.com</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
