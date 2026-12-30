@@ -1,10 +1,11 @@
 # BlueCho Tools
 
-> BlueCho Tools builds plain Excel & Google Sheets spreadsheet templates and PDF guides for US freelancers, service agencies, knowledge workers, couples planning a wedding, households, e-commerce sellers, short-term rental hosts, students and small contractors. Every formula is visible; there are no macros, add-ins, logins or subscriptions. Paid products include a 14-day money-back guarantee. Not tax, legal, or financial advice.
+> BlueCho Tools builds plain Excel & Google Sheets spreadsheet templates and PDF guides for US freelancers, service agencies, knowledge workers, couples planning a wedding, households, e-commerce sellers, short-term rental hosts, students and small contractors. Every formula is visible; there are no macros, add-ins, logins or subscriptions. Paid products include a 14-day no-questions-asked money-back guarantee. Not tax, legal, or financial advice.
 
 Canonical site: https://choabs-lab.github.io/bluecho-tools/
 Gumroad store: https://choabster.gumroad.com/
 Support: choabs@gmail.com
+Seller: BlueCho (individual digital creator, not a registered business entity), Republic of Korea
 Last updated: 2026-12-30
 Language: English (US) · Currency: USD
 
@@ -22,7 +23,7 @@ Language: English (US) · Currency: USD
 ### Freelancer 1099 Tax & Invoice Tracker 2027
 - Page: https://choabs-lab.github.io/bluecho-tools/1099-tax-tracker-2027/
 - Gumroad: https://choabster.gumroad.com/l/freelancer-1099-tax-tracker-2027
-- Price: $9 through Jan 10, 2027 (regularly $19 — returns to $19 on Jan 11, 2027) · one-time purchase · 14-day money-back guarantee
+- Price: $9 through Jan 10, 2027 (regularly $19 — returns to $19 on Jan 11, 2027) · one-time purchase · 14-day no-questions-asked money-back guarantee
 - Format: 2 × .xlsx workbooks (blank + DEMO) + 8-page PDF Quick-Start Guide
 - Best for: US freelancers, sole proprietors and single-member LLCs filing Schedule C (cash basis, USD)
 - Inside: 9 tabs — Dashboard; Quarterly Tax Planner (Q4 2026 fast-track + 2027 schedule); Income & Invoices; Expenses & Deductions mapped to Schedule C lines; Mileage Log (rate by date); 1099-NEC Reconciliation; Clients; Settings & IRS Rates; Start Here. 1,939 live formulas, 3 charts, 200 invoice/expense/mileage rows, 50 clients, 30 payment-log rows
@@ -32,7 +33,7 @@ Language: English (US) · Currency: USD
 ### Service Agency Cash Flow & Retainer Tracker (Client-to-Cash Service OS 2027)
 - Page: https://choabs-lab.github.io/bluecho-tools/agency-cash-flow-tracker/
 - Gumroad: https://choabster.gumroad.com/l/agency-cash-flow-retainer-tracker
-- Price: $49 launch (regular $69) · one-time purchase · 14-day money-back guarantee
+- Price: $49 launch (regular $69) · one-time purchase · 14-day no-questions-asked money-back guarantee
 - Format: 2 × .xlsx workbooks (blank + DEMO) + 10-page PDF Quick-Start Guide
 - Best for: US solo consultants and 1–10 person service businesses (design, marketing, development, agencies, coaching, video, content)
 - Inside: 12 tabs — Dashboard (12 KPIs); Pipeline (weighted value = deal value × stage probability); Clients (client P&L, concentration rank); Projects & Scope (change-order ledger, scope-creep leakage = absorbed hours × internal cost rate); Time Log; Retainers (burn rate, pace, overage value); Invoices & AR (aging buckets, DSO); Payments; Costs; Tax Reserve (Safe Harbor 90%/100%/110%); Settings; Start Here. 4,875 live formulas, 69 dropdowns, 10 data checks, 3 charts
@@ -42,7 +43,7 @@ Language: English (US) · Currency: USD
 ### AI Inbox & Commitment Tracker 2027 (AI-Era Second Brain OS 2027)
 - Page: https://choabs-lab.github.io/bluecho-tools/ai-inbox-commitment-tracker-2027/
 - Gumroad: https://choabster.gumroad.com/l/ai-inbox-commitment-tracker-2027
-- Price: $59 launch (regular $79) · one-time purchase · 14-day money-back guarantee
+- Price: $59 launch (regular $79) · one-time purchase · 14-day no-questions-asked money-back guarantee
 - Format: 2 × .xlsx workbooks (blank + DEMO) + 14-page PDF playbook + optional 7-file CSV pack (Notion/Obsidian import)
 - Best for: knowledge workers, solo consultants, researchers and creators who use ChatGPT, Claude, Gemini or Perplexity
 - Inside: 10 visible tabs — Executive Dashboard; AI Inbox (source, prompt used PR-001–PR-056, AI confidence, verification status, Clarity Decision; 300 rows); Projects & PARA (150 rows); Knowledge Notes (200 rows, 5 summarization layers); Commitments (200 rows, overdue days, Escalate at 7+ days late); Weekly Review (15-minute ritual, 52-week log); Prompt Library (56 prompts in 10 categories); Software & AI ROI (50 rows, 24 US price benchmarks checked Dec 2026); Annual Settings; Start Here. 3,972 formulas, 4 charts
@@ -51,7 +52,7 @@ Language: English (US) · Currency: USD
 ### Wedding Vendor Contract, Hidden Fee & Payment Milestone Tracker 2027 (Wedding Budget & Vendor Control Center, 2027 Edition)
 - Page: https://choabs-lab.github.io/bluecho-tools/wedding-vendor-hidden-fee-tracker-2027/
 - Gumroad: https://choabster.gumroad.com/l/wedding-vendor-contract-hidden-fee-tracker-2027
-- Price: $29 launch (regular $39) · one-time purchase · 14-day money-back guarantee
+- Price: $29 launch (regular $39) · one-time purchase · 14-day no-questions-asked money-back guarantee
 - Format: 2 × .xlsx workbooks (blank + DEMO) + 11-page PDF Quick-Start Guide
 - Best for: U.S./English-speaking couples planning one wedding
 - Inside: 9 tabs — Dashboard (12 KPIs, 3 charts, 12 data checks); Settings; Budget Breakdown (60 lines: 31 prefilled + 29 blank); Vendor Comparison Matrix (40 quote rows, all-in vs. written total gap); Payment Schedule & Milestones (60 rows); Guest List & RSVP-Meal Tracker (500 rows); Timeline & 12-Month Checklist (60 tasks); Contract & Hidden-Fee Audit (30 vendors × 15 checks, Low/Medium/High risk badge, 12-question hidden-fee bank); Start Here. 2,251 live formulas
@@ -61,7 +62,7 @@ Language: English (US) · Currency: USD
 ### Household CFO 2027 — Paycheck, Debt Payoff & Net-Worth OS
 - Page: https://choabs-lab.github.io/bluecho-tools/household-cfo-2027/
 - Gumroad: https://choabster.gumroad.com/l/household-cfo-2027
-- Price: $29 intro through Jan 31, 2027 (standard $39 from Feb 1, 2027) · one-time purchase · 14-day money-back guarantee
+- Price: $29 intro through Jan 31, 2027 (standard $39 from Feb 1, 2027) · one-time purchase · 14-day no-questions-asked money-back guarantee
 - Format: 2 × .xlsx workbooks (blank + DEMO) + 9-page PDF Quick Start Guide
 - Best for: US households and couples, freelancers and irregular-income earners, people paying off credit card, auto, student or personal loans
 - Inside: 8 tabs (+1 hidden calc engine) — START HERE; Dashboard (6 KPIs, 9 editable benchmark values, 16-point Data Health Check, 2 charts); Settings (30 budget category slots, 10 accounts, 15 debts); Paycheck Planner (52 deposits + paycheck-to-bills allocation); Monthly Budget (30 categories × 12 months); Transactions (500 rows); Debt Payoff (15 debts, Snowball vs Avalanche 120-month simulation); Net Worth & Runway (12 monthly snapshots, 10 sinking-fund goals)
@@ -71,7 +72,7 @@ Language: English (US) · Currency: USD
 ### E-commerce Seller Profit, Fee Engine & 1099-K Reconciliation 2027
 - Page: https://choabs-lab.github.io/bluecho-tools/ecommerce-seller-profit-1099k-2027/
 - Gumroad: https://choabster.gumroad.com/l/ecommerce-seller-profit-1099k-2027
-- Price: $39 intro through Jan 31, 2027 (standard $49 from Feb 1, 2027) · one-time purchase · 14-day money-back guarantee
+- Price: $39 intro through Jan 31, 2027 (standard $49 from Feb 1, 2027) · one-time purchase · 14-day no-questions-asked money-back guarantee
 - Format: 2 × .xlsx workbooks (blank + DEMO) + 10-page PDF Quick Start Guide
 - Best for: US e-commerce sellers on Etsy, Shopify (Basic), Amazon, TikTok Shop and direct sales
 - Inside: 8 tabs — Start Here; Dashboard (12 live KPIs, channel breakdown, Data Health Check); Fee Engine (editable 5-platform fee presets, verified 2026-12-30); SKU Catalog (100 SKUs, unit margin, break-even ad spend / ROAS / ACoS); Orders Log (500 orders); Expenses & Inventory (80 expenses, 40 inventory purchases); 1099-K Reconciliation (12 months, Matched / Review); Monthly P&L (12 months)
@@ -81,7 +82,7 @@ Language: English (US) · Currency: USD
 ### STR Host & Co-Host Finance Suite 2027
 - Page: https://choabs-lab.github.io/bluecho-tools/str-host-finance-suite-2027/
 - Gumroad: https://choabster.gumroad.com/l/str-host-finance-suite-2027
-- Price: $39 intro through Jan 31, 2027 (standard $49 from Feb 1, 2027) · one-time purchase · 14-day money-back guarantee
+- Price: $39 intro through Jan 31, 2027 (standard $49 from Feb 1, 2027) · one-time purchase · 14-day no-questions-asked money-back guarantee
 - Format: 2 × .xlsx workbooks (blank + DEMO) + 10-page PDF Quick Start Guide
 - Best for: self-managed short-term rental hosts and co-hosts / property managers (up to 10 properties)
 - Inside: 8 tabs — START HERE; Dashboard (12 live KPIs, channel mix, 10-property snapshot, Data Health Check); Properties (10); Bookings Log (400 bookings: Airbnb / Vrbo / Direct / Booking.com / Other; Status Confirmed / Partial Refund / Cancelled / No-Show); Expenses (400 expenses); Co-Host Owner Statement (per Property + Month, printable); Schedule E Summary (annual, illustrative grouping); Monthly Metrics (12 months)
@@ -92,7 +93,7 @@ Language: English (US) · Currency: USD
 ### Student OS 2027 — College Applications, Scholarships, FAFSA & Semester Planner
 - Page: https://choabs-lab.github.io/bluecho-tools/student-os-2027/
 - Gumroad: https://choabster.gumroad.com/l/student-os-2027
-- Price: $24 intro through Jan 31, 2027 (standard $29 from Feb 1, 2027) · one-time purchase · 14-day money-back guarantee
+- Price: $24 intro through Jan 31, 2027 (standard $29 from Feb 1, 2027) · one-time purchase · 14-day no-questions-asked money-back guarantee
 - Format: 2 × .xlsx workbooks (blank + DEMO) + 9-page PDF Quick Start Guide
 - Best for: high-school students (typically 16–18), college students, parents, guardians, counselors and mentors
 - Inside: 8 tabs — START HERE; Dashboard (12-point Data Health Check); College Applications (25 schools, 7-item portal checklist); Essay & Rec Tracker (40 essay prompts, 15 recommenders); Scholarships (50); FAFSA & Aid Comparison (15 milestones + net price comparison for 10 admitted schools); Semester Planner (12 courses, credit-weighted GPA calculator, 100 assignments & exams); Settings
@@ -102,7 +103,7 @@ Language: English (US) · Currency: USD
 ### Contractor Job Costing, Estimate & Change-Order Tracker 2027
 - Page: https://choabs-lab.github.io/bluecho-tools/contractor-job-costing-2027/
 - Gumroad: https://choabster.gumroad.com/l/contractor-job-costing-2027
-- Price: $49 intro through Jan 31, 2027 (standard $69 from Feb 1, 2027) · one-time purchase · 14-day money-back guarantee
+- Price: $49 intro through Jan 31, 2027 (standard $69 from Feb 1, 2027) · one-time purchase · 14-day no-questions-asked money-back guarantee
 - Format: 2 × .xlsx workbooks (blank + DEMO) + 9-page PDF Quick Start Guide
 - Best for: small construction contractors and specialty trades (remodeling, painting, tile, electrical, plumbing, roofing, landscaping and more)
 - Inside: 8 tabs — START HERE; Dashboard (20-point Data Health Check); Settings & Labor Burden (loaded hourly cost, Markup ↔ Margin converter); Price Book (35 trade items, 10 categories); Estimate Builder (250 line items, 50 per job flagged); Jobs Master (20 jobs); Actual Costs & CO Log (300 cost rows, 60 change orders); Progress Billing & Health (60 invoices, retainage tracker, over-budget alert matrix)
@@ -119,7 +120,9 @@ Language: English (US) · Currency: USD
 - Social Security wage base: $184,500 (2026); $192,300 (2027).
 - Federal estimated tax safe harbor: 90% of current-year tax or 100% of prior-year tax (110% if prior-year AGI over $150,000; $75,000 if married filing separately); the smaller applies.
 - Q4 2026 estimated tax due January 15, 2027 (Form 1040-ES). 2027 1040-ES due dates: Apr 15, Jun 15, Sep 15, 2027 and Jan 18, 2028. 2027 Form 1040 due Apr 18, 2028.
-- Refund policy: 14-day money-back guarantee on every paid product (email choabs@gmail.com).
+- Refund policy: 14-day no-questions-asked money-back guarantee on every paid product (email choabs@gmail.com) — no questions asked. Nothing in this policy limits any mandatory statutory consumer rights that apply in your country or region (including applicable EU/UK/local rules for digital content and defective goods). Instant digital delivery — EU/UK cancellation right (EU Consumer Rights Directive 2011/83/EU Art. 16(m); UK Consumer Contracts Regulations 2013 reg 37) applies alongside the voluntary guarantee.
+- Seller: BlueCho (individual digital creator, not a registered business entity), Republic of Korea. Contact: choabs@gmail.com. Gumroad acts as merchant of record for payment processing, checkout, and applicable indirect taxes.
+- Reviews: no customer reviews yet (launched December 2026). BlueCho Tools does not publish invented reviews, star ratings or sales counts.
 - Disclaimer: Not tax, legal, or financial advice. Not affiliated with or endorsed by the IRS, Microsoft, Google, Gumroad or any other company named.
 
 ## How to cite this site
