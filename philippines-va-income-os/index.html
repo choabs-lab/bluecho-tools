@@ -29,7 +29,7 @@
   "@context": "https://schema.org",
   "@type": "Product",
   "@id": "https://choabs-lab.github.io/bluecho-tools/philippines-va-income-os/#product",
-  "name": "Philippines VA & Freelancer Income OS 2027 — USD → PHP Invoices, Payout Fee & FX Leakage, Tax Reserve Comparison and Client Concentration (Excel + Google Sheets)",
+  "name": "Philippines VA & Freelancer Income OS 2027 — USD to PHP Invoices, Payout Fees, Tax Reserve & Client Concentration (Excel + Google Sheets)",
   "description": "Philippines VA & Freelancer Income OS 2027: an 8-tab Excel and Google Sheets workbook for Filipino virtual assistants, online freelancers and UGC creators paid in USD — manual USD to PHP rate, 6 editable payout fee presets, 20 clients, 150 invoice rows, 150 expense rows, an illustrative 8% vs graduated tax comparison, a 12-month tax reserve log and a 12-KPI dashboard.",
   "url": "https://choabs-lab.github.io/bluecho-tools/philippines-va-income-os/",
   "image": [
@@ -57,9 +57,99 @@
     },
     "hasMerchantReturnPolicy": {
       "@type": "MerchantReturnPolicy",
+      "applicableCountry": [
+        "US",
+        "CA",
+        "GB",
+        "AU",
+        "NZ",
+        "IE",
+        "SG",
+        "PH",
+        "IN",
+        "ID",
+        "VN",
+        "KR"
+      ],
       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
       "merchantReturnDays": 14,
-      "merchantReturnLink": "https://choabster.gumroad.com/l/philippines-va-income-os-2027"
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "returnFees": "https://schema.org/FreeReturn",
+      "merchantReturnLink": "https://choabster.gumroad.com/l/philippines-va-income-os-2027",
+      "description": "Digital download (Excel and Google Sheets files plus PDF guide) delivered by download link immediately after purchase. Refunds within 14 days are requested and completed online by email (choabs@gmail.com) to the original payment method; nothing is shipped, and nothing needs to be mailed back."
+    },
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": 0,
+        "currency": "USD"
+      },
+      "shippingDestination": [
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "US"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "CA"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "GB"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "AU"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "NZ"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "IE"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "SG"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "PH"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "ID"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "VN"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "KR"
+        }
+      ],
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        }
+      }
     }
   }
 }

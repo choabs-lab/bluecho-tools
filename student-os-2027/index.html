@@ -57,9 +57,99 @@
     },
     "hasMerchantReturnPolicy": {
       "@type": "MerchantReturnPolicy",
+      "applicableCountry": [
+        "US",
+        "CA",
+        "GB",
+        "AU",
+        "NZ",
+        "IE",
+        "SG",
+        "PH",
+        "IN",
+        "ID",
+        "VN",
+        "KR"
+      ],
       "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
       "merchantReturnDays": 14,
-      "merchantReturnLink": "https://choabster.gumroad.com/l/student-os-2027"
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "returnFees": "https://schema.org/FreeReturn",
+      "merchantReturnLink": "https://choabster.gumroad.com/l/student-os-2027",
+      "description": "Digital download (Excel and Google Sheets files plus PDF guide) delivered by download link immediately after purchase. Refunds within 14 days are requested and completed online by email (choabs@gmail.com) to the original payment method; nothing is shipped, and nothing needs to be mailed back."
+    },
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": 0,
+        "currency": "USD"
+      },
+      "shippingDestination": [
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "US"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "CA"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "GB"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "AU"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "NZ"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "IE"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "SG"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "PH"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "IN"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "ID"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "VN"
+        },
+        {
+          "@type": "DefinedRegion",
+          "addressCountry": "KR"
+        }
+      ],
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        }
+      }
     }
   }
 }
