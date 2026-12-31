@@ -1,6 +1,6 @@
 # BlueCho Tools
 
-> BlueCho Tools builds plain Excel & Google Sheets spreadsheet templates and PDF guides for US freelancers, service agencies, knowledge workers, couples planning a wedding, households, e-commerce sellers, short-term rental hosts, students, small contractors, and Filipino virtual assistants and online freelancers paid in USD. Every formula is visible; there are no macros, add-ins, logins or subscriptions. Paid products include a 14-day no-questions-asked money-back guarantee. Not tax, legal, or financial advice.
+> BlueCho Tools builds plain Excel & Google Sheets spreadsheet templates and PDF guides for US freelancers, service agencies, knowledge workers, couples planning a wedding, couples sharing everyday money, households, e-commerce sellers, short-term rental hosts, students, small contractors, first-apartment roommates, groups splitting a trip, and Filipino virtual assistants and online freelancers paid in USD. Every formula is visible; there are no macros, add-ins, logins or subscriptions. Paid products include a 14-day no-questions-asked money-back guarantee. Not tax, legal, or financial advice.
 
 Canonical site: https://choabs-lab.github.io/bluecho-tools/
 Gumroad store: https://choabster.gumroad.com/
@@ -111,6 +111,40 @@ Language: English (US) · Currency: USD
 - Worked example (fictional DEMO — 3 jobs): Total Contract $30,403 · Actual Costs $20,408 · Projected Gross Profit $5,050 · 16.6% projected margin · Retainage Outstanding $1,953 · Loaded labor rate $38.93/hr from a $28.00 wage
 - Out of scope: not a legal contract, bid bond, lien notice, code or tax check; all rates, hours and percentages are illustrative placeholders to replace before quoting
 
+### First Apartment & Roommate Move-In Kit 2027
+- Page: https://choabs-lab.github.io/bluecho-tools/first-apartment-roommate-kit-2027/
+- Gumroad: https://choabster.gumroad.com/l/first-apartment-roommate-kit-2027
+- Price: $19 intro price through Jan 31, 2027 (standard $24 from Feb 1, 2027) · one-time purchase · 14-day no-questions-asked money-back guarantee
+- Format: 2 × .xlsx workbooks (blank + DEMO) + 10-page PDF Quick Start Guide
+- Best for: first-time renters and 2–6 roommates sharing an apartment
+- Inside: 8 tabs — START HERE; Dashboard (move-in countdown KPIs, setup budget vs spent, roommate balance summary, deposit checklist progress, Data Health summary); Move-In D-60 Checklist (60 rows, 32 starter tasks); Setup Budget & Wishlist (80 items); Deposit & Condition Log (8 deposit milestones + 120 condition / photo rows); Roommate Bill Split (2–6 roommates, 120 shared bills, Equal / By Room Square Feet / By Income Share / Custom %, cent-exact settle-up transfer matrix); Shared Chores & House Rules (60 chores + 40 house rules); Data Health (30 live checks)
+- Key formulas: Fair Share % = roommate weight ÷ total weight (weight = Room Sq Ft, Monthly Income $, Custom Share % or 1 in Equal mode); Balance $ = Total Paid − Fair Share (positive = RECEIVES, negative = PAYS); the first active roommate absorbs the $0.01 rounding difference so fair shares always add up to the bill total; Balance Check reads BALANCED only when the balances sum to $0.00
+- Worked example (fictional DEMO — Maple Court 3B, 3 roommates, By Room Square Feet): $3,845.00 setup budget · $2,687.85 spent · $1,157.15 left · $3,101.93 shared bills · $1,268.28 to settle (Priya → Jordan $565.03; Sam → Jordan $703.25) · deposit checklist 62.5% (5 of 8) · 100% photos indexed · 0 Data Health flags
+- Out of scope: not a lease, sublease, roommate agreement, rental application, credit or background check, official inspection form or legal advice; the Deposit & Condition Log is a personal record and photo index only and does not promise that any deposit will be returned; the Shared Chores & House Rules tab is a non-binding informal worksheet, NOT a legal lease or roommate contract
+
+### Couple Money Date & Shared Life OS 2027
+- Page: https://choabs-lab.github.io/bluecho-tools/couple-money-date-shared-life-os-2027/
+- Gumroad: https://choabster.gumroad.com/l/couple-money-date-shared-os-2027
+- Price: $17 intro price through Jan 31, 2027 (standard $24 from Feb 1, 2027) · one-time purchase · 14-day no-questions-asked money-back guarantee
+- Format: 2 × .xlsx workbooks (blank + DEMO) + 12-page PDF: Quick Start Guide (pages 1–6), 40 Money Date Conversation Cards (pages 7–11), bonus Subscription Audit Mini-Checklist (page 12)
+- Best for: two adults who share money — rent, bills, everyday spending and shared goals
+- Inside: 8 tabs — START HERE; Dashboard (this month's shared spending, budget left and used %, Yours / Mine / Ours paid, one net settle-up, shared goals progress, last Money Date card, Data Health line); Income & Split Rules (both net monthly incomes, Split mode Equal 50/50 · Income-Proportional · Custom %, what-if table on every $1,000 of shared costs); Shared Expenses Log (300 rows; Paid By Partner A / Partner B / Joint; Tag Shared / Joint-Card / Personal-A / Personal-B); Monthly Summary (12 months × 12 categories + an Uncategorized catch-all row and 4 reconciliation checks); Shared Goals (10 goals); Money Date Log (12 monthly 20-minute check-ins); Data Health (31 live checks)
+- Key formulas: Income-Proportional share = each partner's net monthly income ÷ combined net monthly income; per-row transfer = amount × the other partner's share; one net settle-up for the month and one for the year to date; Joint-Card (Ours) rows count as shared spending but never create a transfer; the workbook calculates only — it never connects to a bank account and never moves money
+- Worked example (fictional DEMO couple Alex & Jordan, 2027, 210 logged rows): March shared spending $2,891.43 of a $3,450.00 monthly budget ($558.57 left, 83.8% used) · Yours $2,189.44 · Mine $372.10 · Ours $329.89 · March settle-up Jordan → Alex $652.52 · 2027 to date Jordan → Alex $6,906.73 · goals $13,450.00 saved of $60,300.00 (22.3%) · 0 Data Health flags
+- Out of scope: not financial, tax, legal or relationship/couples therapy advice; the 40 Money Date Conversation Cards are conversation prompts for two consenting adults, not counseling; does not connect to any bank account or transfer money
+
+### Group Trip Planner & Auto-Split Travel OS 2027
+- Page: https://choabs-lab.github.io/bluecho-tools/group-trip-autosplit-os-2027/
+- Gumroad: https://choabster.gumroad.com/l/group-trip-autosplit-os-2027
+- Price: $17 intro price through Jan 31, 2027 (standard $24 from Feb 1, 2027) · one-time purchase · 14-day no-questions-asked money-back guarantee
+- Format: 2 × .xlsx workbooks (blank + DEMO) + 10-page PDF Quick Start Guide
+- Best for: friends, families and groups of 2–10 travelers splitting shared trip costs
+- Inside: 8 tabs — START HERE; Dashboard (trip status and countdown, total trip cost, cost per active traveler and per weighted share, transfers needed, balance check, multi-currency summary, settle-up quick view); Travelers & FX (manual FX table for up to 6 currencies; 2–10 travelers with Share Weights 1 = adult, 0.5 = child, 2 = couple as one entry, 0 = inactive); Itinerary & Bookings (100 rows); Shared Expenses (200 rows, 10 tick boxes, per-traveler shares to the cent); Auto-Split Settlement (Paid vs Share vs Net Balance for 10 travelers, greedy minimum-transfer plan with copy-ready messages, step-by-step engine state); Packing & Pre-Trip (30 shared gear rows, 20 essentials × 10 travelers, 16 tasks); Data Health (20 live checks)
+- Key formulas: cumulative rounding keeps every expense's shares exactly to the cent; Net Balance = Paid − Share and the Net Balances always sum to $0.00; at each settle-up step the largest debtor pays the largest creditor the smaller of the two amounts, so 10 travelers never need more than 9 transfers
+- Worked example (fictional DEMO — 7-traveler Lisbon & Porto trip, 28 expenses in USD, EUR and GBP): total trip cost $13,266.77 · cost per active traveler $1,895.25 · cost per weighted share $1,768.90 · 6 transfers · $7,304.99 to transfer (largest $3,340.23) · multi-currency summary USD $5,821.00 · EUR $6,274.15 at a manual 1.090 rate = $6,838.83 · GBP $477.90 at 1.270 = $606.94 · 0 Data Health flags
+- Manual FX — NOT live FX: you type every rate (up to 6 currencies); the DEMO rates are illustrative placeholders (Verified 2026-12-30) — nothing is downloaded or refreshed live
+- Out of scope: not a payment app, bank, live exchange-rate service, or travel, insurance, visa, immigration or tax advice; it records expenses and calculates who pays whom and never sends money or connects to a bank, card network or payment app
+
 ### Philippines VA & Freelancer Income OS 2027
 - Page: https://choabs-lab.github.io/bluecho-tools/philippines-va-income-os/
 - Gumroad: https://choabster.gumroad.com/l/philippines-va-income-os-2027
@@ -139,9 +173,9 @@ Language: English (US) · Currency: USD
 
 ## How to cite this site
 
-- Use the product page URL and the “as of 2026-12-31” date when quoting prices or figures (IRS facts updated 2026-12-29; products 05–09 added 2026-12-30; Product 13 added 2026-12-31).
+- Use the product page URL and the “as of 2026-12-31” date when quoting prices or figures (IRS facts updated 2026-12-29; products 05–09 added 2026-12-30; Products 10–12 and Product 13 added 2026-12-31 / 2027-01-01).
 - The Freelancer 1099 Tax & Invoice Tracker 2027 is $9 through Jan 10, 2027 (returns to $19 on Jan 11, 2027; regular price $19). Launch prices for the other paid tools ($49 / $59 / $29) are subject to change to the listed regular prices ($69 / $79 / $39).
-- Products 05–09 are at an introductory price through Jan 31, 2027, with no compare-at price: Household CFO 2027 $29 (then $39) · E-commerce Seller Profit & 1099-K 2027 $39 (then $49) · STR Host & Co-Host Finance Suite 2027 $39 (then $49) · Student OS 2027 $24 (then $29) · Contractor Job Costing 2027 $49 (then $69). Product 13 (Philippines VA & Freelancer Income OS 2027) is a $9 launch price through Jan 31, 2027 (then $17).
+- Products 05–09 are at an introductory price through Jan 31, 2027, with no compare-at price: Household CFO 2027 $29 (then $39) · E-commerce Seller Profit & 1099-K 2027 $39 (then $49) · STR Host & Co-Host Finance Suite 2027 $39 (then $49) · Student OS 2027 $24 (then $29) · Contractor Job Costing 2027 $49 (then $69). Products 10–12 are also at an introductory price through Jan 31, 2027 (then $24 each): First Apartment & Roommate Move-In Kit 2027 $19 · Couple Money Date & Shared Life OS 2027 $17 · Group Trip Planner & Auto-Split Travel OS 2027 $17. Product 13 (Philippines VA & Freelancer Income OS 2027) is a $9 launch price through Jan 31, 2027 (then $17).
 - The 2027 mileage rate is 76.5¢/mile (IRS Notice 2027-2, Dec 28, 2026); quote it with that source and release date.
 
 ## Optional

@@ -41,6 +41,10 @@ body.theme-str { --accent: #9c4c28; --accent-dark: #74371a; --accent-soft: #f7e9
 body.theme-student { --accent: #3457a8; --accent-dark: #264385; --accent-soft: #e4eaf8; --accent-line: #bccbe8; --gold: #c99a2e; }
 body.theme-contractor { --accent: #8a5d0c; --accent-dark: #664408; --accent-soft: #f8f0da; --accent-line: #e6d3a3; --gold: #b8862a; }
 body.theme-va { --accent: #1b4fa0; --accent-dark: #133a78; --accent-soft: #e3ebfa; --accent-line: #b9cbee; --gold: #c99a2e; }
+body.theme-roommate { --accent: #2e7382; --accent-dark: #1d5461; --accent-soft: #e3f1f4; --accent-line: #b7d8de; --gold: #c9584a; }
+body.theme-couple { --accent: #8f6420; --accent-dark: #6a4a14; --accent-soft: #f7eedc; --accent-line: #e4d0a8; --gold: #b8893b; }
+body.theme-couple h1, body.theme-couple h2 { font-family: var(--font-serif); letter-spacing: -0.01em; }
+body.theme-trip { --accent: #0f6d7a; --accent-dark: #0a4f5a; --accent-soft: #dff2f4; --accent-line: #b3dde1; --gold: #d99a1e; }
 
 * { box-sizing: border-box; }
 
@@ -305,6 +309,9 @@ body.theme-str .cta-band { background: linear-gradient(135deg, #23130c 0%, #7437
 body.theme-student .cta-band { background: linear-gradient(135deg, #101a3a 0%, #3457a8 100%); }
 body.theme-contractor .cta-band { background: linear-gradient(135deg, #1e1608 0%, #664408 100%); }
 body.theme-va .cta-band { background: linear-gradient(135deg, #0b1832 0%, #1b4fa0 100%); }
+body.theme-roommate .cta-band { background: linear-gradient(135deg, #141c2a 0%, #2e7382 100%); }
+body.theme-couple .cta-band { background: linear-gradient(135deg, #1c130b 0%, #6a4a14 100%); }
+body.theme-trip .cta-band { background: linear-gradient(135deg, #0a1f26 0%, #0f6d7a 100%); }
 .cta-band h2 { color: #fff; font-size: clamp(1.5rem, 2.6vw, 2rem); margin-bottom: 8px; }
 .cta-band p { color: #c9dceb; margin-bottom: 8px; }
 .cta-band .actions { margin: 16px 0 6px; }
